@@ -124692,7 +124692,7 @@ lilaosyst	*	MAL-2025-69159	https://osv.dev/vulnerability/MAL-2025-69159
 lilgabriel-baileys	2.5.10	MAL-2026-18985	https://osv.dev/vulnerability/MAL-2026-18985
 lilgabriel-baileys	2.5.8	MAL-2026-18985	https://osv.dev/vulnerability/MAL-2026-18985
 lilgabriel-baileys	2.5.9	MAL-2026-18985	https://osv.dev/vulnerability/MAL-2026-18985
-lilith-skill	0.1.3	MAL-0000-ghsa-malware-c0609efc9fddc112	https://github.com/ossf/malicious-packages/blob/b7d1e7a3064dc3dd4ffb0d54ec4c6011dc683b5e/osv/malicious/npm/lilith-skill/MAL-0000-ghsa-malware-c0609efc9fddc112.json
+lilith-skill	0.1.3	MAL-2026-20746	https://osv.dev/vulnerability/MAL-2026-20746
 lilly-teadev	*	MAL-2025-105145	https://osv.dev/vulnerability/MAL-2025-105145
 lilnelis-notthedevs	*	MAL-2025-105146	https://osv.dev/vulnerability/MAL-2025-105146
 lilomi	*	MAL-2025-25301	https://osv.dev/vulnerability/MAL-2025-25301
