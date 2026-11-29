@@ -226508,11 +226508,10 @@ wechat-rn	*	MAL-2022-7112	https://osv.dev/vulnerability/MAL-2022-7112
 wechat-service	*	MAL-2022-7113	https://osv.dev/vulnerability/MAL-2022-7113
 wechat-user	*	MAL-2022-7114	https://osv.dev/vulnerability/MAL-2022-7114
 wechat-web-login	*	MAL-2022-7115	https://osv.dev/vulnerability/MAL-2022-7115
-wechaty-puppet-bridge	0.17.12	MAL-0000-ghsa-malware-0c55f7aab7df56e9	https://github.com/ossf/malicious-packages/blob/95ac9921698d0598923a99773ec03e6962e5a89b/osv/malicious/npm/wechaty-puppet-bridge/MAL-0000-ghsa-malware-0c55f7aab7df56e9.json
 wechaty-puppet-bridge	0.17.12	MAL-2026-20747	https://osv.dev/vulnerability/MAL-2026-20747
-wechaty-puppet-bridge	0.17.14	MAL-0000-ghsa-malware-0c55f7aab7df56e9	https://github.com/ossf/malicious-packages/blob/95ac9921698d0598923a99773ec03e6962e5a89b/osv/malicious/npm/wechaty-puppet-bridge/MAL-0000-ghsa-malware-0c55f7aab7df56e9.json
-wechaty-puppet-bridge	0.17.15	MAL-0000-ghsa-malware-0c55f7aab7df56e9	https://github.com/ossf/malicious-packages/blob/95ac9921698d0598923a99773ec03e6962e5a89b/osv/malicious/npm/wechaty-puppet-bridge/MAL-0000-ghsa-malware-0c55f7aab7df56e9.json
-wechaty-puppet-bridge	0.17.17	MAL-0000-ghsa-malware-0c55f7aab7df56e9	https://github.com/ossf/malicious-packages/blob/95ac9921698d0598923a99773ec03e6962e5a89b/osv/malicious/npm/wechaty-puppet-bridge/MAL-0000-ghsa-malware-0c55f7aab7df56e9.json
+wechaty-puppet-bridge	0.17.14	MAL-2026-20747	https://osv.dev/vulnerability/MAL-2026-20747
+wechaty-puppet-bridge	0.17.15	MAL-2026-20747	https://osv.dev/vulnerability/MAL-2026-20747
+wechaty-puppet-bridge	0.17.17	MAL-2026-20747	https://osv.dev/vulnerability/MAL-2026-20747
 wedeli	*	MAL-2025-39064	https://osv.dev/vulnerability/MAL-2025-39064
 wee-black-tortoise	*	MAL-2025-71529	https://osv.dev/vulnerability/MAL-2025-71529
 wee-blush-bear	*	MAL-2025-71530	https://osv.dev/vulnerability/MAL-2025-71530
