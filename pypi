@@ -14429,6 +14429,7 @@ spammingsynonyms	3.0.1	MAL-2023-1411	https://osv.dev/vulnerability/MAL-2023-1411
 spamsynonym	1.0.0	MAL-2023-1412	https://osv.dev/vulnerability/MAL-2023-1412
 spamsynonym	1.1.1	MAL-2023-1412	https://osv.dev/vulnerability/MAL-2023-1412
 spanner-client	9.9.9	MAL-2026-2304	https://osv.dev/vulnerability/MAL-2026-2304
+spaproject	0.3.4	MAL-0000-kam193-3886ce6804db77f4	https://github.com/ossf/malicious-packages/blob/bc7396724a99ce361bf29ccf9e214f304af26c3d/osv/malicious/pypi/spaproject/MAL-0000-kam193-3886ce6804db77f4.json
 spark-audit-notify	1.30	MAL-2026-1019	https://osv.dev/vulnerability/MAL-2026-1019
 spark-audit-notify	1.31	MAL-2026-1019	https://osv.dev/vulnerability/MAL-2026-1019
 spark-audit-notify	1.32	MAL-2026-1019	https://osv.dev/vulnerability/MAL-2026-1019
