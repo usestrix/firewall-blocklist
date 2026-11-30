@@ -2784,7 +2784,6 @@ d1snakegame	0.1.1	MAL-2025-191712	https://osv.dev/vulnerability/MAL-2025-191712
 d1snakegame	0.1.2	MAL-2025-191712	https://osv.dev/vulnerability/MAL-2025-191712
 d1snakegame	0.1.3	MAL-2025-191712	https://osv.dev/vulnerability/MAL-2025-191712
 d42-core-app-saas	99.0.0	MAL-2026-20775	https://osv.dev/vulnerability/MAL-2026-20775
-d42-core-app-saas	9999.0.0	MAL-0000-amazon-inspector-35a0a7c833bbb0c4	https://github.com/ossf/malicious-packages/blob/b35a7abf99c44a771ad014741e67d5c0f4da4516/osv/malicious/pypi/d42-core-app-saas/MAL-0000-amazon-inspector-35a0a7c833bbb0c4.json
 d42-core-app-saas	9999.0.0	MAL-2026-20775	https://osv.dev/vulnerability/MAL-2026-20775
 d4rktg	1.2.7	MAL-2026-3688	https://osv.dev/vulnerability/MAL-2026-3688
 d5e54nc32y1337	1.0.0	MAL-2025-1968	https://osv.dev/vulnerability/MAL-2025-1968
