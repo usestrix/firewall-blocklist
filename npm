@@ -107007,7 +107007,10 @@ ing-shared-navigation	999.99.99	MAL-2025-1847	https://osv.dev/vulnerability/MAL-
 ing-shared-navigation-de	200.0.0	MAL-2024-1543	https://osv.dev/vulnerability/MAL-2024-1543
 ing-util-analytics6	15.1.27	MAL-2025-48315	https://osv.dev/vulnerability/MAL-2025-48315
 ing-util-scr-session	*	MAL-2022-3837	https://osv.dev/vulnerability/MAL-2022-3837
-ing-web	*	MAL-2022-3838	https://osv.dev/vulnerability/MAL-2022-3838
+ing-web	1.0.0	MAL-2022-3838	https://osv.dev/vulnerability/MAL-2022-3838
+ing-web	1.0.1	MAL-2022-3838	https://osv.dev/vulnerability/MAL-2022-3838
+ing-web	1.0.2	MAL-2022-3838	https://osv.dev/vulnerability/MAL-2022-3838
+ing-web	1.0.3	MAL-2022-3838	https://osv.dev/vulnerability/MAL-2022-3838
 ing-web-es	*	MAL-2025-49010	https://osv.dev/vulnerability/MAL-2025-49010
 ing-web-labs	*	MAL-2022-3839	https://osv.dev/vulnerability/MAL-2022-3839
 ing-web-v1	*	MAL-2022-3840	https://osv.dev/vulnerability/MAL-2022-3840
