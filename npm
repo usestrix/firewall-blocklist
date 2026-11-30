@@ -84379,6 +84379,7 @@ feature-flag-service	2.0.3	MAL-2026-3253	https://osv.dev/vulnerability/MAL-2026-
 feature-flip	1.0.1	MAL-2025-191091	https://osv.dev/vulnerability/MAL-2025-191091
 feature-flip	1.0.2	MAL-2025-191091	https://osv.dev/vulnerability/MAL-2025-191091
 feature-gating	*	MAL-2022-2995	https://osv.dev/vulnerability/MAL-2022-2995
+feature-orchestra	0.21.0	MAL-0000-ghsa-malware-5b4bf6556385ec9f	https://github.com/ossf/malicious-packages/blob/2ea0037975d266b64a13bc8f8f77432c73862c29/osv/malicious/npm/feature-orchestra/MAL-0000-ghsa-malware-5b4bf6556385ec9f.json
 feature-repeaters	*	MAL-2025-5225	https://osv.dev/vulnerability/MAL-2025-5225
 feature-reporter	*	MAL-2025-48681	https://osv.dev/vulnerability/MAL-2025-48681
 feature-runtime	*	MAL-2025-4346	https://osv.dev/vulnerability/MAL-2025-4346
