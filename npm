@@ -18521,6 +18521,7 @@
 @whatsappbot/baileys	6.0.1	MAL-0000-whatsappbot-baileys	https://github.com/ossf/malicious-packages/pull/1752
 @wheatup/pivotjs	*	MAL-2022-725	https://osv.dev/vulnerability/MAL-2022-725
 @whs4/whs4_npm	*	MAL-2026-6946	https://osv.dev/vulnerability/MAL-2026-6946
+@whuthj/dsh-frpc-darwin-arm64	0.72.0-test.1	MAL-0000-ghsa-malware-8a142acbda497128	https://github.com/ossf/malicious-packages/blob/bcab9e4ab48c3e4f6280087cf529914d06e0476d/osv/malicious/npm/@whuthj/dsh-frpc-darwin-arm64/MAL-0000-ghsa-malware-8a142acbda497128.json
 @wilzzofcc/baileys	1.0.0	MAL-2026-18912	https://osv.dev/vulnerability/MAL-2026-18912
 @winstan/binston	*	MAL-2025-47919	https://osv.dev/vulnerability/MAL-2025-47919
 @winstan/logger	*	MAL-2025-47920	https://osv.dev/vulnerability/MAL-2025-47920
