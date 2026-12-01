@@ -29805,7 +29805,7 @@ algerb	*	MAL-2025-14297	https://osv.dev/vulnerability/MAL-2025-14297
 algiers	*	MAL-2026-20222	https://osv.dev/vulnerability/MAL-2026-20222
 algo-svnlook	*	MAL-2023-1547	https://osv.dev/vulnerability/MAL-2023-1547
 algo-svnspawn	*	MAL-2023-1548	https://osv.dev/vulnerability/MAL-2023-1548
-algochat-ai	1.0.0	MAL-0000-ghsa-malware-24ea93d9abcb651b	https://github.com/ossf/malicious-packages/blob/ed82c6a4172714da53ba2ac56ac6c97a7e3e9bf7/osv/malicious/npm/algochat-ai/MAL-0000-ghsa-malware-24ea93d9abcb651b.json
+algochat-ai	1.0.0	MAL-2026-20895	https://osv.dev/vulnerability/MAL-2026-20895
 algodoo	*	MAL-2025-14298	https://osv.dev/vulnerability/MAL-2025-14298
 algoera	*	MAL-2025-14299	https://osv.dev/vulnerability/MAL-2025-14299
 algol-achernar-kastra-restart	*	MAL-2025-43429	https://osv.dev/vulnerability/MAL-2025-43429
