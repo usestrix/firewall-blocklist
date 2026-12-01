@@ -3544,6 +3544,7 @@
 @coralxyz/anchor	0.30.2	MAL-2026-13629	https://osv.dev/vulnerability/MAL-2026-13629
 @core-pas/cyb-core	*	MAL-2025-7136	https://osv.dev/vulnerability/MAL-2025-7136
 @core-plp/lib-core-utils	*	MAL-2022-183	https://osv.dev/vulnerability/MAL-2022-183
+@corebridge/data-ui-transform	*	MAL-0000-ghsa-malware-f517eec0bd1179ab	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/@corebridge/data-ui-transform/MAL-0000-ghsa-malware-f517eec0bd1179ab.json
 @corepassinc/remy-core-bin-win32-x64	0.1.0-rc.30	MAL-2026-20299	https://osv.dev/vulnerability/MAL-2026-20299
 @corexium/xbails	0.0.7	MAL-2026-18491	https://osv.dev/vulnerability/MAL-2026-18491
 @cornershop/core	*	MAL-2022-184	https://osv.dev/vulnerability/MAL-2022-184
@@ -8654,6 +8655,9 @@
 @lexisnexisrisk/insider-threat-platform	*	MAL-2026-6629	https://osv.dev/vulnerability/MAL-2026-6629
 @lg-private/mongo-nav	*	MAL-2023-1509	https://osv.dev/vulnerability/MAL-2023-1509
 @li-test/foo	1.0.0	MAL-2024-2387	https://osv.dev/vulnerability/MAL-2024-2387
+@liamcuy/liam	*	MAL-0000-ghsa-malware-d1273625e003781d	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/@liamcuy/liam/MAL-0000-ghsa-malware-d1273625e003781d.json
+@liamcuy/lymmai	*	MAL-0000-ghsa-malware-e96aad1451830790	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/@liamcuy/lymmai/MAL-0000-ghsa-malware-e96aad1451830790.json
+@liamcuy/lymmexc	*	MAL-0000-ghsa-malware-8447ab075a3e9089	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/@liamcuy/lymmexc/MAL-0000-ghsa-malware-8447ab075a3e9089.json
 @liauto/cli	*	MAL-2026-18790	https://osv.dev/vulnerability/MAL-2026-18790
 @liauto/darwin-arm64	*	MAL-2026-18791	https://osv.dev/vulnerability/MAL-2026-18791
 @liauto/darwin-x64	*	MAL-2026-18190	https://osv.dev/vulnerability/MAL-2026-18190
@@ -8791,6 +8795,7 @@
 @lubyzzxmods/baileys	2.0.3	MAL-2026-18862	https://osv.dev/vulnerability/MAL-2026-18862
 @lubyzzxmods/baileys	2.0.4	MAL-2026-18862	https://osv.dev/vulnerability/MAL-2026-18862
 @lucideproxy/svg	*	MAL-2026-15600	https://osv.dev/vulnerability/MAL-2026-15600
+@luckylillia-dev/plugin-nt-protocol	1.0.5	MAL-0000-ghsa-malware-85b5445145a1ff27	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/@luckylillia-dev/plugin-nt-protocol/MAL-0000-ghsa-malware-85b5445145a1ff27.json
 @luckylillia/plugin-nt-protocol	1.0.0	MAL-2026-19986	https://osv.dev/vulnerability/MAL-2026-19986
 @luckylillia/plugin-nt-protocol	1.0.1	MAL-2026-19986	https://osv.dev/vulnerability/MAL-2026-19986
 @lui-ui/lui-nuxt	0.1.1	MAL-2025-191243	https://osv.dev/vulnerability/MAL-2025-191243
@@ -18808,6 +18813,7 @@
 @xxxfnbs21/hello-demo	0.1.8	MAL-2026-17876	https://osv.dev/vulnerability/MAL-2026-17876
 @xyrozero/baileys-mod	8.0.14	MAL-2026-18916	https://osv.dev/vulnerability/MAL-2026-18916
 @xyuxu/i18never	*	MAL-2025-192617	https://osv.dev/vulnerability/MAL-2025-192617
+@xz-bails/baileys	*	MAL-0000-ghsa-malware-c8b72f222a456fe2	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/@xz-bails/baileys/MAL-0000-ghsa-malware-c8b72f222a456fe2.json
 @xz-bails/baileys	6.0.10	MAL-2026-20340	https://osv.dev/vulnerability/MAL-2026-20340
 @xz-bails/baileys	6.0.11	MAL-2026-20340	https://osv.dev/vulnerability/MAL-2026-20340
 @xzvbailss/baileys	*	MAL-2026-19946	https://osv.dev/vulnerability/MAL-2026-19946
@@ -28967,6 +28973,7 @@ ainruohkpglvwsmj	*	MAL-2022-907	https://osv.dev/vulnerability/MAL-2022-907
 ainyahya	*	MAL-2025-14179	https://osv.dev/vulnerability/MAL-2025-14179
 aio-cli-config	*	MAL-2022-908	https://osv.dev/vulnerability/MAL-2022-908
 aio-commerce-lib-app	*	MAL-2026-11022	https://osv.dev/vulnerability/MAL-2026-11022
+aio-commerce-lib-config	*	MAL-0000-ghsa-malware-357225ec8510c532	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/aio-commerce-lib-config/MAL-0000-ghsa-malware-357225ec8510c532.json
 aiohappyeyeballs	0.1.4	MAL-2025-6692	https://osv.dev/vulnerability/MAL-2025-6692
 aiohappyeyeballs	0.1.7	MAL-2025-6692	https://osv.dev/vulnerability/MAL-2025-6692
 aion-web3-eth-iban	*	MAL-2025-14180	https://osv.dev/vulnerability/MAL-2025-14180
@@ -38203,6 +38210,7 @@ awesome-camera	*	MAL-2025-2646	https://osv.dev/vulnerability/MAL-2025-2646
 awesome-cli-logger	1.0.0	MAL-2026-6799	https://osv.dev/vulnerability/MAL-2026-6799
 awesome-cli-logger	1.2.0	MAL-2026-6799	https://osv.dev/vulnerability/MAL-2026-6799
 awesome-icon	*	MAL-2025-15215	https://osv.dev/vulnerability/MAL-2025-15215
+awesome-node-utility-kit	*	MAL-0000-ghsa-malware-0c6eb50eca34fb48	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/awesome-node-utility-kit/MAL-0000-ghsa-malware-0c6eb50eca34fb48.json
 awesome-node-utility-kit	1.1.0	MAL-0000-awesome-node-utility-kit	https://github.com/ossf/malicious-packages/pull/1871
 awesome-terminal	1.0.1	MAL-2026-10407	https://osv.dev/vulnerability/MAL-2026-10407
 awesome-terminal	1.0.2	MAL-2026-10407	https://osv.dev/vulnerability/MAL-2026-10407
@@ -46360,6 +46368,7 @@ build-time-metrics	*	MAL-2026-11252	https://osv.dev/vulnerability/MAL-2026-11252
 build-toolchain	*	MAL-2025-2365	https://osv.dev/vulnerability/MAL-2025-2365
 build-tracker-n5p1	*	MAL-2026-6196	https://osv.dev/vulnerability/MAL-2026-6196
 build-triton-webpack-wezen	*	MAL-2025-140194	https://osv.dev/vulnerability/MAL-2025-140194
+build-ui-utils	*	MAL-0000-ghsa-malware-b8d530f4a8240e06	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/build-ui-utils/MAL-0000-ghsa-malware-b8d530f4a8240e06.json
 build-unuk-uglify-js-configstore	*	MAL-2025-140195	https://osv.dev/vulnerability/MAL-2025-140195
 build-ursa-hugo-pulsar	*	MAL-2025-140196	https://osv.dev/vulnerability/MAL-2025-140196
 build-webdriver-mocha-ganymede-luna	*	MAL-2025-140197	https://osv.dev/vulnerability/MAL-2025-140197
@@ -66411,6 +66420,7 @@ ding123123131	*	MAL-2025-2375	https://osv.dev/vulnerability/MAL-2025-2375
 dingpeng-ui	*	MAL-2025-2376	https://osv.dev/vulnerability/MAL-2025-2376
 dingpengtest-ui	*	MAL-2025-2377	https://osv.dev/vulnerability/MAL-2025-2377
 dinharice-notthedevs	*	MAL-2025-101576	https://osv.dev/vulnerability/MAL-2025-101576
+dinocode-baileys	*	MAL-0000-ghsa-malware-0a1e739125f55c4d	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/dinocode-baileys/MAL-0000-ghsa-malware-0a1e739125f55c4d.json
 dinocode-baileys	*	MAL-2026-20429	https://osv.dev/vulnerability/MAL-2026-20429
 dinotech-auth-utils	10.0.0	MAL-2026-14077	https://osv.dev/vulnerability/MAL-2026-14077
 dinotech-auth-utils	10.0.5	MAL-2026-14077	https://osv.dev/vulnerability/MAL-2026-14077
@@ -75206,6 +75216,7 @@ embarrassing_silverfish_z3n	*	MAL-2025-77887	https://osv.dev/vulnerability/MAL-2
 embarrassing_wallaby_z3n	*	MAL-2025-85046	https://osv.dev/vulnerability/MAL-2025-85046
 embarrassing_wildebeest_z3n	*	MAL-2025-62740	https://osv.dev/vulnerability/MAL-2025-62740
 embarrassing_wolverine_z3n	*	MAL-2025-94232	https://osv.dev/vulnerability/MAL-2025-94232
+embeddable-dashboards	*	MAL-0000-ghsa-malware-79e813af3d796c68	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/embeddable-dashboards/MAL-0000-ghsa-malware-79e813af3d796c68.json
 embedded-finance	*	MAL-2025-19553	https://osv.dev/vulnerability/MAL-2025-19553
 embeddingdistributorlocal	1.0.0	MAL-2024-2292	https://osv.dev/vulnerability/MAL-2024-2292
 embelinux	*	MAL-2025-19554	https://osv.dev/vulnerability/MAL-2025-19554
@@ -124362,6 +124373,7 @@ lib-admin-ui	*	MAL-2022-4296	https://osv.dev/vulnerability/MAL-2022-4296
 lib-automotive-call-cdm	1.12.1	MAL-2025-1042	https://osv.dev/vulnerability/MAL-2025-1042
 lib-bb-html-sanitizer	*	MAL-2021-4	https://osv.dev/vulnerability/MAL-2021-4
 lib-comdig	6.6.6	MAL-2024-2607	https://osv.dev/vulnerability/MAL-2024-2607
+lib-d	*	MAL-0000-ghsa-malware-b68bcf84e3937cc2	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/lib-d/MAL-0000-ghsa-malware-b68bcf84e3937cc2.json
 lib-deepdocs-js	*	MAL-2025-25223	https://osv.dev/vulnerability/MAL-2025-25223
 lib-dynamodb	213.21.24	MAL-2024-9686	https://osv.dev/vulnerability/MAL-2024-9686
 lib-feature-flags-js	*	MAL-2022-4297	https://osv.dev/vulnerability/MAL-2022-4297
@@ -141934,6 +141946,7 @@ my-fallen-fallen-web	*	MAL-2023-1059	https://osv.dev/vulnerability/MAL-2023-1059
 my-fallen-web	*	MAL-2023-1052	https://osv.dev/vulnerability/MAL-2023-1052
 my-first-addon	*	MAL-2025-26946	https://osv.dev/vulnerability/MAL-2025-26946
 my-first-npm-package-1337	1.0.2	MAL-2025-41431	https://osv.dev/vulnerability/MAL-2025-41431
+my-first-project-alice	*	MAL-0000-ghsa-malware-f50771aa8e705edb	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/my-first-project-alice/MAL-0000-ghsa-malware-f50771aa8e705edb.json
 my-gh	*	MAL-2024-7458	https://osv.dev/vulnerability/MAL-2024-7458
 my-headline	*	MAL-2025-4753	https://osv.dev/vulnerability/MAL-2025-4753
 my-internal-util-alpha03	99.9.10	MAL-2025-6864	https://osv.dev/vulnerability/MAL-2025-6864
@@ -146569,6 +146582,7 @@ ng-antui	*	MAL-2025-27455	https://osv.dev/vulnerability/MAL-2025-27455
 ng-browser-info	*	MAL-2022-4842	https://osv.dev/vulnerability/MAL-2022-4842
 ng-bundle	*	MAL-2025-27456	https://osv.dev/vulnerability/MAL-2025-27456
 ng-component-library	*	MAL-2022-4843	https://osv.dev/vulnerability/MAL-2022-4843
+ng-custom-tags-input	*	MAL-0000-ghsa-malware-237e2b852c805e29	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/ng-custom-tags-input/MAL-0000-ghsa-malware-237e2b852c805e29.json
 ng-demo-lib-ts	*	MAL-2025-27457	https://osv.dev/vulnerability/MAL-2025-27457
 ng-dev	20.1.1	MAL-2025-47694	https://osv.dev/vulnerability/MAL-2025-47694
 ng-dev	20.9.1	MAL-2025-47694	https://osv.dev/vulnerability/MAL-2025-47694
@@ -146585,6 +146599,7 @@ ng-logger-test	*	MAL-2025-27460	https://osv.dev/vulnerability/MAL-2025-27460
 ng-search-api	*	MAL-2026-10146	https://osv.dev/vulnerability/MAL-2026-10146
 ng-svenskhandel-incidents	*	MAL-2025-27461	https://osv.dev/vulnerability/MAL-2025-27461
 ng-tds	999999.999999.999999	MAL-2025-41398	https://osv.dev/vulnerability/MAL-2025-41398
+ng-ui-cropper	*	MAL-0000-ghsa-malware-ebe25259c56b6c32	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/ng-ui-cropper/MAL-0000-ghsa-malware-ebe25259c56b6c32.json
 ng-vzbootstrap	*	MAL-2026-1100	https://osv.dev/vulnerability/MAL-2026-1100
 ng-website	*	MAL-2025-27462	https://osv.dev/vulnerability/MAL-2025-27462
 ng-zulutrade-ssr	*	MAL-2023-8031	https://osv.dev/vulnerability/MAL-2023-8031
@@ -150489,6 +150504,7 @@ non-existing-dependency	*	MAL-2024-11923	https://osv.dev/vulnerability/MAL-2024-
 non-modular-buildable	*	MAL-2025-192346	https://osv.dev/vulnerability/MAL-2025-192346
 non-secure	*	MAL-2023-638	https://osv.dev/vulnerability/MAL-2023-638
 non-string-num	*	MAL-2022-4916	https://osv.dev/vulnerability/MAL-2022-4916
+non-stylex-lib	*	MAL-0000-ghsa-malware-cdb98b5277d4947f	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/non-stylex-lib/MAL-0000-ghsa-malware-cdb98b5277d4947f.json
 noname089	3.0.0	MAL-2026-20376	https://osv.dev/vulnerability/MAL-2026-20376
 none123s	*	MAL-2026-7024	https://osv.dev/vulnerability/MAL-2026-7024
 nonenull1	1.0.0	MAL-2026-10090	https://osv.dev/vulnerability/MAL-2026-10090
@@ -173947,6 +173963,7 @@ react-content-parser	*	MAL-2025-47832	https://osv.dev/vulnerability/MAL-2025-478
 react-context-form-tdsss	*	MAL-2026-6512	https://osv.dev/vulnerability/MAL-2026-6512
 react-context-stylizer	*	MAL-2025-31775	https://osv.dev/vulnerability/MAL-2025-31775
 react-copack	*	MAL-2025-48266	https://osv.dev/vulnerability/MAL-2025-48266
+react-copy-lite	*	MAL-0000-ghsa-malware-1104e51273fc1a24	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/react-copy-lite/MAL-0000-ghsa-malware-1104e51273fc1a24.json
 react-corn	*	MAL-2025-31776	https://osv.dev/vulnerability/MAL-2025-31776
 react-count-sync	*	MAL-2026-746	https://osv.dev/vulnerability/MAL-2026-746
 react-data-grid-eppsta	*	MAL-2025-31777	https://osv.dev/vulnerability/MAL-2025-31777
@@ -195262,6 +195279,7 @@ stylesnox	*	MAL-2024-7719	https://osv.dev/vulnerability/MAL-2024-7719
 stylessheet	*	MAL-2024-7473	https://osv.dev/vulnerability/MAL-2024-7473
 stylesshert	*	MAL-2024-7720	https://osv.dev/vulnerability/MAL-2024-7720
 stylesyosx	*	MAL-2024-7474	https://osv.dev/vulnerability/MAL-2024-7474
+stylex-custom-lib	*	MAL-0000-ghsa-malware-120cb79475f29bca	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/stylex-custom-lib/MAL-0000-ghsa-malware-120cb79475f29bca.json
 stylex-monorepo	0.10.1	MAL-2025-1941	https://osv.dev/vulnerability/MAL-2025-1941
 stylex-monorepo	0.10.2	MAL-2025-1941	https://osv.dev/vulnerability/MAL-2025-1941
 stylex-monorepo	0.10.3	MAL-2025-1941	https://osv.dev/vulnerability/MAL-2025-1941
@@ -196520,9 +196538,11 @@ supreme_stoat_z3n	*	MAL-2025-98954	https://osv.dev/vulnerability/MAL-2025-98954
 supreme_tarantula_z3n	*	MAL-2025-58805	https://osv.dev/vulnerability/MAL-2025-58805
 supreme_tern_z3n	*	MAL-2025-109335	https://osv.dev/vulnerability/MAL-2025-109335
 supreme_worm_z3n	*	MAL-2025-117251	https://osv.dev/vulnerability/MAL-2025-117251
+supun-bailey-vip	*	MAL-0000-ghsa-malware-3f25e829440815e5	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/supun-bailey-vip/MAL-0000-ghsa-malware-3f25e829440815e5.json
 supun-baileys	*	MAL-2026-675	https://osv.dev/vulnerability/MAL-2026-675
 supun-baileyz	*	MAL-2026-19019	https://osv.dev/vulnerability/MAL-2026-19019
 supunmd-bail	*	MAL-2026-20006	https://osv.dev/vulnerability/MAL-2026-20006
+supunmd-baileys	*	MAL-0000-ghsa-malware-79253c3e11221d84	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/supunmd-baileys/MAL-0000-ghsa-malware-79253c3e11221d84.json
 supunmd-baileys	0.0.1	MAL-2026-20674	https://osv.dev/vulnerability/MAL-2026-20674
 supxmlparser	*	MAL-2025-49446	https://osv.dev/vulnerability/MAL-2025-49446
 suqin-node-stack	*	MAL-2022-6361	https://osv.dev/vulnerability/MAL-2022-6361
@@ -223950,6 +223970,7 @@ wallarm-design-system	1.1.0	MAL-2026-7434	https://osv.dev/vulnerability/MAL-2026
 wallet-adapter-base	*	MAL-2026-18459	https://osv.dev/vulnerability/MAL-2026-18459
 wallet-adapter-demo	*	MAL-2025-718	https://osv.dev/vulnerability/MAL-2025-718
 wallet-adapter-react	*	MAL-2026-433	https://osv.dev/vulnerability/MAL-2026-433
+wallet-adapter-wallets	*	MAL-0000-ghsa-malware-fb75fffd8eb590d5	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/wallet-adapter-wallets/MAL-0000-ghsa-malware-fb75fffd8eb590d5.json
 wallet-adapter-wallets	1.2.0	MAL-0000-wallet-adapter-wallets	https://github.com/ossf/malicious-packages/pull/1872
 wallet-add-chain	*	MAL-2023-7959	https://osv.dev/vulnerability/MAL-2023-7959
 wallet-agent-ai-radix	1.0.0	MAL-2026-4709	https://osv.dev/vulnerability/MAL-2026-4709
@@ -229879,6 +229900,7 @@ wp-codebox-workspace	9999.99.99	MAL-2026-6458	https://osv.dev/vulnerability/MAL-
 wp-crontrol	*	MAL-2024-12105	https://osv.dev/vulnerability/MAL-2024-12105
 wp-delivery-hero-core-v2	2.2.0	MAL-2024-3962	https://osv.dev/vulnerability/MAL-2024-3962
 wp-delivery-hero-core-v2	2.2.1	MAL-2024-3962	https://osv.dev/vulnerability/MAL-2024-3962
+wp-env	*	MAL-0000-ghsa-malware-1838e2298c49825f	https://github.com/ossf/malicious-packages/blob/c6ec2779d205e8fe7d080a413aabdbe096cf4ab2/osv/malicious/npm/wp-env/MAL-0000-ghsa-malware-1838e2298c49825f.json
 wp-env	1.0.0	MAL-2026-5582	https://osv.dev/vulnerability/MAL-2026-5582
 wp-log	*	MAL-2025-2721	https://osv.dev/vulnerability/MAL-2025-2721
 wp-scripts	*	MAL-2022-7234	https://osv.dev/vulnerability/MAL-2022-7234
