@@ -211323,7 +211323,7 @@ ts-gaussian	3.0.5	MAL-2025-47213	https://osv.dev/vulnerability/MAL-2025-47213
 ts-gaussian	3.0.6	MAL-2025-47213	https://osv.dev/vulnerability/MAL-2025-47213
 ts-genapi	*	MAL-2022-6661	https://osv.dev/vulnerability/MAL-2022-6661
 ts-grok	*	MAL-2026-6321	https://osv.dev/vulnerability/MAL-2026-6321
-ts-hyper-utils	*	MAL-0000-ghsa-malware-344d0df8477b0c89	https://github.com/ossf/malicious-packages/blob/6f6688ae8c8e1be4afce85901fd790dd3541782e/osv/malicious/npm/ts-hyper-utils/MAL-0000-ghsa-malware-344d0df8477b0c89.json
+ts-hyper-utils	*	MAL-2026-20893	https://osv.dev/vulnerability/MAL-2026-20893
 ts-hyper-utils	1.3.0	MAL-0000-ts-hyper-utils	https://github.com/ossf/malicious-packages/pull/1757
 ts-immutable-sdk	*	MAL-2025-5963	https://osv.dev/vulnerability/MAL-2025-5963
 ts-important-stuff	*	MAL-2025-49054	https://osv.dev/vulnerability/MAL-2025-49054
@@ -234997,11 +234997,10 @@ yuji-baileys	*	MAL-2026-1135	https://osv.dev/vulnerability/MAL-2026-1135
 yukiko	*	MAL-2025-40658	https://osv.dev/vulnerability/MAL-2025-40658
 yukistage	1.1.7	MAL-2026-19042	https://osv.dev/vulnerability/MAL-2026-19042
 yuleibest	*	MAL-2025-40659	https://osv.dev/vulnerability/MAL-2025-40659
-yuliawhh	*	MAL-0000-ghsa-malware-521eeb71198c68dd	https://github.com/ossf/malicious-packages/blob/6f6688ae8c8e1be4afce85901fd790dd3541782e/osv/malicious/npm/yuliawhh/MAL-0000-ghsa-malware-521eeb71198c68dd.json
+yuliawhh	*	MAL-2026-19043	https://osv.dev/vulnerability/MAL-2026-19043
 yuliawhh	1.0.0	MAL-0000-louai-yuliawhh	https://github.com/ossf/malicious-packages/pull/1865
 yuliawhh	1.0.1	MAL-0000-louai-yuliawhh	https://github.com/ossf/malicious-packages/pull/1865
 yuliawhh	1.0.2	MAL-0000-louai-yuliawhh	https://github.com/ossf/malicious-packages/pull/1865
-yuliawhh	2.0.0	MAL-2026-19043	https://osv.dev/vulnerability/MAL-2026-19043
 yumlist	*	MAL-2025-40660	https://osv.dev/vulnerability/MAL-2025-40660
 yummy-bolts	1.0.0	MAL-2026-19107	https://osv.dev/vulnerability/MAL-2026-19107
 yummy-bolts	1.1.0	MAL-2026-19107	https://osv.dev/vulnerability/MAL-2026-19107
