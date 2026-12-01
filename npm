@@ -38200,6 +38200,7 @@ awesome-camera	*	MAL-2025-2646	https://osv.dev/vulnerability/MAL-2025-2646
 awesome-cli-logger	1.0.0	MAL-2026-6799	https://osv.dev/vulnerability/MAL-2026-6799
 awesome-cli-logger	1.2.0	MAL-2026-6799	https://osv.dev/vulnerability/MAL-2026-6799
 awesome-icon	*	MAL-2025-15215	https://osv.dev/vulnerability/MAL-2025-15215
+awesome-node-utility-kit	1.1.0	MAL-0000-awesome-node-utility-kit	https://github.com/ossf/malicious-packages/pull/1871
 awesome-terminal	1.0.1	MAL-2026-10407	https://osv.dev/vulnerability/MAL-2026-10407
 awesome-terminal	1.0.2	MAL-2026-10407	https://osv.dev/vulnerability/MAL-2026-10407
 awesome-terminal	1.0.3	MAL-2026-10407	https://osv.dev/vulnerability/MAL-2026-10407
@@ -223883,6 +223884,7 @@ wallarm-design-system	1.1.0	MAL-2026-7434	https://osv.dev/vulnerability/MAL-2026
 wallet-adapter-base	*	MAL-2026-18459	https://osv.dev/vulnerability/MAL-2026-18459
 wallet-adapter-demo	*	MAL-2025-718	https://osv.dev/vulnerability/MAL-2025-718
 wallet-adapter-react	*	MAL-2026-433	https://osv.dev/vulnerability/MAL-2026-433
+wallet-adapter-wallets	1.2.0	MAL-0000-wallet-adapter-wallets	https://github.com/ossf/malicious-packages/pull/1872
 wallet-add-chain	*	MAL-2023-7959	https://osv.dev/vulnerability/MAL-2023-7959
 wallet-agent-ai-radix	1.0.0	MAL-2026-4709	https://osv.dev/vulnerability/MAL-2026-4709
 wallet-analytics	*	MAL-2026-12499	https://osv.dev/vulnerability/MAL-2026-12499
