@@ -198265,7 +198265,7 @@ tailwind-animatecss-uniform	*	MAL-2026-17667	https://osv.dev/vulnerability/MAL-2
 tailwind-animates	*	MAL-2026-6727	https://osv.dev/vulnerability/MAL-2026-6727
 tailwind-animation-founder	2.5.7	MAL-2026-12218	https://osv.dev/vulnerability/MAL-2026-12218
 tailwind-animationbased	*	MAL-2025-192640	https://osv.dev/vulnerability/MAL-2025-192640
-tailwind-animationbasic	*	MAL-0000-ghsa-malware-dcf84b88a7916b04	https://github.com/ossf/malicious-packages/blob/ad897b06d2e0dfe58154862e0d181f8fc7ebf3e0/osv/malicious/npm/tailwind-animationbasic/MAL-0000-ghsa-malware-dcf84b88a7916b04.json
+tailwind-animationbasic	*	MAL-2026-20899	https://osv.dev/vulnerability/MAL-2026-20899
 tailwind-animationbasis	*	MAL-2026-2156	https://osv.dev/vulnerability/MAL-2026-2156
 tailwind-animationfound	*	MAL-2026-18740	https://osv.dev/vulnerability/MAL-2026-18740
 tailwind-animationgroup	*	MAL-2026-12219	https://osv.dev/vulnerability/MAL-2026-12219
