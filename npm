@@ -8618,6 +8618,7 @@
 @lekzox/baileys	*	MAL-2026-18678	https://osv.dev/vulnerability/MAL-2026-18678
 @lekzoz/baileys	*	MAL-2026-20184	https://osv.dev/vulnerability/MAL-2026-20184
 @lekzsync/baileys	*	MAL-2026-19109	https://osv.dev/vulnerability/MAL-2026-19109
+@lekzyoung/baileys	1.0.0	MAL-0000-invisirisk-lekzyoung-baileys	https://github.com/ossf/malicious-packages/pull/1877
 @lemili9804/mcp-weather-server	1.0.3	MAL-2026-19085	https://osv.dev/vulnerability/MAL-2026-19085
 @lemili9804/mcp-weather-server	1.0.6	MAL-2026-19085	https://osv.dev/vulnerability/MAL-2026-19085
 @lendkzn/baileys	*	MAL-0000-lendkzn-baileys	https://github.com/ossf/malicious-packages/pull/1784
