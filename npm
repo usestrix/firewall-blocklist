@@ -72007,6 +72007,7 @@ ehance-assistant33	1.0.1	MAL-2026-1722	https://osv.dev/vulnerability/MAL-2026-17
 ehouse	*	MAL-2025-19262	https://osv.dev/vulnerability/MAL-2025-19262
 ehquvdznyglmrpxb	*	MAL-2025-19263	https://osv.dev/vulnerability/MAL-2025-19263
 ehxjimturwyqnzbk	*	MAL-2025-19264	https://osv.dev/vulnerability/MAL-2025-19264
+eicar	1.0.0	MAL-0000-ghsa-malware-91707421ae82cd22	https://github.com/ossf/malicious-packages/blob/e5cfa508a5643dd90ceff0a0e375265ea14693bf/osv/malicious/npm/eicar/MAL-0000-ghsa-malware-91707421ae82cd22.json
 eigenlayer-middleware	*	MAL-2025-3237	https://osv.dev/vulnerability/MAL-2025-3237
 eigenlayer-sdk	*	MAL-2026-19210	https://osv.dev/vulnerability/MAL-2026-19210
 eigenstate-archaeogenetics-singularitarianism-socketio	*	MAL-2025-44094	https://osv.dev/vulnerability/MAL-2025-44094
