@@ -4973,7 +4973,7 @@ friendly-greeting-tools	0.3.7	MAL-2026-17416	https://osv.dev/vulnerability/MAL-2
 friendly-tools	0.1	MAL-2026-17419	https://osv.dev/vulnerability/MAL-2026-17419
 friendly-tools	0.2	MAL-2026-17419	https://osv.dev/vulnerability/MAL-2026-17419
 friendlyproxies	1.0	MAL-2024-5165	https://osv.dev/vulnerability/MAL-2024-5165
-frint	*	MAL-0000-frint-chocopoc	https://github.com/ossf/malicious-packages/pull/1868
+frint	*	MAL-0000-frint-chocopoc	https://github.com/ossf/malicious-packages/blob/f6b987bf85fef7269daf8fbba2321cd1e6701f1f/osv/malicious/pypi/frint/MAL-0000-frint-chocopoc.json
 fromthehotel-poems	0.1.0	MAL-2026-17897	https://osv.dev/vulnerability/MAL-2026-17897
 fromwherebitch	0.1.3	MAL-2025-191735	https://osv.dev/vulnerability/MAL-2025-191735
 frqetrade	*	MAL-2023-1850	https://osv.dev/vulnerability/MAL-2023-1850
@@ -14236,7 +14236,7 @@ sklern	0.0.7	MAL-2026-4768	https://osv.dev/vulnerability/MAL-2026-4768
 sklern	0.0.8	MAL-2026-4768	https://osv.dev/vulnerability/MAL-2026-4768
 sklern	0.0.9	MAL-2026-4768	https://osv.dev/vulnerability/MAL-2026-4768
 skydeo	1.0.0	MAL-2026-815	https://osv.dev/vulnerability/MAL-2026-815
-skytext	*	MAL-0000-skytext-chocopoc	https://github.com/ossf/malicious-packages/pull/1868
+skytext	*	MAL-0000-skytext-chocopoc	https://github.com/ossf/malicious-packages/blob/f6b987bf85fef7269daf8fbba2321cd1e6701f1f/osv/malicious/pypi/skytext/MAL-0000-skytext-chocopoc.json
 sl-pgp	2.2160.0	MAL-2026-5823	https://osv.dev/vulnerability/MAL-2026-5823
 slana	*	MAL-2023-2270	https://osv.dev/vulnerability/MAL-2023-2270
 slatejob	0.1.0	MAL-2026-18237	https://osv.dev/vulnerability/MAL-2026-18237
@@ -14244,7 +14244,7 @@ sleenium	*	MAL-2023-2271	https://osv.dev/vulnerability/MAL-2023-2271
 slide-tc	0.0.0.1	MAL-2025-2998	https://osv.dev/vulnerability/MAL-2025-2998
 slintscreen	0.1.0	MAL-2024-6016	https://osv.dev/vulnerability/MAL-2024-6016
 sloana	*	MAL-2023-2272	https://osv.dev/vulnerability/MAL-2023-2272
-slogsec	*	MAL-0000-slogsec-chocopoc	https://github.com/ossf/malicious-packages/pull/1868
+slogsec	*	MAL-0000-slogsec-chocopoc	https://github.com/ossf/malicious-packages/blob/f6b987bf85fef7269daf8fbba2321cd1e6701f1f/osv/malicious/pypi/slogsec/MAL-0000-slogsec-chocopoc.json
 smart-scheduler	0.1.0	MAL-2025-191661	https://osv.dev/vulnerability/MAL-2025-191661
 smart-scheduler	0.1.1	MAL-2025-191661	https://osv.dev/vulnerability/MAL-2025-191661
 smart-scheduler	0.1.2	MAL-2025-191661	https://osv.dev/vulnerability/MAL-2025-191661
