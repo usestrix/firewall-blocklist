@@ -56110,6 +56110,7 @@ combative_wren_z3n	*	MAL-2025-113179	https://osv.dev/vulnerability/MAL-2025-1131
 combine_assets_store	*	MAL-2025-1079	https://osv.dev/vulnerability/MAL-2025-1079
 combined-baileys	1.0.0	MAL-0000-combined-baileys	https://github.com/ossf/malicious-packages/pull/1859
 combined-baileys	1.0.1	MAL-0000-combined-baileys	https://github.com/ossf/malicious-packages/pull/1859
+combined-baileys	1.1.4	MAL-0000-invisirisk-combined-baileys	https://github.com/ossf/malicious-packages/pull/1878
 combined-silver-cockroach	*	MAL-2025-67312	https://osv.dev/vulnerability/MAL-2025-67312
 combined-yellow-dingo	*	MAL-2025-67313	https://osv.dev/vulnerability/MAL-2025-67313
 combined_barnacle_z3n	*	MAL-2025-77377	https://osv.dev/vulnerability/MAL-2025-77377
