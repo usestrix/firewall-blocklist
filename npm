@@ -136766,7 +136766,6 @@ micropilot	*	MAL-2025-2515	https://osv.dev/vulnerability/MAL-2025-2515
 microservice-common	*	MAL-2022-4583	https://osv.dev/vulnerability/MAL-2022-4583
 microsites-ui-hudsons-bay-french	*	MAL-2022-4584	https://osv.dev/vulnerability/MAL-2022-4584
 microsoft-agents-auth-service	*	MAL-2026-3322	https://osv.dev/vulnerability/MAL-2026-3322
-microsoft-applicationinsights-common	*	MAL-0000-ghsa-malware-a19f753517f3f43e	https://github.com/ossf/malicious-packages/blob/89e8a8c26a3cb82b28035e09527032d1c7add8b9/osv/malicious/npm/microsoft-applicationinsights-common/MAL-0000-ghsa-malware-a19f753517f3f43e.json
 microsoft-applicationinsights-common	*	MAL-2026-3650	https://osv.dev/vulnerability/MAL-2026-3650
 microsoft-authentication-libraries-for-js	*	MAL-2025-1149	https://osv.dev/vulnerability/MAL-2025-1149
 microsoft-bonsai-api	9.9.9	MAL-2025-6826	https://osv.dev/vulnerability/MAL-2025-6826
@@ -140218,8 +140217,7 @@ ms-affiliate-links	*	MAL-2026-2643	https://osv.dev/vulnerability/MAL-2026-2643
 ms-azuretools.vscode-azureresourcegroups	*	MAL-2025-26830	https://osv.dev/vulnerability/MAL-2025-26830
 ms-client-portal	*	MAL-2026-18449	https://osv.dev/vulnerability/MAL-2026-18449
 ms-faber-logicservice	*	MAL-2025-26831	https://osv.dev/vulnerability/MAL-2025-26831
-ms-graph-client	*	MAL-0000-ghsa-malware-60b4707cc5384a5f	https://github.com/ossf/malicious-packages/blob/89e8a8c26a3cb82b28035e09527032d1c7add8b9/osv/malicious/npm/ms-graph-client/MAL-0000-ghsa-malware-60b4707cc5384a5f.json
-ms-graph-types	*	MAL-0000-ghsa-malware-89f56719b018576d	https://github.com/ossf/malicious-packages/blob/89e8a8c26a3cb82b28035e09527032d1c7add8b9/osv/malicious/npm/ms-graph-types/MAL-0000-ghsa-malware-89f56719b018576d.json
+ms-graph-client	*	MAL-2026-20894	https://osv.dev/vulnerability/MAL-2026-20894
 ms-graph-types	*	MAL-2026-3651	https://osv.dev/vulnerability/MAL-2026-3651
 ms-gsl	*	MAL-2025-45239	https://osv.dev/vulnerability/MAL-2025-45239
 ms-nicky-baileys	2.0.3	MAL-2026-18993	https://osv.dev/vulnerability/MAL-2026-18993
