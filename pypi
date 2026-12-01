@@ -14107,6 +14107,7 @@ shellapp1	0.1.0	MAL-2026-20760	https://osv.dev/vulnerability/MAL-2026-20760
 shellexec	1.0.4	MAL-2024-6001	https://osv.dev/vulnerability/MAL-2024-6001
 shelley	0.1	MAL-2025-983	https://osv.dev/vulnerability/MAL-2025-983
 shellgrip	0.1.0	MAL-2026-18146	https://osv.dev/vulnerability/MAL-2026-18146
+shenghuo2-getshell	0.0.1	MAL-0000-shenghuo2-getshell	https://github.com/ossf/malicious-packages/pull/1873
 sher-net	0.0.1	MAL-2026-2839	https://osv.dev/vulnerability/MAL-2026-2839
 sher-server-tool	0.0.1	MAL-2026-2840	https://osv.dev/vulnerability/MAL-2026-2840
 sherm	0.0.1	MAL-2024-6002	https://osv.dev/vulnerability/MAL-2024-6002
