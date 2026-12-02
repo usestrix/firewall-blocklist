@@ -117350,6 +117350,8 @@ kasms	1.0.4	MAL-2023-1494	https://osv.dev/vulnerability/MAL-2023-1494
 kasms	1.0.5	MAL-2023-1494	https://osv.dev/vulnerability/MAL-2023-1494
 kasms	1.0.6	MAL-2023-1494	https://osv.dev/vulnerability/MAL-2023-1494
 kasms	1.0.8	MAL-2023-1494	https://osv.dev/vulnerability/MAL-2023-1494
+kaspacore-lib	1.0.1	MAL-0000-chainguard-kaspacore-lib	https://github.com/ossf/malicious-packages/pull/1895
+kaspacore-lib	1.1.1	MAL-0000-chainguard-kaspacore-lib	https://github.com/ossf/malicious-packages/pull/1895
 kastjs	*	MAL-2022-4116	https://osv.dev/vulnerability/MAL-2022-4116
 kastra-entanglement-lint-staged-wormhole	*	MAL-2025-44845	https://osv.dev/vulnerability/MAL-2025-44845
 kastra-flare-wasat-nodemon	*	MAL-2025-24337	https://osv.dev/vulnerability/MAL-2025-24337
