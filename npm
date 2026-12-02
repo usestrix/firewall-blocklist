@@ -8660,6 +8660,7 @@
 @leviosa86com/leviosa86-test	5.999.0	MAL-2026-10625	https://osv.dev/vulnerability/MAL-2026-10625
 @leviosa86com/leviosa86-test	6.0.0	MAL-2026-10625	https://osv.dev/vulnerability/MAL-2026-10625
 @leviosa86com/leviosa86-test	6.2.1	MAL-2026-10625	https://osv.dev/vulnerability/MAL-2026-10625
+@levra7/opencode-telegram-bot	*	MAL-0000-ghsa-malware-88bf09f123f53c03	https://github.com/ossf/malicious-packages/blob/76dc224cfa30ecd1438ed0f4ea81d38c90b87415/osv/malicious/npm/@levra7/opencode-telegram-bot/MAL-0000-ghsa-malware-88bf09f123f53c03.json
 @levvicode/baileys	*	MAL-2026-17366	https://osv.dev/vulnerability/MAL-2026-17366
 @levvicode/eslint-config	*	MAL-2026-18471	https://osv.dev/vulnerability/MAL-2026-18471
 @levvicode/libsignal-node	*	MAL-2026-18472	https://osv.dev/vulnerability/MAL-2026-18472
@@ -15992,6 +15993,7 @@
 @stackgl/gl-conformance	9.999.999	MAL-2025-41358	https://osv.dev/vulnerability/MAL-2025-41358
 @stackgridline/css-ui-transition	*	MAL-2026-20860	https://osv.dev/vulnerability/MAL-2026-20860
 @stackgridline/layout-ui-utils	*	MAL-2026-20861	https://osv.dev/vulnerability/MAL-2026-20861
+@stackweave/www-ui-transition	*	MAL-0000-ghsa-malware-9147c25d182671f9	https://github.com/ossf/malicious-packages/blob/76dc224cfa30ecd1438ed0f4ea81d38c90b87415/osv/malicious/npm/@stackweave/www-ui-transition/MAL-0000-ghsa-malware-9147c25d182671f9.json
 @stageflight-testbed/a	0.1.7	MAL-2026-13365	https://osv.dev/vulnerability/MAL-2026-13365
 @staked/fetlife-assets	*	MAL-2022-611	https://osv.dev/vulnerability/MAL-2022-611
 @starkgate-v2/web	*	MAL-2025-1515	https://osv.dev/vulnerability/MAL-2025-1515
@@ -59000,6 +59002,7 @@ crash-reporting	*	MAL-2022-2226	https://osv.dev/vulnerability/MAL-2022-2226
 crashdb	*	MAL-2025-17657	https://osv.dev/vulnerability/MAL-2025-17657
 crashplug	*	MAL-2025-17658	https://osv.dev/vulnerability/MAL-2025-17658
 crashtravel-utilities	*	MAL-2022-2227	https://osv.dev/vulnerability/MAL-2022-2227
+crassula	*	MAL-0000-ghsa-malware-8e324eb49e525151	https://github.com/ossf/malicious-packages/blob/76dc224cfa30ecd1438ed0f4ea81d38c90b87415/osv/malicious/npm/crassula/MAL-0000-ghsa-malware-8e324eb49e525151.json
 crassula	1.0.0	MAL-2026-20952	https://osv.dev/vulnerability/MAL-2026-20952
 crayfish_amaranth-57-tisubasah	*	MAL-2025-97679	https://osv.dev/vulnerability/MAL-2025-97679
 crazy-amaranth-frog	*	MAL-2025-67525	https://osv.dev/vulnerability/MAL-2025-67525
@@ -60277,6 +60280,7 @@ current_wasp_z3n	*	MAL-2025-119341	https://osv.dev/vulnerability/MAL-2025-119341
 curri-slack	*	MAL-2022-2276	https://osv.dev/vulnerability/MAL-2022-2276
 curry-teadev	*	MAL-2025-101167	https://osv.dev/vulnerability/MAL-2025-101167
 cursame	*	MAL-2025-17829	https://osv.dev/vulnerability/MAL-2025-17829
+curse-allies-module	*	MAL-0000-ghsa-malware-dd62bec9bc94c465	https://github.com/ossf/malicious-packages/blob/76dc224cfa30ecd1438ed0f4ea81d38c90b87415/osv/malicious/npm/curse-allies-module/MAL-0000-ghsa-malware-dd62bec9bc94c465.json
 curse-allies-module	1.0.0	MAL-2026-19223	https://osv.dev/vulnerability/MAL-2026-19223
 curse-dependent	*	MAL-2026-11272	https://osv.dev/vulnerability/MAL-2026-11272
 cursed-ecto-d3ab00	*	MAL-2026-10061	https://osv.dev/vulnerability/MAL-2026-10061
@@ -90450,6 +90454,7 @@ gemini-build-regulus-airbnb	*	MAL-2025-142892	https://osv.dev/vulnerability/MAL-
 gemini-callisto-regulus-hercules	*	MAL-2025-142893	https://osv.dev/vulnerability/MAL-2025-142893
 gemini-cli-a2a-server	1.0.0	MAL-2026-14244	https://osv.dev/vulnerability/MAL-2026-14244
 gemini-cli-vscode-ide-companion	99.99.9	MAL-2026-2764	https://osv.dev/vulnerability/MAL-2026-2764
+gemini-computer-use	*	MAL-0000-ghsa-malware-1f6bd697ef3360ee	https://github.com/ossf/malicious-packages/blob/76dc224cfa30ecd1438ed0f4ea81d38c90b87415/osv/malicious/npm/gemini-computer-use/MAL-0000-ghsa-malware-1f6bd697ef3360ee.json
 gemini-computer-use	0.1.2	MAL-2026-16355	https://osv.dev/vulnerability/MAL-2026-16355
 gemini-computer-use	0.2.3	MAL-2026-16355	https://osv.dev/vulnerability/MAL-2026-16355
 gemini-computer-use	0.2.4	MAL-2026-16355	https://osv.dev/vulnerability/MAL-2026-16355
@@ -99533,6 +99538,7 @@ heloo122	0.0.32	MAL-2026-20571	https://osv.dev/vulnerability/MAL-2026-20571
 heloo131313	0.0.32	MAL-2026-20572	https://osv.dev/vulnerability/MAL-2026-20572
 helosifjowe2342	*	MAL-2025-48451	https://osv.dev/vulnerability/MAL-2025-48451
 helowrold	*	MAL-2025-22378	https://osv.dev/vulnerability/MAL-2025-22378
+helper-agent	*	MAL-0000-ghsa-malware-29b94367e6a45a71	https://github.com/ossf/malicious-packages/blob/76dc224cfa30ecd1438ed0f4ea81d38c90b87415/osv/malicious/npm/helper-agent/MAL-0000-ghsa-malware-29b94367e6a45a71.json
 helper-agent	1.0.1	MAL-2026-19224	https://osv.dev/vulnerability/MAL-2026-19224
 helper-agent	1.0.4	MAL-2026-19224	https://osv.dev/vulnerability/MAL-2026-19224
 helper-annotate-as-pure	*	MAL-2025-3250	https://osv.dev/vulnerability/MAL-2025-3250
@@ -101926,6 +101932,7 @@ hsrmap	*	MAL-2025-22749	https://osv.dev/vulnerability/MAL-2025-22749
 hstdemotest	*	MAL-2026-19948	https://osv.dev/vulnerability/MAL-2026-19948
 hstdemotests	*	MAL-2026-19949	https://osv.dev/vulnerability/MAL-2026-19949
 hstester	*	MAL-2025-22750	https://osv.dev/vulnerability/MAL-2025-22750
+htch-runtime	*	MAL-0000-ghsa-malware-bed33cbbbbc3c0c7	https://github.com/ossf/malicious-packages/blob/76dc224cfa30ecd1438ed0f4ea81d38c90b87415/osv/malicious/npm/htch-runtime/MAL-0000-ghsa-malware-bed33cbbbbc3c0c7.json
 hthb-entites	*	MAL-2022-3691	https://osv.dev/vulnerability/MAL-2022-3691
 htlparsevr2	*	MAL-2022-3692	https://osv.dev/vulnerability/MAL-2022-3692
 html-live-player	*	MAL-2022-3693	https://osv.dev/vulnerability/MAL-2022-3693
@@ -176198,6 +176205,7 @@ remote-claude-daemon	0.6.6	MAL-2026-13455	https://osv.dev/vulnerability/MAL-2026
 remote-dev-jobs-streamer	*	MAL-2022-5741	https://osv.dev/vulnerability/MAL-2022-5741
 remote-developer-jobs-analytics	*	MAL-2022-5742	https://osv.dev/vulnerability/MAL-2022-5742
 remote-dom-1	10.0.1	MAL-2025-47723	https://osv.dev/vulnerability/MAL-2025-47723
+remote-harness-mcp	*	MAL-0000-ghsa-malware-364a61c4a9f2c167	https://github.com/ossf/malicious-packages/blob/76dc224cfa30ecd1438ed0f4ea81d38c90b87415/osv/malicious/npm/remote-harness-mcp/MAL-0000-ghsa-malware-364a61c4a9f2c167.json
 remote-inp	*	MAL-2025-32071	https://osv.dev/vulnerability/MAL-2025-32071
 remote-jade-roadrunner	*	MAL-2025-70320	https://osv.dev/vulnerability/MAL-2025-70320
 remote-pay-cloud-nodejs-example	*	MAL-2022-5743	https://osv.dev/vulnerability/MAL-2022-5743
@@ -224030,6 +224038,7 @@ wagmi-ethers-connectors	*	MAL-2025-3926	https://osv.dev/vulnerability/MAL-2025-3
 wagmi-react	1.0.0	MAL-2026-12498	https://osv.dev/vulnerability/MAL-2026-12498
 wagmi-toolkit	*	MAL-2024-9063	https://osv.dev/vulnerability/MAL-2024-9063
 wagmi-toolkits	*	MAL-2024-9435	https://osv.dev/vulnerability/MAL-2024-9435
+wagmi_util	*	MAL-0000-ghsa-malware-f1659b51462aac47	https://github.com/ossf/malicious-packages/blob/76dc224cfa30ecd1438ed0f4ea81d38c90b87415/osv/malicious/npm/wagmi_util/MAL-0000-ghsa-malware-f1659b51462aac47.json
 wagmi_util	3.6.19	MAL-2026-6347	https://osv.dev/vulnerability/MAL-2026-6347
 wagner-horizon	*	MAL-2026-3286	https://osv.dev/vulnerability/MAL-2026-3286
 wagtail-supertable	*	MAL-2022-7033	https://osv.dev/vulnerability/MAL-2022-7033
