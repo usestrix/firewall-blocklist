@@ -12661,7 +12661,7 @@ reuests	*	MAL-2022-7441	https://osv.dev/vulnerability/MAL-2022-7441
 reuests-toolbelt	*	MAL-2023-2184	https://osv.dev/vulnerability/MAL-2023-2184
 reultra	*	MAL-2023-5930	https://osv.dev/vulnerability/MAL-2023-5930
 reuqests-toolbelt	*	MAL-2023-2185	https://osv.dev/vulnerability/MAL-2023-2185
-reuquests	2.28.2	MAL-0000-reuquests	https://github.com/ossf/malicious-packages/pull/1882
+reuquests	2.28.2	MAL-0000-reuquests	https://github.com/ossf/malicious-packages/blob/3430293b326058ba8a2ea6766dff4d4da067f1f1/osv/malicious/pypi/reuquests/MAL-0000-reuquests.json
 reverse-shell	0.1	MAL-2024-10155	https://osv.dev/vulnerability/MAL-2024-10155
 reverse-shell	0.2	MAL-2024-10155	https://osv.dev/vulnerability/MAL-2024-10155
 reverse-shell	0.3	MAL-2024-10155	https://osv.dev/vulnerability/MAL-2024-10155
