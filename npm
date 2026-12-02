@@ -18114,6 +18114,7 @@
 @vreden-team/baileys	*	MAL-2025-190599	https://osv.dev/vulnerability/MAL-2025-190599
 @vrtoeni/shared	*	MAL-2022-710	https://osv.dev/vulnerability/MAL-2022-710
 @vscode-bicep-ui/components	*	MAL-2025-48475	https://osv.dev/vulnerability/MAL-2025-48475
+@vsxid/furina-baileys	1.0.0	MAL-0000-louai-furina-baileys	https://github.com/ossf/malicious-packages/pull/1888
 @vtim/xss-poc	*	MAL-2026-1440	https://osv.dev/vulnerability/MAL-2026-1440
 @vtmn-play/react	*	MAL-2026-4464	https://osv.dev/vulnerability/MAL-2026-4464
 @vucod/email	0.0.3	MAL-2025-191388	https://osv.dev/vulnerability/MAL-2025-191388
