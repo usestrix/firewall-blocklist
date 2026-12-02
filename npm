@@ -57420,8 +57420,8 @@ confusedatma	6.0.0	MAL-2023-1144	https://osv.dev/vulnerability/MAL-2023-1144
 confusedatma	9.9.9	MAL-2023-1144	https://osv.dev/vulnerability/MAL-2023-1144
 confuseddeps	9.9.9	MAL-2023-1145	https://osv.dev/vulnerability/MAL-2023-1145
 confusion-1337	*	MAL-2023-205	https://osv.dev/vulnerability/MAL-2023-205
-confusion-pkg	99.9.9	MAL-0000-amazon-inspector-3ba0d2c8426dc85a	https://github.com/ossf/malicious-packages/blob/979d83753d1f3fcea4124a68a7a1ac93fb0e9cab/osv/malicious/npm/confusion-pkg/MAL-0000-amazon-inspector-3ba0d2c8426dc85a.json
 confusion-pkg	99.9.9	MAL-0000-invisirisk-confusion-pkg	https://github.com/ossf/malicious-packages/pull/1886
+confusion-pkg	99.9.9	MAL-2026-20956	https://osv.dev/vulnerability/MAL-2026-20956
 confusiontestt	1.0.0	MAL-2024-1018	https://osv.dev/vulnerability/MAL-2024-1018
 confx1789550882	1.0.0	MAL-2026-16260	https://osv.dev/vulnerability/MAL-2026-16260
 congqian	*	MAL-2025-17486	https://osv.dev/vulnerability/MAL-2025-17486
@@ -58663,8 +58663,8 @@ cors-zenobia-dagda-lint	*	MAL-2025-186321	https://osv.dev/vulnerability/MAL-2025
 cors.js	*	MAL-2022-2209	https://osv.dev/vulnerability/MAL-2022-2209
 cors_error_preventor	*	MAL-2025-2102	https://osv.dev/vulnerability/MAL-2025-2102
 corsair-module	99.0.0	MAL-2026-2346	https://osv.dev/vulnerability/MAL-2026-2346
-corsair-nav	99.9.9	MAL-0000-amazon-inspector-85f16c472919a469	https://github.com/ossf/malicious-packages/blob/979d83753d1f3fcea4124a68a7a1ac93fb0e9cab/osv/malicious/npm/corsair-nav/MAL-0000-amazon-inspector-85f16c472919a469.json
 corsair-nav	99.9.9	MAL-0000-invisirisk-corsair-nav	https://github.com/ossf/malicious-packages/pull/1886
+corsair-nav	99.9.9	MAL-2026-20957	https://osv.dev/vulnerability/MAL-2026-20957
 corstoken	*	MAL-2026-1051	https://osv.dev/vulnerability/MAL-2026-1051
 cortana-md-bot	*	MAL-2026-1393	https://osv.dev/vulnerability/MAL-2026-1393
 cortana-md-engine	1.4.6	MAL-2026-17323	https://osv.dev/vulnerability/MAL-2026-17323
@@ -110649,8 +110649,8 @@ itembuyer	*	MAL-2025-23462	https://osv.dev/vulnerability/MAL-2025-23462
 items-validator	*	MAL-2026-17235	https://osv.dev/vulnerability/MAL-2026-17235
 itemsound	*	MAL-2025-23463	https://osv.dev/vulnerability/MAL-2025-23463
 itemsselector	1.0.0	MAL-2023-1215	https://osv.dev/vulnerability/MAL-2023-1215
-iter-9-smee	99.9.9	MAL-0000-amazon-inspector-fb03ada5e7ce08c1	https://github.com/ossf/malicious-packages/blob/979d83753d1f3fcea4124a68a7a1ac93fb0e9cab/osv/malicious/npm/iter-9-smee/MAL-0000-amazon-inspector-fb03ada5e7ce08c1.json
 iter-9-smee	99.9.9	MAL-0000-invisirisk-iter-9-smee	https://github.com/ossf/malicious-packages/pull/1886
+iter-9-smee	99.9.9	MAL-2026-20958	https://osv.dev/vulnerability/MAL-2026-20958
 iterationplan	*	MAL-2025-4090	https://osv.dev/vulnerability/MAL-2025-4090
 itfd	1.0.0	MAL-2023-1216	https://osv.dev/vulnerability/MAL-2023-1216
 itfd	1.0.1	MAL-2023-1216	https://osv.dev/vulnerability/MAL-2023-1216
