@@ -11917,7 +11917,7 @@
 @onum-releases/shared-components	1.0.3	MAL-2026-6126	https://osv.dev/vulnerability/MAL-2026-6126
 @onum-releases/utils	1.0.1	MAL-2026-6127	https://osv.dev/vulnerability/MAL-2026-6127
 @onum-releases/utils	1.0.2	MAL-2026-6127	https://osv.dev/vulnerability/MAL-2026-6127
-@onyxim/math	1.0.2	MAL-0000-math	https://github.com/ossf/malicious-packages/blob/3430293b326058ba8a2ea6766dff4d4da067f1f1/osv/malicious/npm/@onyxim/math/MAL-0000-math.json
+@onyxim/math	1.0.2	MAL-2026-20953	https://osv.dev/vulnerability/MAL-2026-20953
 @op-microfrontends/config	*	MAL-2026-2590	https://osv.dev/vulnerability/MAL-2026-2590
 @opap/player-kyc-widget	*	MAL-2026-14387	https://osv.dev/vulnerability/MAL-2026-14387
 @open-banking/cabinet-providers	*	MAL-2026-5392	https://osv.dev/vulnerability/MAL-2026-5392
@@ -228328,7 +228328,7 @@ winjstodo	*	MAL-2025-39324	https://osv.dev/vulnerability/MAL-2025-39324
 winks.tunnelsql	*	MAL-2026-18785	https://osv.dev/vulnerability/MAL-2026-18785
 winlibre	*	MAL-2025-39325	https://osv.dev/vulnerability/MAL-2025-39325
 winradio	*	MAL-2025-39326	https://osv.dev/vulnerability/MAL-2025-39326
-winscanupdate	1.0.0	MAL-0000-winscanupdate	https://github.com/ossf/malicious-packages/blob/3430293b326058ba8a2ea6766dff4d4da067f1f1/osv/malicious/npm/winscanupdate/MAL-0000-winscanupdate.json
+winscanupdate	1.0.0	MAL-2026-20954	https://osv.dev/vulnerability/MAL-2026-20954
 winstem-logging	1.0.1	MAL-2025-47743	https://osv.dev/vulnerability/MAL-2025-47743
 winston-adonis-dotenv-parse-variables-dagda	*	MAL-2025-190328	https://osv.dev/vulnerability/MAL-2025-190328
 winston-antares-lyra-javascript	*	MAL-2025-149476	https://osv.dev/vulnerability/MAL-2025-149476
