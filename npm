@@ -40251,6 +40251,7 @@ base-ui-vue3	*	MAL-2026-270	https://osv.dev/vulnerability/MAL-2026-270
 base-upload	*	MAL-2025-15494	https://osv.dev/vulnerability/MAL-2025-15494
 base-x-64	*	MAL-2026-2320	https://osv.dev/vulnerability/MAL-2026-2320
 base-x-ts	*	MAL-2026-11246	https://osv.dev/vulnerability/MAL-2026-11246
+base128-x58	*	MAL-0000-ghsa-malware-bffc2602da451c0c	https://github.com/ossf/malicious-packages/blob/5edf5e499413b1164c04557bcb30ab34535abde6/osv/malicious/npm/base128-x58/MAL-0000-ghsa-malware-bffc2602da451c0c.json
 base128-x58	*	MAL-2026-20034	https://osv.dev/vulnerability/MAL-2026-20034
 base128-x58-1	0.0.1	MAL-2026-20108	https://osv.dev/vulnerability/MAL-2026-20108
 base128-x58-1	0.0.2	MAL-2026-20108	https://osv.dev/vulnerability/MAL-2026-20108
@@ -40273,6 +40274,7 @@ base62-85x	5.0.4	MAL-2026-20109	https://osv.dev/vulnerability/MAL-2026-20109
 base62-86x	*	MAL-2026-6446	https://osv.dev/vulnerability/MAL-2026-6446
 base64-javascript	*	MAL-2022-1468	https://osv.dev/vulnerability/MAL-2022-1468
 base64-paypal	*	MAL-2025-15495	https://osv.dev/vulnerability/MAL-2025-15495
+base64-x58	*	MAL-0000-ghsa-malware-e30773fbed390039	https://github.com/ossf/malicious-packages/blob/5edf5e499413b1164c04557bcb30ab34535abde6/osv/malicious/npm/base64-x58/MAL-0000-ghsa-malware-e30773fbed390039.json
 base64-x58	*	MAL-2026-20036	https://osv.dev/vulnerability/MAL-2026-20036
 base65-11x	*	MAL-2026-13745	https://osv.dev/vulnerability/MAL-2026-13745
 base65-12x	*	MAL-2026-13746	https://osv.dev/vulnerability/MAL-2026-13746
@@ -148005,6 +148007,7 @@ node-backup	*	MAL-2025-27606	https://osv.dev/vulnerability/MAL-2025-27606
 node-base58	*	MAL-2025-49262	https://osv.dev/vulnerability/MAL-2025-49262
 node-bbael	*	MAL-2022-4877	https://osv.dev/vulnerability/MAL-2022-4877
 node-box-config	*	MAL-2025-27607	https://osv.dev/vulnerability/MAL-2025-27607
+node-bs58.js	*	MAL-0000-ghsa-malware-c1f2ff1cf59d5e62	https://github.com/ossf/malicious-packages/blob/5edf5e499413b1164c04557bcb30ab34535abde6/osv/malicious/npm/node-bs58.js/MAL-0000-ghsa-malware-c1f2ff1cf59d5e62.json
 node-bs58.js	*	MAL-2026-20039	https://osv.dev/vulnerability/MAL-2026-20039
 node-buc	*	MAL-2025-27608	https://osv.dev/vulnerability/MAL-2025-27608
 node-buildpack-test-app	0.0.0	MAL-2025-6296	https://osv.dev/vulnerability/MAL-2025-6296
@@ -151138,6 +151141,7 @@ npm-apply	*	MAL-2025-27825	https://osv.dev/vulnerability/MAL-2025-27825
 npm-babel-parser	*	MAL-2025-27826	https://osv.dev/vulnerability/MAL-2025-27826
 npm-base-template	*	MAL-2023-8600	https://osv.dev/vulnerability/MAL-2023-8600
 npm-bomb	*	MAL-2025-27827	https://osv.dev/vulnerability/MAL-2025-27827
+npm-bs58.js	*	MAL-0000-ghsa-malware-ea4e5005184c9e08	https://github.com/ossf/malicious-packages/blob/5edf5e499413b1164c04557bcb30ab34535abde6/osv/malicious/npm/npm-bs58.js/MAL-0000-ghsa-malware-ea4e5005184c9e08.json
 npm-bs58.js	*	MAL-2026-20040	https://osv.dev/vulnerability/MAL-2026-20040
 npm-bug-bounty-test1-rhyselsmore	1.0.5	MAL-2026-6354	https://osv.dev/vulnerability/MAL-2026-6354
 npm-builderio-qwik-poc	*	MAL-2026-4623	https://osv.dev/vulnerability/MAL-2026-4623
