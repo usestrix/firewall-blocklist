@@ -38230,11 +38230,11 @@ awesomeos	*	MAL-2025-15217	https://osv.dev/vulnerability/MAL-2025-15217
 awesomep5	*	MAL-2022-1188	https://osv.dev/vulnerability/MAL-2022-1188
 awesomeypescriptxoader	*	MAL-2022-1189	https://osv.dev/vulnerability/MAL-2022-1189
 awetz	*	MAL-2025-3613	https://osv.dev/vulnerability/MAL-2025-3613
-awetztest	99.9.10	MAL-0000-awetztest	https://github.com/ossf/malicious-packages/blob/21761df0b20d5d9f0fb3c78bbe69205f30a5debf/osv/malicious/npm/awetztest/MAL-0000-awetztest.json
-awetztest	99.9.11	MAL-0000-awetztest	https://github.com/ossf/malicious-packages/blob/21761df0b20d5d9f0fb3c78bbe69205f30a5debf/osv/malicious/npm/awetztest/MAL-0000-awetztest.json
-awetztest	99.9.12	MAL-0000-awetztest	https://github.com/ossf/malicious-packages/blob/21761df0b20d5d9f0fb3c78bbe69205f30a5debf/osv/malicious/npm/awetztest/MAL-0000-awetztest.json
-awetztest	99.9.13	MAL-0000-awetztest	https://github.com/ossf/malicious-packages/blob/21761df0b20d5d9f0fb3c78bbe69205f30a5debf/osv/malicious/npm/awetztest/MAL-0000-awetztest.json
-awetztest	99.9.9	MAL-0000-awetztest	https://github.com/ossf/malicious-packages/blob/21761df0b20d5d9f0fb3c78bbe69205f30a5debf/osv/malicious/npm/awetztest/MAL-0000-awetztest.json
+awetztest	99.9.10	MAL-2026-20945	https://osv.dev/vulnerability/MAL-2026-20945
+awetztest	99.9.11	MAL-2026-20945	https://osv.dev/vulnerability/MAL-2026-20945
+awetztest	99.9.12	MAL-2026-20945	https://osv.dev/vulnerability/MAL-2026-20945
+awetztest	99.9.13	MAL-2026-20945	https://osv.dev/vulnerability/MAL-2026-20945
+awetztest	99.9.9	MAL-2026-20945	https://osv.dev/vulnerability/MAL-2026-20945
 awf-styles	99.9.9	MAL-2024-11308	https://osv.dev/vulnerability/MAL-2024-11308
 awful-cyan-mackerel	*	MAL-2025-66906	https://osv.dev/vulnerability/MAL-2025-66906
 awful-ivory-chimpanzee	*	MAL-2025-66907	https://osv.dev/vulnerability/MAL-2025-66907
@@ -145050,7 +145050,7 @@ native-preview	10.0.1	MAL-2025-47693	https://osv.dev/vulnerability/MAL-2025-4769
 native-puppeteer-sagitta-cosmiconfig	*	MAL-2025-145293	https://osv.dev/vulnerability/MAL-2025-145293
 native-quasar-middleware-cz-conventional-changelog	*	MAL-2025-188183	https://osv.dev/vulnerability/MAL-2025-188183
 native-quito-venus-semantic-release	*	MAL-2025-145294	https://osv.dev/vulnerability/MAL-2025-145294
-native-rabobank	1.0.0	MAL-0000-native-rabobank	https://github.com/ossf/malicious-packages/blob/21761df0b20d5d9f0fb3c78bbe69205f30a5debf/osv/malicious/npm/native-rabobank/MAL-0000-native-rabobank.json
+native-rabobank	1.0.0	MAL-2026-20946	https://osv.dev/vulnerability/MAL-2026-20946
 native-rate-limiter-uninstall-regulus	*	MAL-2025-188184	https://osv.dev/vulnerability/MAL-2025-188184
 native-red-antlion	*	MAL-2025-69546	https://osv.dev/vulnerability/MAL-2025-69546
 native-rollup-plugin-sagitta-tectonophysics	*	MAL-2025-188185	https://osv.dev/vulnerability/MAL-2025-188185
