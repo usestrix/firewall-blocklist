@@ -142122,6 +142122,7 @@ mycompany-internal-demo	*	MAL-2022-4756	https://osv.dev/vulnerability/MAL-2022-4
 mycompany-internal-foo	*	MAL-2022-4757	https://osv.dev/vulnerability/MAL-2022-4757
 mycompany-internal-fuzz	*	MAL-2022-4758	https://osv.dev/vulnerability/MAL-2022-4758
 myconfusedfunctionpoctestpackage	*	MAL-2025-1507	https://osv.dev/vulnerability/MAL-2025-1507
+mycore-sdk	99.0.0	MAL-0000-mycore-sdk	https://github.com/ossf/malicious-packages/pull/1889
 mycryptoapi-adapter	*	MAL-2022-4759	https://osv.dev/vulnerability/MAL-2022-4759
 mydctest	>=1.0.0	MAL-2025-41396	https://osv.dev/vulnerability/MAL-2025-41396
 mydctest1	9.9.9	MAL-2025-41397	https://osv.dev/vulnerability/MAL-2025-41397
