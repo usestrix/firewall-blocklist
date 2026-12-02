@@ -58997,7 +58997,7 @@ crash-reporting	*	MAL-2022-2226	https://osv.dev/vulnerability/MAL-2022-2226
 crashdb	*	MAL-2025-17657	https://osv.dev/vulnerability/MAL-2025-17657
 crashplug	*	MAL-2025-17658	https://osv.dev/vulnerability/MAL-2025-17658
 crashtravel-utilities	*	MAL-2022-2227	https://osv.dev/vulnerability/MAL-2022-2227
-crassula	1.0.0	MAL-0000-invisirisk-crassula	https://github.com/ossf/malicious-packages/pull/1881
+crassula	1.0.0	MAL-0000-invisirisk-crassula	https://github.com/ossf/malicious-packages/blob/435141e9a59c4b1691fa23c9022d84eaa056fdda/osv/malicious/npm/crassula/MAL-0000-invisirisk-crassula.json
 crayfish_amaranth-57-tisubasah	*	MAL-2025-97679	https://osv.dev/vulnerability/MAL-2025-97679
 crazy-amaranth-frog	*	MAL-2025-67525	https://osv.dev/vulnerability/MAL-2025-67525
 crazy-aquamarine-anteater	*	MAL-2025-67526	https://osv.dev/vulnerability/MAL-2025-67526
