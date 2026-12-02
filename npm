@@ -163161,9 +163161,8 @@ pmd-github-action	7.9.9	MAL-2023-8125	https://osv.dev/vulnerability/MAL-2023-812
 pmd-github-action	9.9.9	MAL-2023-8125	https://osv.dev/vulnerability/MAL-2023-8125
 pmdapp	*	MAL-2025-29443	https://osv.dev/vulnerability/MAL-2025-29443
 pmg	*	MAL-2025-29444	https://osv.dev/vulnerability/MAL-2025-29444
-pmhq-dist-win-x64	9.0.2	MAL-0000-ghsa-malware-54e4c3c4821a9d82	https://github.com/ossf/malicious-packages/blob/f01a98ce02972bda88fdc4c42502d783a7c83860/osv/malicious/npm/pmhq-dist-win-x64/MAL-0000-ghsa-malware-54e4c3c4821a9d82.json
 pmhq-dist-win-x64	9.0.2	MAL-2026-19945	https://osv.dev/vulnerability/MAL-2026-19945
-pmhq-dist-win-x64	9.0.6	MAL-0000-ghsa-malware-54e4c3c4821a9d82	https://github.com/ossf/malicious-packages/blob/f01a98ce02972bda88fdc4c42502d783a7c83860/osv/malicious/npm/pmhq-dist-win-x64/MAL-0000-ghsa-malware-54e4c3c4821a9d82.json
+pmhq-dist-win-x64	9.0.6	MAL-2026-19945	https://osv.dev/vulnerability/MAL-2026-19945
 pmircuser	*	MAL-2025-29445	https://osv.dev/vulnerability/MAL-2025-29445
 pml-edi-parser	*	MAL-2025-29446	https://osv.dev/vulnerability/MAL-2025-29446
 pmmmwh	*	MAL-2025-1375	https://osv.dev/vulnerability/MAL-2025-1375
