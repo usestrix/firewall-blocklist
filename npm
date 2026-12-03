@@ -142187,9 +142187,9 @@ mycompany-internal-demo	*	MAL-2022-4756	https://osv.dev/vulnerability/MAL-2022-4
 mycompany-internal-foo	*	MAL-2022-4757	https://osv.dev/vulnerability/MAL-2022-4757
 mycompany-internal-fuzz	*	MAL-2022-4758	https://osv.dev/vulnerability/MAL-2022-4758
 myconfusedfunctionpoctestpackage	*	MAL-2025-1507	https://osv.dev/vulnerability/MAL-2025-1507
-mycore-ledger-sdk	99.0.0	MAL-0000-invisirisk-mycore-ledger-sdk	https://github.com/ossf/malicious-packages/pull/1893
+mycore-ledger-sdk	99.0.0	MAL-0000-invisirisk-mycore-ledger-sdk	https://github.com/ossf/malicious-packages/blob/5fb7eff004572c9e381ade28add1449c79cfd66e/osv/malicious/npm/mycore-ledger-sdk/MAL-0000-invisirisk-mycore-ledger-sdk.json
 mycore-ledger-sdk	99.0.0	MAL-2026-21026	https://osv.dev/vulnerability/MAL-2026-21026
-mycore-processor-sdk	99.0.0	MAL-0000-invisirisk-mycore-processor-sdk	https://github.com/ossf/malicious-packages/pull/1893
+mycore-processor-sdk	99.0.0	MAL-0000-invisirisk-mycore-processor-sdk	https://github.com/ossf/malicious-packages/blob/5fb7eff004572c9e381ade28add1449c79cfd66e/osv/malicious/npm/mycore-processor-sdk/MAL-0000-invisirisk-mycore-processor-sdk.json
 mycore-processor-sdk	99.0.0	MAL-2026-21027	https://osv.dev/vulnerability/MAL-2026-21027
 mycore-sdk	99.0.0	MAL-2026-21006	https://osv.dev/vulnerability/MAL-2026-21006
 mycore-sdk	99.0.1	MAL-2026-21006	https://osv.dev/vulnerability/MAL-2026-21006
