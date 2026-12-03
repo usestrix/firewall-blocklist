@@ -8167,7 +8167,9 @@ modeflow	0.1.0	MAL-2024-10047	https://osv.dev/vulnerability/MAL-2024-10047
 modelconftranslator	8.13.4	MAL-2026-2108	https://osv.dev/vulnerability/MAL-2026-2108
 modelize	1	MAL-2024-5373	https://osv.dev/vulnerability/MAL-2024-5373
 modelworks	0.1.0	MAL-2026-18162	https://osv.dev/vulnerability/MAL-2026-18162
+modern-csv	0.1.0	MAL-0000-amazon-inspector-592cd000c23100d0	https://github.com/ossf/malicious-packages/blob/05c87a480aa5e1b935e66ff74e6d04d4168c1f1c/osv/malicious/pypi/modern-csv/MAL-0000-amazon-inspector-592cd000c23100d0.json
 modern-csv	0.1.0	MAL-2026-21051	https://osv.dev/vulnerability/MAL-2026-21051
+modern-csv	0.5.0	MAL-0000-amazon-inspector-6f177d085d448117	https://github.com/ossf/malicious-packages/blob/05c87a480aa5e1b935e66ff74e6d04d4168c1f1c/osv/malicious/pypi/modern-csv/MAL-0000-amazon-inspector-6f177d085d448117.json
 modern-csv	0.5.0	MAL-2026-21051	https://osv.dev/vulnerability/MAL-2026-21051
 modernreqs	2.3.5	MAL-2024-10048	https://osv.dev/vulnerability/MAL-2024-10048
 modulebuild3240234t	1.0.0	MAL-2026-5029	https://osv.dev/vulnerability/MAL-2026-5029
