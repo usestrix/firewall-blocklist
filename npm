@@ -41913,7 +41913,6 @@ bella-tahu49-sluey	*	MAL-2025-62095	https://osv.dev/vulnerability/MAL-2025-62095
 bella-tahu62-riris	*	MAL-2025-83642	https://osv.dev/vulnerability/MAL-2025-83642
 bella-tahutek26-sukiwir	*	MAL-2025-51084	https://osv.dev/vulnerability/MAL-2025-51084
 bella-tahutek63-miaww	*	MAL-2025-83643	https://osv.dev/vulnerability/MAL-2025-83643
-bella-tahutek63-miaww	3.4.1	MAL-0000-ghsa-malware-40d75f499186df85	https://github.com/ossf/malicious-packages/blob/84714eae53423e0a01ec74ecc9d168b1d89aae38/osv/malicious/npm/bella-tahutek63-miaww/MAL-0000-ghsa-malware-40d75f499186df85.json
 bella-tahutek71-breki	*	MAL-2025-51085	https://osv.dev/vulnerability/MAL-2025-51085
 bella-tahutek95-breki	*	MAL-2025-72156	https://osv.dev/vulnerability/MAL-2025-72156
 bella-taiwan35-sukiwir	*	MAL-2025-77060	https://osv.dev/vulnerability/MAL-2025-77060
@@ -53409,7 +53408,6 @@ citra-lapis20-sukiwir	*	MAL-2025-77329	https://osv.dev/vulnerability/MAL-2025-77
 citra-lapis46-miaww	*	MAL-2025-84103	https://osv.dev/vulnerability/MAL-2025-84103
 citra-lapis65-sukiwir	*	MAL-2025-77330	https://osv.dev/vulnerability/MAL-2025-77330
 citra-lapis66-breki	*	MAL-2025-119193	https://osv.dev/vulnerability/MAL-2025-119193
-citra-lapis66-breki	2.3.1	MAL-0000-ghsa-malware-0791b94911589550	https://github.com/ossf/malicious-packages/blob/84714eae53423e0a01ec74ecc9d168b1d89aae38/osv/malicious/npm/citra-lapis66-breki/MAL-0000-ghsa-malware-0791b94911589550.json
 citra-lapis66-sluey	*	MAL-2025-132525	https://osv.dev/vulnerability/MAL-2025-132525
 citra-lapis85-sluey	*	MAL-2025-50144	https://osv.dev/vulnerability/MAL-2025-50144
 citra-lapis88-riris	*	MAL-2025-84104	https://osv.dev/vulnerability/MAL-2025-84104
@@ -96446,7 +96444,6 @@ hadi-jamblang29-ruro	*	MAL-2025-52802	https://osv.dev/vulnerability/MAL-2025-528
 hadi-jamblang63-sukiwir	*	MAL-2025-22107	https://osv.dev/vulnerability/MAL-2025-22107
 hadi-jengkol14-sluey	*	MAL-2025-133937	https://osv.dev/vulnerability/MAL-2025-133937
 hadi-jengkol41-miaww	*	MAL-2025-52803	https://osv.dev/vulnerability/MAL-2025-52803
-hadi-jengkol41-miaww	3.3.4	MAL-0000-ghsa-malware-48b6d159edc2ba3a	https://github.com/ossf/malicious-packages/blob/84714eae53423e0a01ec74ecc9d168b1d89aae38/osv/malicious/npm/hadi-jengkol41-miaww/MAL-0000-ghsa-malware-48b6d159edc2ba3a.json
 hadi-jengkol69-sukiwir	*	MAL-2025-78580	https://osv.dev/vulnerability/MAL-2025-78580
 hadi-jus5-sluey	*	MAL-2025-133938	https://osv.dev/vulnerability/MAL-2025-133938
 hadi-jus54-sluey	*	MAL-2025-133939	https://osv.dev/vulnerability/MAL-2025-133939
@@ -144542,7 +144539,6 @@ nana-ronde18-riris	*	MAL-2025-128858	https://osv.dev/vulnerability/MAL-2025-1288
 nana-ronde31-sluey	*	MAL-2025-135752	https://osv.dev/vulnerability/MAL-2025-135752
 nana-ronde8-breki	*	MAL-2025-122038	https://osv.dev/vulnerability/MAL-2025-122038
 nana-rujak5-breki	*	MAL-2025-122039	https://osv.dev/vulnerability/MAL-2025-122039
-nana-rujak5-breki	1.2.1	MAL-0000-ghsa-malware-8198a61c0acf8308	https://github.com/ossf/malicious-packages/blob/84714eae53423e0a01ec74ecc9d168b1d89aae38/osv/malicious/npm/nana-rujak5-breki/MAL-0000-ghsa-malware-8198a61c0acf8308.json
 nana-rujak55-miaww	*	MAL-2025-115968	https://osv.dev/vulnerability/MAL-2025-115968
 nana-rujak73-sukiwir	*	MAL-2025-57774	https://osv.dev/vulnerability/MAL-2025-57774
 nana-rujak86-sukiwir	*	MAL-2025-80201	https://osv.dev/vulnerability/MAL-2025-80201
