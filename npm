@@ -7660,10 +7660,13 @@
 @isfe-common/testing-utils	9.5.9	MAL-2024-10381	https://osv.dev/vulnerability/MAL-2024-10381
 @isfront/locale	1.0.0	MAL-2025-6029	https://osv.dev/vulnerability/MAL-2025-6029
 @isimplelab/ng2-charts	10.12.14	MAL-2025-3942	https://osv.dev/vulnerability/MAL-2025-3942
+@isla5mic/aasics	*	MAL-0000-ghsa-malware-43cc3f0d009691b3	https://github.com/ossf/malicious-packages/blob/dd8f315aab27088c0f8b2b3c1713ddfe15049c89/osv/malicious/npm/@isla5mic/aasics/MAL-0000-ghsa-malware-43cc3f0d009691b3.json
 @isla5mic/aasics	1.0.0	MAL-0000-isla5mic-aasics	https://github.com/ossf/malicious-packages/pull/1904
 @isla5mic/aasics	1.0.1	MAL-0000-isla5mic-aasics	https://github.com/ossf/malicious-packages/pull/1904
 @isla5mic/aasics	1.0.2	MAL-0000-isla5mic-aasics	https://github.com/ossf/malicious-packages/pull/1904
+@isla5mic/scuff	*	MAL-0000-ghsa-malware-2c55a2ada2b86187	https://github.com/ossf/malicious-packages/blob/dd8f315aab27088c0f8b2b3c1713ddfe15049c89/osv/malicious/npm/@isla5mic/scuff/MAL-0000-ghsa-malware-2c55a2ada2b86187.json
 @isla5mic/scuff	1.0.0	MAL-0000-isla5mic-scuff	https://github.com/ossf/malicious-packages/pull/1904
+@isla5mic/test	*	MAL-0000-ghsa-malware-516d90f9800e6a9e	https://github.com/ossf/malicious-packages/blob/dd8f315aab27088c0f8b2b3c1713ddfe15049c89/osv/malicious/npm/@isla5mic/test/MAL-0000-ghsa-malware-516d90f9800e6a9e.json
 @isla5mic/test	1.0.0	MAL-0000-isla5mic-test	https://github.com/ossf/malicious-packages/pull/1904
 @isla5mic/test	1.0.1	MAL-0000-isla5mic-test	https://github.com/ossf/malicious-packages/pull/1904
 @isla5mic/test	1.0.2	MAL-0000-isla5mic-test	https://github.com/ossf/malicious-packages/pull/1904
@@ -80314,6 +80317,7 @@ excessive_tarantula_z3n	*	MAL-2025-119861	https://osv.dev/vulnerability/MAL-2025
 excessive_tyrannosaurus_z3n	*	MAL-2025-94347	https://osv.dev/vulnerability/MAL-2025-94347
 excessive_vicuna_z3n	*	MAL-2025-62849	https://osv.dev/vulnerability/MAL-2025-62849
 exchange-liquid-higher	*	MAL-2025-44192	https://osv.dev/vulnerability/MAL-2025-44192
+exchange-online-sync-portfolio	*	MAL-0000-ghsa-malware-98804491ce52f4d0	https://github.com/ossf/malicious-packages/blob/dd8f315aab27088c0f8b2b3c1713ddfe15049c89/osv/malicious/npm/exchange-online-sync-portfolio/MAL-0000-ghsa-malware-98804491ce52f4d0.json
 exchange-online-sync-portfolio	1.0.10	MAL-0000-exchange-online-sync-portfolio	https://github.com/ossf/malicious-packages/pull/1904
 exchange-online-sync-portfolio	1.0.2	MAL-0000-exchange-online-sync-portfolio	https://github.com/ossf/malicious-packages/pull/1904
 exchange-online-sync-portfolio	1.0.3	MAL-0000-exchange-online-sync-portfolio	https://github.com/ossf/malicious-packages/pull/1904
@@ -85355,6 +85359,7 @@ findnewtranslationkeys	1.0.0	MAL-2024-2371	https://osv.dev/vulnerability/MAL-202
 findomestic-ui-components	*	MAL-2025-1591	https://osv.dev/vulnerability/MAL-2025-1591
 findomestic-ui-style	*	MAL-2025-1592	https://osv.dev/vulnerability/MAL-2025-1592
 findsomeluck	>=1337.0.0	MAL-2025-6930	https://osv.dev/vulnerability/MAL-2025-6930
+findticketsxjn	*	MAL-0000-ghsa-malware-16b7e0ae1962d95d	https://github.com/ossf/malicious-packages/blob/dd8f315aab27088c0f8b2b3c1713ddfe15049c89/osv/malicious/npm/findticketsxjn/MAL-0000-ghsa-malware-16b7e0ae1962d95d.json
 findticketsxjn	1.0.0	MAL-0000-findticketsxjn	https://github.com/ossf/malicious-packages/pull/1904
 findticketsxjn	1.0.1	MAL-0000-findticketsxjn	https://github.com/ossf/malicious-packages/pull/1904
 findupsnc	*	MAL-2022-3045	https://osv.dev/vulnerability/MAL-2022-3045
@@ -94358,6 +94363,7 @@ goodeggs-list	*	MAL-2025-21698	https://osv.dev/vulnerability/MAL-2025-21698
 goodeggs-login	*	MAL-2025-21699	https://osv.dev/vulnerability/MAL-2025-21699
 goodfiun-tufja-in	*	MAL-2025-174518	https://osv.dev/vulnerability/MAL-2025-174518
 goodguess	*	MAL-2025-21700	https://osv.dev/vulnerability/MAL-2025-21700
+goodluckfed-portfolio-v1	*	MAL-0000-ghsa-malware-77ff68cefb58f187	https://github.com/ossf/malicious-packages/blob/dd8f315aab27088c0f8b2b3c1713ddfe15049c89/osv/malicious/npm/goodluckfed-portfolio-v1/MAL-0000-ghsa-malware-77ff68cefb58f187.json
 goodluckforu	*	MAL-2025-3152	https://osv.dev/vulnerability/MAL-2025-3152
 goodmanmax9250-calm-think	*	MAL-2025-155329	https://osv.dev/vulnerability/MAL-2025-155329
 goodmanmax9250-court-automobile	*	MAL-2025-155330	https://osv.dev/vulnerability/MAL-2025-155330
@@ -163275,6 +163281,7 @@ pmdapp	*	MAL-2025-29443	https://osv.dev/vulnerability/MAL-2025-29443
 pmg	*	MAL-2025-29444	https://osv.dev/vulnerability/MAL-2025-29444
 pmhq-dist-win-x64	9.0.2	MAL-2026-19945	https://osv.dev/vulnerability/MAL-2026-19945
 pmhq-dist-win-x64	9.0.6	MAL-2026-19945	https://osv.dev/vulnerability/MAL-2026-19945
+pmintl.net	*	MAL-0000-ghsa-malware-30fe68847d3c4ea8	https://github.com/ossf/malicious-packages/blob/dd8f315aab27088c0f8b2b3c1713ddfe15049c89/osv/malicious/npm/pmintl.net/MAL-0000-ghsa-malware-30fe68847d3c4ea8.json
 pmintl.net	1.0.0	MAL-0000-pmintl.net	https://github.com/ossf/malicious-packages/pull/1904
 pmintl2026	1.0.0	MAL-0000-pmintl2026	https://github.com/ossf/malicious-packages/pull/1904
 pmircuser	*	MAL-2025-29445	https://osv.dev/vulnerability/MAL-2025-29445
@@ -208633,6 +208640,7 @@ ticket-parser2-py3	*	MAL-2023-890	https://osv.dev/vulnerability/MAL-2023-890
 ticket-symbol-stream-native	*	MAL-2026-20520	https://osv.dev/vulnerability/MAL-2026-20520
 ticketcathayoct12	*	MAL-2026-17939	https://osv.dev/vulnerability/MAL-2026-17939
 tickets-tutorial	*	MAL-2025-5733	https://osv.dev/vulnerability/MAL-2025-5733
+ticketsforapprove	*	MAL-0000-ghsa-malware-2bbbb3eeb11d6995	https://github.com/ossf/malicious-packages/blob/dd8f315aab27088c0f8b2b3c1713ddfe15049c89/osv/malicious/npm/ticketsforapprove/MAL-0000-ghsa-malware-2bbbb3eeb11d6995.json
 ticketsforapprove	1.0.0	MAL-0000-ticketsforapprove	https://github.com/ossf/malicious-packages/pull/1904
 tickncook-robot	*	MAL-2026-24	https://osv.dev/vulnerability/MAL-2026-24
 ticktricktrack-stm	*	MAL-2025-36889	https://osv.dev/vulnerability/MAL-2025-36889
