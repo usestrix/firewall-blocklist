@@ -1862,7 +1862,6 @@ codestats_metrics-reporter	0.1.13	MAL-2024-6836	https://osv.dev/vulnerability/MA
 codon	22.55.2	MAL-2024-6837	https://osv.dev/vulnerability/MAL-2024-6837
 coincheck	19.4.10	MAL-2026-21028	https://osv.dev/vulnerability/MAL-2026-21028
 coincheck-api	19.4.10	MAL-2026-21029	https://osv.dev/vulnerability/MAL-2026-21029
-coincheck-common	19.4.10	MAL-0000-ossf-package-analysis-0068007aa1a8c0f5	https://github.com/ossf/malicious-packages/blob/40afa5451cca3b7ebd2b77bd99fb40c15d3b9328/osv/malicious/rubygems/coincheck-common/MAL-0000-ossf-package-analysis-0068007aa1a8c0f5.json
 coincheck-common	19.4.10	MAL-2026-21030	https://osv.dev/vulnerability/MAL-2026-21030
 coincheck-core	19.4.10	MAL-2026-21031	https://osv.dev/vulnerability/MAL-2026-21031
 coincheck-main	19.4.10	MAL-2026-21032	https://osv.dev/vulnerability/MAL-2026-21032
