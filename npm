@@ -60335,6 +60335,7 @@ cursed-module	1.23.500	MAL-2026-2348	https://osv.dev/vulnerability/MAL-2026-2348
 cursed-module	2.14.800	MAL-2026-2348	https://osv.dev/vulnerability/MAL-2026-2348
 cursed-module	2.14.801	MAL-2026-2348	https://osv.dev/vulnerability/MAL-2026-2348
 cursed-module	3.45.101	MAL-2026-2348	https://osv.dev/vulnerability/MAL-2026-2348
+cursed-modules	*	MAL-0000-ghsa-malware-f05ba101cb66f947	https://github.com/ossf/malicious-packages/blob/d99252fd4b4412b87d8777492286e863dc1d3ece/osv/malicious/npm/cursed-modules/MAL-0000-ghsa-malware-f05ba101cb66f947.json
 cursed-modules	1.0.1	MAL-2026-6698	https://osv.dev/vulnerability/MAL-2026-6698
 cursed-modules	1.0.4	MAL-2026-6698	https://osv.dev/vulnerability/MAL-2026-6698
 cursed-modules	1.0.5	MAL-2026-6698	https://osv.dev/vulnerability/MAL-2026-6698
@@ -154610,6 +154611,8 @@ oddjob	*	MAL-2025-28146	https://osv.dev/vulnerability/MAL-2025-28146
 oddornot	*	MAL-2025-28147	https://osv.dev/vulnerability/MAL-2025-28147
 odds-analyzer	*	MAL-2026-1292	https://osv.dev/vulnerability/MAL-2026-1292
 oddsfire-components	*	MAL-2023-8619	https://osv.dev/vulnerability/MAL-2023-8619
+oddsockets-react-native	1.0.0	MAL-0000-ghsa-malware-27423417cd9873c1	https://github.com/ossf/malicious-packages/blob/d99252fd4b4412b87d8777492286e863dc1d3ece/osv/malicious/npm/oddsockets-react-native/MAL-0000-ghsa-malware-27423417cd9873c1.json
+oddsockets-react-native	1.0.1	MAL-0000-ghsa-malware-27423417cd9873c1	https://github.com/ossf/malicious-packages/blob/d99252fd4b4412b87d8777492286e863dc1d3ece/osv/malicious/npm/oddsockets-react-native/MAL-0000-ghsa-malware-27423417cd9873c1.json
 odecache	*	MAL-2022-5020	https://osv.dev/vulnerability/MAL-2022-5020
 odeforge	*	MAL-2022-5021	https://osv.dev/vulnerability/MAL-2022-5021
 odesk.bpa-tsf-calc-bundle	*	MAL-2022-5022	https://osv.dev/vulnerability/MAL-2022-5022
@@ -168443,6 +168446,7 @@ proxy-meta-pi-theta-bad	*	MAL-2025-188927	https://osv.dev/vulnerability/MAL-2025
 proxy-process-rho-chi-web	*	MAL-2025-188928	https://osv.dev/vulnerability/MAL-2025-188928
 proxy-prototype	*	MAL-2025-30787	https://osv.dev/vulnerability/MAL-2025-30787
 proxy-rain-decode-xi-error	*	MAL-2025-188929	https://osv.dev/vulnerability/MAL-2025-188929
+proxy-seller-mcp	*	MAL-0000-ghsa-malware-187a35fe28b7e555	https://github.com/ossf/malicious-packages/blob/d99252fd4b4412b87d8777492286e863dc1d3ece/osv/malicious/npm/proxy-seller-mcp/MAL-0000-ghsa-malware-187a35fe28b7e555.json
 proxy-seller-mcp	0.1.7	MAL-2026-10541	https://osv.dev/vulnerability/MAL-2026-10541
 proxy-stub-utils	*	MAL-2023-704	https://osv.dev/vulnerability/MAL-2023-704
 proxyagnt	*	MAL-2024-10682	https://osv.dev/vulnerability/MAL-2024-10682
@@ -238952,6 +238956,8 @@ zwirir	17.18.19	MAL-2024-9928	https://osv.dev/vulnerability/MAL-2024-9928
 zwirir	17.78.38	MAL-2024-9928	https://osv.dev/vulnerability/MAL-2024-9928
 zworikso	3.90.1	MAL-2024-9929	https://osv.dev/vulnerability/MAL-2024-9929
 zwork	*	MAL-2024-1602	https://osv.dev/vulnerability/MAL-2024-1602
+zwplayer-vue2x	1.0.35	MAL-0000-ghsa-malware-2a8907c83429f504	https://github.com/ossf/malicious-packages/blob/d99252fd4b4412b87d8777492286e863dc1d3ece/osv/malicious/npm/zwplayer-vue2x/MAL-0000-ghsa-malware-2a8907c83429f504.json
+zwplayer-vue2x	1.0.36	MAL-0000-ghsa-malware-2a8907c83429f504	https://github.com/ossf/malicious-packages/blob/d99252fd4b4412b87d8777492286e863dc1d3ece/osv/malicious/npm/zwplayer-vue2x/MAL-0000-ghsa-malware-2a8907c83429f504.json
 zx3rt	*	MAL-2025-41235	https://osv.dev/vulnerability/MAL-2025-41235
 zxcqweasd	*	MAL-2025-41236	https://osv.dev/vulnerability/MAL-2025-41236
 zxcv1234	1.0.0	MAL-2024-9930	https://osv.dev/vulnerability/MAL-2024-9930
