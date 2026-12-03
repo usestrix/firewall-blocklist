@@ -145414,6 +145414,7 @@ nconf-winston-standard-alphard	*	MAL-2025-145334	https://osv.dev/vulnerability/M
 nconf-zenobia-antimatter-changelog	*	MAL-2025-188195	https://osv.dev/vulnerability/MAL-2025-188195
 ncpapp	*	MAL-2025-27146	https://osv.dev/vulnerability/MAL-2025-27146
 ncsfhel-notthedevs	*	MAL-2025-106213	https://osv.dev/vulnerability/MAL-2025-106213
+ncsistmailtw	1.0.0	MAL-0000-ncsistmailtw	https://github.com/ossf/malicious-packages/pull/1904
 ncustom	*	MAL-2025-27147	https://osv.dev/vulnerability/MAL-2025-27147
 ncvvb3	*	MAL-2025-27148	https://osv.dev/vulnerability/MAL-2025-27148
 ncw-eddsa-signing	*	MAL-2025-2184	https://osv.dev/vulnerability/MAL-2025-2184
@@ -163246,6 +163247,7 @@ pmg	*	MAL-2025-29444	https://osv.dev/vulnerability/MAL-2025-29444
 pmhq-dist-win-x64	9.0.2	MAL-2026-19945	https://osv.dev/vulnerability/MAL-2026-19945
 pmhq-dist-win-x64	9.0.6	MAL-2026-19945	https://osv.dev/vulnerability/MAL-2026-19945
 pmintl.net	1.0.0	MAL-0000-pmintl.net	https://github.com/ossf/malicious-packages/pull/1904
+pmintl2026	1.0.0	MAL-0000-pmintl2026	https://github.com/ossf/malicious-packages/pull/1904
 pmircuser	*	MAL-2025-29445	https://osv.dev/vulnerability/MAL-2025-29445
 pml-edi-parser	*	MAL-2025-29446	https://osv.dev/vulnerability/MAL-2025-29446
 pmmmwh	*	MAL-2025-1375	https://osv.dev/vulnerability/MAL-2025-1375
