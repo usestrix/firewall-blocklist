@@ -8238,6 +8238,8 @@
 @kp-admin/main	20.0.0	MAL-2024-9032	https://osv.dev/vulnerability/MAL-2024-9032
 @kre64/hello-npm-test	1.0.0	MAL-2026-17868	https://osv.dev/vulnerability/MAL-2026-17868
 @krentzen/buffer-reverse	1.0.3	MAL-2026-6536	https://osv.dev/vulnerability/MAL-2026-6536
+@krispedia/baileys	6.7.23	MAL-0000-invisirisk-krispedia-baileys	https://github.com/ossf/malicious-packages/pull/1899
+@krispedia/baileys	6.7.24	MAL-0000-invisirisk-krispedia-baileys	https://github.com/ossf/malicious-packages/pull/1899
 @kropa/baileys	*	MAL-2026-20310	https://osv.dev/vulnerability/MAL-2026-20310
 @kropa/mbuilder	*	MAL-2026-20791	https://osv.dev/vulnerability/MAL-2026-20791
 @kropaku/baileys	6.7.20	MAL-2026-20311	https://osv.dev/vulnerability/MAL-2026-20311
@@ -99145,6 +99147,7 @@ hawkingradiation-volcanology-npm-delphinus	*	MAL-2025-187298	https://osv.dev/vul
 hawkingradiation-xenobiology-prettier-stylelint-buffer	*	MAL-2025-187299	https://osv.dev/vulnerability/MAL-2025-187299
 haxewumbo	*	MAL-2025-22295	https://osv.dev/vulnerability/MAL-2025-22295
 hayalevi	*	MAL-2025-22296	https://osv.dev/vulnerability/MAL-2025-22296
+haydraxbaileys	1.0.0	MAL-0000-invisirisk-haydraxbaileys	https://github.com/ossf/malicious-packages/pull/1900
 hayes-teadev	*	MAL-2025-103616	https://osv.dev/vulnerability/MAL-2025-103616
 haywyre	*	MAL-2025-22297	https://osv.dev/vulnerability/MAL-2025-22297
 hazecod	*	MAL-2025-22298	https://osv.dev/vulnerability/MAL-2025-22298
