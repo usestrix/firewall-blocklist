@@ -5212,6 +5212,10 @@ ggghhhrrr	0.1	MAL-2024-11600	https://osv.dev/vulnerability/MAL-2024-11600
 ggghhhrrr	0.3	MAL-2024-11600	https://osv.dev/vulnerability/MAL-2024-11600
 ggitpython	*	MAL-2023-1854	https://osv.dev/vulnerability/MAL-2023-1854
 gguf-accelerator	0.1.0	MAL-2026-20102	https://osv.dev/vulnerability/MAL-2026-20102
+ghraphy	1.0.1	MAL-0000-kam193-6d5cd1851aa61a40	https://github.com/ossf/malicious-packages/blob/874fe6a41f7b0057b35406a6bf9bff861417108b/osv/malicious/pypi/ghraphy/MAL-0000-kam193-6d5cd1851aa61a40.json
+ghraphy	1.0.2	MAL-0000-kam193-6d5cd1851aa61a40	https://github.com/ossf/malicious-packages/blob/874fe6a41f7b0057b35406a6bf9bff861417108b/osv/malicious/pypi/ghraphy/MAL-0000-kam193-6d5cd1851aa61a40.json
+ghraphy	1.0.3	MAL-0000-kam193-6d5cd1851aa61a40	https://github.com/ossf/malicious-packages/blob/874fe6a41f7b0057b35406a6bf9bff861417108b/osv/malicious/pypi/ghraphy/MAL-0000-kam193-6d5cd1851aa61a40.json
+ghraphy	1.0.5	MAL-0000-kam193-6d5cd1851aa61a40	https://github.com/ossf/malicious-packages/blob/874fe6a41f7b0057b35406a6bf9bff861417108b/osv/malicious/pypi/ghraphy/MAL-0000-kam193-6d5cd1851aa61a40.json
 giantmidi-piano	912.6	MAL-2024-11601	https://osv.dev/vulnerability/MAL-2024-11601
 gigl-core	0.3.1	MAL-2026-5811	https://osv.dev/vulnerability/MAL-2026-5811
 giitpython	*	MAL-2023-1855	https://osv.dev/vulnerability/MAL-2023-1855
