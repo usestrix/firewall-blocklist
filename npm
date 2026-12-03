@@ -113164,9 +113164,9 @@ jkgithub	*	MAL-2025-23816	https://osv.dev/vulnerability/MAL-2025-23816
 jkhgint	*	MAL-2022-4037	https://osv.dev/vulnerability/MAL-2022-4037
 jlibclang	*	MAL-2025-23817	https://osv.dev/vulnerability/MAL-2025-23817
 jlibredis	*	MAL-2025-23818	https://osv.dev/vulnerability/MAL-2025-23818
-jlsdsjds	15.3.7	MAL-0000-jlsdsjds	https://github.com/ossf/malicious-packages/blob/262a5fa07eabf3aec17460e4b1860fd6783a6edd/osv/malicious/npm/jlsdsjds/MAL-0000-jlsdsjds.json
-jlsdsjds	15.5.2	MAL-0000-jlsdsjds	https://github.com/ossf/malicious-packages/blob/262a5fa07eabf3aec17460e4b1860fd6783a6edd/osv/malicious/npm/jlsdsjds/MAL-0000-jlsdsjds.json
-jlsdsjds	15.5.9	MAL-0000-jlsdsjds	https://github.com/ossf/malicious-packages/blob/262a5fa07eabf3aec17460e4b1860fd6783a6edd/osv/malicious/npm/jlsdsjds/MAL-0000-jlsdsjds.json
+jlsdsjds	15.3.7	MAL-2026-21003	https://osv.dev/vulnerability/MAL-2026-21003
+jlsdsjds	15.5.2	MAL-2026-21003	https://osv.dev/vulnerability/MAL-2026-21003
+jlsdsjds	15.5.9	MAL-2026-21003	https://osv.dev/vulnerability/MAL-2026-21003
 jltwaiter	*	MAL-2025-23819	https://osv.dev/vulnerability/MAL-2025-23819
 jmadanada-base64	*	MAL-2022-4038	https://osv.dev/vulnerability/MAL-2022-4038
 jmesacrxunzwbyhl	*	MAL-2022-4039	https://osv.dev/vulnerability/MAL-2022-4039
@@ -124202,7 +124202,7 @@ lesson-dream-death	*	MAL-2025-44991	https://osv.dev/vulnerability/MAL-2025-44991
 lessonly-chrome-extension	*	MAL-2025-25186	https://osv.dev/vulnerability/MAL-2025-25186
 let-anybody-lesson	*	MAL-2025-44992	https://osv.dev/vulnerability/MAL-2025-44992
 let-me-know	*	MAL-2025-3901	https://osv.dev/vulnerability/MAL-2025-3901
-let1x4	8.0.6	MAL-0000-let1x4	https://github.com/ossf/malicious-packages/blob/262a5fa07eabf3aec17460e4b1860fd6783a6edd/osv/malicious/npm/let1x4/MAL-0000-let1x4.json
+let1x4	8.0.6	MAL-2026-21004	https://osv.dev/vulnerability/MAL-2026-21004
 let1x5	8.0.0	MAL-2026-1769	https://osv.dev/vulnerability/MAL-2026-1769
 leticiacosta	*	MAL-2025-171494	https://osv.dev/vulnerability/MAL-2025-171494
 letjzsndypcavoqr	*	MAL-2025-25187	https://osv.dev/vulnerability/MAL-2025-25187
