@@ -118019,6 +118019,8 @@ kievzplxrqshbgof	*	MAL-2025-24452	https://osv.dev/vulnerability/MAL-2025-24452
 kifshare	*	MAL-2025-24453	https://osv.dev/vulnerability/MAL-2025-24453
 kijai	*	MAL-2026-11014	https://osv.dev/vulnerability/MAL-2026-11014
 kik-starter	*	MAL-2025-24454	https://osv.dev/vulnerability/MAL-2025-24454
+kiki-agent	0.6.2	MAL-0000-ghsa-malware-3f87fafb4582b0a9	https://github.com/ossf/malicious-packages/blob/e86edcfbc7a0326630c5e0eeabb3a68f4c4f5bd4/osv/malicious/npm/kiki-agent/MAL-0000-ghsa-malware-3f87fafb4582b0a9.json
+kiki-agent-lite	0.6.2	MAL-0000-ghsa-malware-cefd6abcb70095cc	https://github.com/ossf/malicious-packages/blob/e86edcfbc7a0326630c5e0eeabb3a68f4c4f5bd4/osv/malicious/npm/kiki-agent-lite/MAL-0000-ghsa-malware-cefd6abcb70095cc.json
 kiki-asinan28-riris	*	MAL-2025-127868	https://osv.dev/vulnerability/MAL-2025-127868
 kiki-asinan35-sluey	*	MAL-2025-63791	https://osv.dev/vulnerability/MAL-2025-63791
 kiki-asinan47-sluey	*	MAL-2025-134778	https://osv.dev/vulnerability/MAL-2025-134778
