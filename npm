@@ -90209,6 +90209,8 @@ gate-evm-check-code2	2.0.5	MAL-2025-190843	https://osv.dev/vulnerability/MAL-202
 gate-evm-check-code2	2.0.6	MAL-2025-190843	https://osv.dev/vulnerability/MAL-2025-190843
 gate-evm-tools-test	*	MAL-2025-190844	https://osv.dev/vulnerability/MAL-2025-190844
 gate-internal	*	MAL-2025-1306	https://osv.dev/vulnerability/MAL-2025-1306
+gate-local-mcp	1.19.1	MAL-0000-amazon-inspector-71b05f9bb8c0f785	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/gate-local-mcp/MAL-0000-amazon-inspector-71b05f9bb8c0f785.json
+gate-local-mcp	1.19.2	MAL-0000-amazon-inspector-0165ca2410d6dd37	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/gate-local-mcp/MAL-0000-amazon-inspector-0165ca2410d6dd37.json
 gate-main	*	MAL-2025-1307	https://osv.dev/vulnerability/MAL-2025-1307
 gate-production	*	MAL-2025-1308	https://osv.dev/vulnerability/MAL-2025-1308
 gate-test	*	MAL-2025-1309	https://osv.dev/vulnerability/MAL-2025-1309
@@ -94899,6 +94901,7 @@ grammy-menu	*	MAL-2025-4082	https://osv.dev/vulnerability/MAL-2025-4082
 grammy-sdk	*	MAL-2025-4083	https://osv.dev/vulnerability/MAL-2025-4083
 grammy-telegram-bot-api	*	MAL-2025-4084	https://osv.dev/vulnerability/MAL-2025-4084
 grammy-tool	*	MAL-2025-4085	https://osv.dev/vulnerability/MAL-2025-4085
+grammy-tools	1.36.3	MAL-0000-amazon-inspector-d5870674dd6e0d3e	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/grammy-tools/MAL-0000-amazon-inspector-d5870674dd6e0d3e.json
 grammy-utils	*	MAL-2025-624	https://osv.dev/vulnerability/MAL-2025-624
 grammyjs-sdk	*	MAL-2025-1364	https://osv.dev/vulnerability/MAL-2025-1364
 grammyjs-utils	*	MAL-2025-625	https://osv.dev/vulnerability/MAL-2025-625
@@ -124909,6 +124912,7 @@ lilypad-whale-eul538-project	*	MAL-2025-25317	https://osv.dev/vulnerability/MAL-
 lilypad-whale-ttu456-project	*	MAL-2025-25318	https://osv.dev/vulnerability/MAL-2025-25318
 lilypad-wisp-khn198-project	*	MAL-2025-25319	https://osv.dev/vulnerability/MAL-2025-25319
 lilys-baileys	*	MAL-2026-17398	https://osv.dev/vulnerability/MAL-2026-17398
+lilys-builder	1.0.0	MAL-0000-amazon-inspector-90132a18a5e7b6d8	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/lilys-builder/MAL-0000-amazon-inspector-90132a18a5e7b6d8.json
 lilysuesu	*	MAL-2025-69162	https://osv.dev/vulnerability/MAL-2025-69162
 lima-0q2-project	*	MAL-2025-25320	https://osv.dev/vulnerability/MAL-2025-25320
 lima-148-project	*	MAL-2025-25321	https://osv.dev/vulnerability/MAL-2025-25321
@@ -146139,6 +146143,7 @@ networkstatusdetector	*	MAL-2022-4811	https://osv.dev/vulnerability/MAL-2022-481
 networkx	*	MAL-2025-4855	https://osv.dev/vulnerability/MAL-2025-4855
 neuenergy	*	MAL-2025-27326	https://osv.dev/vulnerability/MAL-2025-27326
 neulneul	*	MAL-2025-171648	https://osv.dev/vulnerability/MAL-2025-171648
+neun-by-neun	0.1.0	MAL-0000-amazon-inspector-e07e71cfd3d96149	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/neun-by-neun/MAL-0000-amazon-inspector-e07e71cfd3d96149.json
 neural-network-scan	1.0.1	MAL-2026-5794	https://osv.dev/vulnerability/MAL-2026-5794
 neural-network-scan	1.0.2	MAL-2026-5794	https://osv.dev/vulnerability/MAL-2026-5794
 neural-network-scan	1.0.8	MAL-2026-5794	https://osv.dev/vulnerability/MAL-2026-5794
@@ -148021,6 +148026,7 @@ nocturne-umbrella-oey938-project	*	MAL-2025-27599	https://osv.dev/vulnerability/
 nocturne-wisp-xmh536-project	*	MAL-2025-27600	https://osv.dev/vulnerability/MAL-2025-27600
 nocturne-yellow-aac531-project	*	MAL-2025-27601	https://osv.dev/vulnerability/MAL-2025-27601
 nocturne-zenith-stw029-project	*	MAL-2025-27602	https://osv.dev/vulnerability/MAL-2025-27602
+nocuhel	1.0.0	MAL-0000-amazon-inspector-a3ca29b99714d4ef	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/nocuhel/MAL-0000-amazon-inspector-a3ca29b99714d4ef.json
 nocuzune	*	MAL-2022-4875	https://osv.dev/vulnerability/MAL-2022-4875
 nod-proxy	*	MAL-2024-10705	https://osv.dev/vulnerability/MAL-2024-10705
 nodasete	3.73.21	MAL-2024-9731	https://osv.dev/vulnerability/MAL-2024-9731
@@ -153835,6 +153841,8 @@ ocean_g0du9_rij9o_wander	*	MAL-2025-28116	https://osv.dev/vulnerability/MAL-2025
 ocean_lw8ht_3xcfp_lunar	*	MAL-2025-28117	https://osv.dev/vulnerability/MAL-2025-28117
 ocean_u6dek_c3f0e_yacht	*	MAL-2025-28118	https://osv.dev/vulnerability/MAL-2025-28118
 oceanlife	*	MAL-2025-28119	https://osv.dev/vulnerability/MAL-2025-28119
+oceanx-diagnostics-tool	0.0.1	MAL-0000-amazon-inspector-06e3c99eae8f56e1	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/oceanx-diagnostics-tool/MAL-0000-amazon-inspector-06e3c99eae8f56e1.json
+oceanx-diagnostics-tool	0.0.2	MAL-0000-amazon-inspector-645296b4d471f282	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/oceanx-diagnostics-tool/MAL-0000-amazon-inspector-645296b4d471f282.json
 ocenaudio	*	MAL-2025-28120	https://osv.dev/vulnerability/MAL-2025-28120
 ocfe-tv-subscription-center-web	0.0.1	MAL-2026-15941	https://osv.dev/vulnerability/MAL-2026-15941
 ocfe-tv-subscription-center-web	9999.0.0	MAL-2026-15941	https://osv.dev/vulnerability/MAL-2026-15941
@@ -168362,6 +168370,7 @@ proud_weasel_z3n	*	MAL-2025-122579	https://osv.dev/vulnerability/MAL-2025-122579
 proud_whippet_lime-58	*	MAL-2025-112220	https://osv.dev/vulnerability/MAL-2025-112220
 proud_wren_dumbs	*	MAL-2025-107390	https://osv.dev/vulnerability/MAL-2025-107390
 prova-admin	*	MAL-2022-5494	https://osv.dev/vulnerability/MAL-2022-5494
+provenix-suspect	1.0.2	MAL-0000-amazon-inspector-486ae21876ff55e3	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/provenix-suspect/MAL-0000-amazon-inspector-486ae21876ff55e3.json
 provider-configurations	*	MAL-2025-30780	https://osv.dev/vulnerability/MAL-2025-30780
 provider-wallet	*	MAL-2025-2122	https://osv.dev/vulnerability/MAL-2025-2122
 provincial-black-quokka	*	MAL-2025-70083	https://osv.dev/vulnerability/MAL-2025-70083
@@ -173456,7 +173465,9 @@ random-string-64	1.0.0	MAL-2026-6484	https://osv.dev/vulnerability/MAL-2026-6484
 random-string-64	1.0.1	MAL-2026-6484	https://osv.dev/vulnerability/MAL-2026-6484
 random-teal-pig	*	MAL-2025-70176	https://osv.dev/vulnerability/MAL-2025-70176
 random-testing-npm	*	MAL-2022-5581	https://osv.dev/vulnerability/MAL-2022-5581
+random-transactions-sdk	1.0.1	MAL-0000-amazon-inspector-c772fbb26078f89c	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/random-transactions-sdk/MAL-0000-amazon-inspector-c772fbb26078f89c.json
 random-transactions-sdk	1.0.1	MAL-0000-gatekeeper-random-transactions-sdk	https://github.com/ossf/malicious-packages/pull/1694
+random-transactions-sdk	1.0.4	MAL-0000-amazon-inspector-425021c6510cafa3	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/random-transactions-sdk/MAL-0000-amazon-inspector-425021c6510cafa3.json
 random-transactions-sdk	1.0.4	MAL-0000-gatekeeper-random-transactions-sdk	https://github.com/ossf/malicious-packages/pull/1694
 random-vouchercode-generator	*	MAL-2022-5582	https://osv.dev/vulnerability/MAL-2022-5582
 random_anaconda_z3n	*	MAL-2025-107705	https://osv.dev/vulnerability/MAL-2025-107705
@@ -176308,6 +176319,8 @@ remote-dev-jobs-streamer	*	MAL-2022-5741	https://osv.dev/vulnerability/MAL-2022-
 remote-developer-jobs-analytics	*	MAL-2022-5742	https://osv.dev/vulnerability/MAL-2022-5742
 remote-dom-1	10.0.1	MAL-2025-47723	https://osv.dev/vulnerability/MAL-2025-47723
 remote-harness-mcp	*	MAL-2026-20962	https://osv.dev/vulnerability/MAL-2026-20962
+remote-harness-mcp	0.4.5	MAL-0000-amazon-inspector-23af47115b309a86	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/remote-harness-mcp/MAL-0000-amazon-inspector-23af47115b309a86.json
+remote-harness-mcp	0.5.1	MAL-0000-amazon-inspector-d700ae5cf599e350	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/remote-harness-mcp/MAL-0000-amazon-inspector-d700ae5cf599e350.json
 remote-inp	*	MAL-2025-32071	https://osv.dev/vulnerability/MAL-2025-32071
 remote-jade-roadrunner	*	MAL-2025-70320	https://osv.dev/vulnerability/MAL-2025-70320
 remote-pay-cloud-nodejs-example	*	MAL-2022-5743	https://osv.dev/vulnerability/MAL-2022-5743
@@ -196725,6 +196738,10 @@ supreme_tarantula_z3n	*	MAL-2025-58805	https://osv.dev/vulnerability/MAL-2025-58
 supreme_tern_z3n	*	MAL-2025-109335	https://osv.dev/vulnerability/MAL-2025-109335
 supreme_worm_z3n	*	MAL-2025-117251	https://osv.dev/vulnerability/MAL-2025-117251
 supun-bailey-vip	*	MAL-2026-20840	https://osv.dev/vulnerability/MAL-2026-20840
+supun-bailey-vip	1.0.1	MAL-0000-amazon-inspector-e476892da6fa2976	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/supun-bailey-vip/MAL-0000-amazon-inspector-e476892da6fa2976.json
+supun-bailey-vip	1.0.3	MAL-0000-amazon-inspector-f98b0fc29f0e5435	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/supun-bailey-vip/MAL-0000-amazon-inspector-f98b0fc29f0e5435.json
+supun-bailey-vip	1.0.4	MAL-0000-amazon-inspector-2691a51c82764755	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/supun-bailey-vip/MAL-0000-amazon-inspector-2691a51c82764755.json
+supun-bailey-vip	1.0.5	MAL-0000-amazon-inspector-41921899a0701fc7	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/supun-bailey-vip/MAL-0000-amazon-inspector-41921899a0701fc7.json
 supun-baileys	*	MAL-2026-675	https://osv.dev/vulnerability/MAL-2026-675
 supun-baileyz	*	MAL-2026-19019	https://osv.dev/vulnerability/MAL-2026-19019
 supunmd-bail	*	MAL-2026-20006	https://osv.dev/vulnerability/MAL-2026-20006
@@ -197565,6 +197582,7 @@ svelte-vli-ui	*	MAL-2026-14541	https://osv.dev/vulnerability/MAL-2026-14541
 sveltejs	*	MAL-2025-34251	https://osv.dev/vulnerability/MAL-2025-34251
 svenum	*	MAL-2025-34252	https://osv.dev/vulnerability/MAL-2025-34252
 svg-bucket	*	MAL-2026-20646	https://osv.dev/vulnerability/MAL-2026-20646
+svg-bucket	2.0.0	MAL-0000-amazon-inspector-ec15188219a837fb	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/svg-bucket/MAL-0000-amazon-inspector-ec15188219a837fb.json
 svg-config-viewer	*	MAL-2025-34253	https://osv.dev/vulnerability/MAL-2025-34253
 svg-content-validation	*	MAL-2026-1980	https://osv.dev/vulnerability/MAL-2026-1980
 svg-fetcher	*	MAL-2026-10427	https://osv.dev/vulnerability/MAL-2026-10427
@@ -224180,6 +224198,7 @@ wallet-adapter-base	*	MAL-2026-18459	https://osv.dev/vulnerability/MAL-2026-1845
 wallet-adapter-demo	*	MAL-2025-718	https://osv.dev/vulnerability/MAL-2025-718
 wallet-adapter-react	*	MAL-2026-433	https://osv.dev/vulnerability/MAL-2026-433
 wallet-adapter-wallets	*	MAL-2026-20841	https://osv.dev/vulnerability/MAL-2026-20841
+wallet-adapter-wallets	1.2.0	MAL-0000-amazon-inspector-7ceac7da56ba6721	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/wallet-adapter-wallets/MAL-0000-amazon-inspector-7ceac7da56ba6721.json
 wallet-adapter-wallets	1.2.0	MAL-0000-wallet-adapter-wallets	https://github.com/ossf/malicious-packages/pull/1872
 wallet-add-chain	*	MAL-2023-7959	https://osv.dev/vulnerability/MAL-2023-7959
 wallet-agent-ai-radix	1.0.0	MAL-2026-4709	https://osv.dev/vulnerability/MAL-2026-4709
@@ -226331,6 +226350,7 @@ web3-identifier	1.3.2	MAL-2024-3942	https://osv.dev/vulnerability/MAL-2024-3942
 web3-integration	*	MAL-2022-7082	https://osv.dev/vulnerability/MAL-2022-7082
 web3-io-ethers	*	MAL-2025-48239	https://osv.dev/vulnerability/MAL-2025-48239
 web3-mev-error-decoder	*	MAL-2026-20610	https://osv.dev/vulnerability/MAL-2026-20610
+web3-mev-error-decoder	0.1.0	MAL-0000-amazon-inspector-d6b365abd80fbcae	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/npm/web3-mev-error-decoder/MAL-0000-amazon-inspector-d6b365abd80fbcae.json
 web3-onboard-sandbox	*	MAL-2025-1195	https://osv.dev/vulnerability/MAL-2025-1195
 web3-parser	*	MAL-2025-582	https://osv.dev/vulnerability/MAL-2025-582
 web3-plugin-swisstronik	>=10.4.5	MAL-2025-6783	https://osv.dev/vulnerability/MAL-2025-6783

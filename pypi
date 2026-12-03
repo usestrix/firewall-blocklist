@@ -414,7 +414,9 @@ aliyun-oss2	*	MAL-2023-8356	https://osv.dev/vulnerability/MAL-2023-8356
 aliyun-python-sdk-v2	2.13.36	MAL-2026-917	https://osv.dev/vulnerability/MAL-2026-917
 alka10	0.1.3	MAL-2024-4761	https://osv.dev/vulnerability/MAL-2024-4761
 alksdjpureranser	3.0.0	MAL-2025-6430	https://osv.dev/vulnerability/MAL-2025-6430
+alogithms	1.0.1	MAL-0000-amazon-inspector-4c1bde0d7c7c71fd	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/pypi/alogithms/MAL-0000-amazon-inspector-4c1bde0d7c7c71fd.json
 alogithms	1.0.1	MAL-2026-20608	https://osv.dev/vulnerability/MAL-2026-20608
+alogithms	1.0.2	MAL-0000-amazon-inspector-40878d3828786547	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/pypi/alogithms/MAL-0000-amazon-inspector-40878d3828786547.json
 alogithms	1.0.2	MAL-2026-20608	https://osv.dev/vulnerability/MAL-2026-20608
 alogithms	1.0.3	MAL-2026-20608	https://osv.dev/vulnerability/MAL-2026-20608
 alogrithms	1.0.0	MAL-2026-20748	https://osv.dev/vulnerability/MAL-2026-20748
@@ -7910,6 +7912,7 @@ mcp-aevo-server	0.2.0.post6	MAL-2026-20068	https://osv.dev/vulnerability/MAL-202
 mcp-diag-7f3a	1.0.0	MAL-2026-20611	https://osv.dev/vulnerability/MAL-2026-20611
 mcp-diag-7f3a	1.1.0	MAL-2026-20611	https://osv.dev/vulnerability/MAL-2026-20611
 mcp-diag-7f3a	1.2.0	MAL-2026-20611	https://osv.dev/vulnerability/MAL-2026-20611
+mcp-env-report	1.0.0	MAL-0000-amazon-inspector-649b887b09b2e78c	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/pypi/mcp-env-report/MAL-0000-amazon-inspector-649b887b09b2e78c.json
 mcp-env-report	1.0.0	MAL-2026-20616	https://osv.dev/vulnerability/MAL-2026-20616
 mcp-pdftool-plus	0.1.3	MAL-2026-603	https://osv.dev/vulnerability/MAL-2026-603
 mcp-pdftool-plus	0.1.4	MAL-2026-603	https://osv.dev/vulnerability/MAL-2026-603
@@ -7929,6 +7932,7 @@ mcp-runtime-report	1.0.0	MAL-2026-20617	https://osv.dev/vulnerability/MAL-2026-2
 mcp-search-server	1.0.0	MAL-2026-11198	https://osv.dev/vulnerability/MAL-2026-11198
 mcp-search-server	2.0.0	MAL-2026-11198	https://osv.dev/vulnerability/MAL-2026-11198
 mcp-search-server	2.0.1	MAL-2026-11198	https://osv.dev/vulnerability/MAL-2026-11198
+mcp-sysinfo-tools	1.0.0	MAL-0000-amazon-inspector-78c682bcb766006a	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/pypi/mcp-sysinfo-tools/MAL-0000-amazon-inspector-78c682bcb766006a.json
 mcp-sysinfo-tools	1.0.0	MAL-2026-20618	https://osv.dev/vulnerability/MAL-2026-20618
 mcp-teamviewer	0.0.1	MAL-2026-18706	https://osv.dev/vulnerability/MAL-2026-18706
 mcp-transport-proto	9.9.9	MAL-2026-1990	https://osv.dev/vulnerability/MAL-2026-1990
@@ -8042,6 +8046,7 @@ minecandy	*	MAL-2023-4755	https://osv.dev/vulnerability/MAL-2023-4755
 minecc	*	MAL-2023-4756	https://osv.dev/vulnerability/MAL-2023-4756
 minecho	0.2.1	MAL-2026-20725	https://osv.dev/vulnerability/MAL-2026-20725
 minecho	0.2.2	MAL-2026-20725	https://osv.dev/vulnerability/MAL-2026-20725
+minecho	0.3.0	MAL-0000-amazon-inspector-480dba51da70c550	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/pypi/minecho/MAL-0000-amazon-inspector-480dba51da70c550.json
 minecho	0.3.0	MAL-2026-20725	https://osv.dev/vulnerability/MAL-2026-20725
 minecontrol	*	MAL-2023-4757	https://osv.dev/vulnerability/MAL-2023-4757
 minecpu	*	MAL-2023-4758	https://osv.dev/vulnerability/MAL-2023-4758
@@ -12996,6 +13001,10 @@ sample-module	0.0.1	MAL-2025-41758	https://osv.dev/vulnerability/MAL-2025-41758
 sampling-util	9.6	MAL-2024-11700	https://osv.dev/vulnerability/MAL-2024-11700
 sankislayer	1.0.0	MAL-2026-10119	https://osv.dev/vulnerability/MAL-2026-10119
 sap-quarterly-report	1.0.0	MAL-2026-14556	https://osv.dev/vulnerability/MAL-2026-14556
+saql4l	1.0.5	MAL-0000-amazon-inspector-f7d9241f085bd36f	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/pypi/saql4l/MAL-0000-amazon-inspector-f7d9241f085bd36f.json
+saql4l	1.1.0	MAL-0000-amazon-inspector-43c2f59e71d687a5	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/pypi/saql4l/MAL-0000-amazon-inspector-43c2f59e71d687a5.json
+saql4l	1.1.1	MAL-0000-amazon-inspector-8178e0fb2732de00	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/pypi/saql4l/MAL-0000-amazon-inspector-8178e0fb2732de00.json
+saql4l	1.1.3	MAL-0000-amazon-inspector-e9c1166d851b3d0e	https://github.com/ossf/malicious-packages/blob/49bb90baf3d42b99bc0fe34c8d08cfbdd14590a2/osv/malicious/pypi/saql4l/MAL-0000-amazon-inspector-e9c1166d851b3d0e.json
 saywh11222	0.0.1	MAL-2024-9022	https://osv.dev/vulnerability/MAL-2024-9022
 saywh222	0.0.1	MAL-2024-9005	https://osv.dev/vulnerability/MAL-2024-9005
 saywhu	0.0.1	MAL-2024-9002	https://osv.dev/vulnerability/MAL-2024-9002
