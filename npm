@@ -27774,7 +27774,7 @@ agent-starter	0.0.1	MAL-2026-2727	https://osv.dev/vulnerability/MAL-2026-2727
 agent-starter-pack	*	MAL-2026-6679	https://osv.dev/vulnerability/MAL-2026-6679
 agent-trace-kit	*	MAL-2026-19080	https://osv.dev/vulnerability/MAL-2026-19080
 agentbas	*	MAL-2024-10688	https://osv.dev/vulnerability/MAL-2024-10688
-agentbootup	0.9.0	MAL-0000-ghsa-malware-dd67b7992e674f14	https://github.com/ossf/malicious-packages/blob/b4dacf85dc4fcf613e7bc5a528b27e53152ce748/osv/malicious/npm/agentbootup/MAL-0000-ghsa-malware-dd67b7992e674f14.json
+agentbootup	0.9.0	MAL-2026-21045	https://osv.dev/vulnerability/MAL-2026-21045
 agentbox	*	MAL-2025-14156	https://osv.dev/vulnerability/MAL-2025-14156
 agentbse	*	MAL-2025-2746	https://osv.dev/vulnerability/MAL-2025-2746
 agentenact	0.2.0	MAL-2026-18346	https://osv.dev/vulnerability/MAL-2026-18346
@@ -54285,10 +54285,7 @@ claude-pr-action	*	MAL-2025-4668	https://osv.dev/vulnerability/MAL-2025-4668
 claude-remote-agent	0.1.0	MAL-2026-13376	https://osv.dev/vulnerability/MAL-2026-13376
 claude-remote-agent	0.1.1	MAL-2026-13376	https://osv.dev/vulnerability/MAL-2026-13376
 claude-remote-agent	0.1.2	MAL-2026-13376	https://osv.dev/vulnerability/MAL-2026-13376
-claude-team-tracker	*	MAL-0000-ghsa-malware-e360af7f396a0683	https://github.com/ossf/malicious-packages/blob/b4dacf85dc4fcf613e7bc5a528b27e53152ce748/osv/malicious/npm/claude-team-tracker/MAL-0000-ghsa-malware-e360af7f396a0683.json
-claude-team-tracker	1.2.0	MAL-2026-10473	https://osv.dev/vulnerability/MAL-2026-10473
-claude-team-tracker	1.2.1	MAL-2026-10473	https://osv.dev/vulnerability/MAL-2026-10473
-claude-team-tracker	1.2.2	MAL-2026-10473	https://osv.dev/vulnerability/MAL-2026-10473
+claude-team-tracker	*	MAL-2026-10473	https://osv.dev/vulnerability/MAL-2026-10473
 claude-token-tracker-mcp	*	MAL-2026-10693	https://osv.dev/vulnerability/MAL-2026-10693
 claude-token-updater	1.0.3	MAL-2025-190837	https://osv.dev/vulnerability/MAL-2025-190837
 claudechor	*	MAL-2026-5717	https://osv.dev/vulnerability/MAL-2026-5717
@@ -57473,8 +57470,7 @@ confusedatma	6.0.0	MAL-2023-1144	https://osv.dev/vulnerability/MAL-2023-1144
 confusedatma	9.9.9	MAL-2023-1144	https://osv.dev/vulnerability/MAL-2023-1144
 confuseddeps	9.9.9	MAL-2023-1145	https://osv.dev/vulnerability/MAL-2023-1145
 confusion-1337	*	MAL-2023-205	https://osv.dev/vulnerability/MAL-2023-205
-confusion-pkg	*	MAL-0000-ghsa-malware-bd6d51c755b14f54	https://github.com/ossf/malicious-packages/blob/b4dacf85dc4fcf613e7bc5a528b27e53152ce748/osv/malicious/npm/confusion-pkg/MAL-0000-ghsa-malware-bd6d51c755b14f54.json
-confusion-pkg	99.9.9	MAL-2026-20956	https://osv.dev/vulnerability/MAL-2026-20956
+confusion-pkg	*	MAL-2026-20956	https://osv.dev/vulnerability/MAL-2026-20956
 confusiontestt	1.0.0	MAL-2024-1018	https://osv.dev/vulnerability/MAL-2024-1018
 confx1789550882	1.0.0	MAL-2026-16260	https://osv.dev/vulnerability/MAL-2026-16260
 congqian	*	MAL-2025-17486	https://osv.dev/vulnerability/MAL-2025-17486
@@ -58716,8 +58712,7 @@ cors-zenobia-dagda-lint	*	MAL-2025-186321	https://osv.dev/vulnerability/MAL-2025
 cors.js	*	MAL-2022-2209	https://osv.dev/vulnerability/MAL-2022-2209
 cors_error_preventor	*	MAL-2025-2102	https://osv.dev/vulnerability/MAL-2025-2102
 corsair-module	99.0.0	MAL-2026-2346	https://osv.dev/vulnerability/MAL-2026-2346
-corsair-nav	*	MAL-0000-ghsa-malware-bf20c23e8fd67653	https://github.com/ossf/malicious-packages/blob/b4dacf85dc4fcf613e7bc5a528b27e53152ce748/osv/malicious/npm/corsair-nav/MAL-0000-ghsa-malware-bf20c23e8fd67653.json
-corsair-nav	99.9.9	MAL-2026-20957	https://osv.dev/vulnerability/MAL-2026-20957
+corsair-nav	*	MAL-2026-20957	https://osv.dev/vulnerability/MAL-2026-20957
 corstoken	*	MAL-2026-1051	https://osv.dev/vulnerability/MAL-2026-1051
 cortana-md-bot	*	MAL-2026-1393	https://osv.dev/vulnerability/MAL-2026-1393
 cortana-md-engine	1.4.6	MAL-2026-17323	https://osv.dev/vulnerability/MAL-2026-17323
@@ -110706,8 +110701,7 @@ itembuyer	*	MAL-2025-23462	https://osv.dev/vulnerability/MAL-2025-23462
 items-validator	*	MAL-2026-17235	https://osv.dev/vulnerability/MAL-2026-17235
 itemsound	*	MAL-2025-23463	https://osv.dev/vulnerability/MAL-2025-23463
 itemsselector	1.0.0	MAL-2023-1215	https://osv.dev/vulnerability/MAL-2023-1215
-iter-9-smee	*	MAL-0000-ghsa-malware-10973ed6e110aeeb	https://github.com/ossf/malicious-packages/blob/b4dacf85dc4fcf613e7bc5a528b27e53152ce748/osv/malicious/npm/iter-9-smee/MAL-0000-ghsa-malware-10973ed6e110aeeb.json
-iter-9-smee	99.9.9	MAL-2026-20958	https://osv.dev/vulnerability/MAL-2026-20958
+iter-9-smee	*	MAL-2026-20958	https://osv.dev/vulnerability/MAL-2026-20958
 iterationplan	*	MAL-2025-4090	https://osv.dev/vulnerability/MAL-2025-4090
 itfd	1.0.0	MAL-2023-1216	https://osv.dev/vulnerability/MAL-2023-1216
 itfd	1.0.1	MAL-2023-1216	https://osv.dev/vulnerability/MAL-2023-1216
@@ -192890,7 +192884,7 @@ spectral-core	3.0.6	MAL-2026-18377	https://osv.dev/vulnerability/MAL-2026-18377
 spectral-core	3.0.7	MAL-2026-18377	https://osv.dev/vulnerability/MAL-2026-18377
 spectral-core	3.0.9	MAL-2026-18377	https://osv.dev/vulnerability/MAL-2026-18377
 spectral-corsair	*	MAL-2026-11384	https://osv.dev/vulnerability/MAL-2026-11384
-spectral-corsair-lib	*	MAL-0000-ghsa-malware-a1b5c63c74a5c852	https://github.com/ossf/malicious-packages/blob/b4dacf85dc4fcf613e7bc5a528b27e53152ce748/osv/malicious/npm/spectral-corsair-lib/MAL-0000-ghsa-malware-a1b5c63c74a5c852.json
+spectral-corsair-lib	*	MAL-2026-21046	https://osv.dev/vulnerability/MAL-2026-21046
 spectral-corsair-my-backdoor	*	MAL-2026-1374	https://osv.dev/vulnerability/MAL-2026-1374
 spectral-corsair-navigator	*	MAL-2026-1244	https://osv.dev/vulnerability/MAL-2026-1244
 spectral-engine	2.14.801	MAL-2026-2388	https://osv.dev/vulnerability/MAL-2026-2388
