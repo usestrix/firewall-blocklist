@@ -27625,11 +27625,11 @@ aether-vulcan-nightwatch-release-it	*	MAL-2025-139245	https://osv.dev/vulnerabil
 aether-xenos-xenon-elektra	*	MAL-2025-139246	https://osv.dev/vulnerability/MAL-2025-139246
 aether-yaml-xo-xo	*	MAL-2025-139247	https://osv.dev/vulnerability/MAL-2025-139247
 aetheria-baileys	1.0.0	MAL-0000-aetheria-baileys	https://github.com/ossf/malicious-packages/pull/1894
-aetheria-baileys	1.0.0	MAL-0000-invisirisk-aetheria-baileys	https://github.com/ossf/malicious-packages/blob/9c2db1f39a8c3a8306d4ca63111cc0341924db81/osv/malicious/npm/aetheria-baileys/MAL-0000-invisirisk-aetheria-baileys.json
+aetheria-baileys	1.0.0	MAL-2026-21037	https://osv.dev/vulnerability/MAL-2026-21037
 aetheria-baileys	1.0.1	MAL-0000-aetheria-baileys	https://github.com/ossf/malicious-packages/pull/1894
-aetheria-baileys	1.0.1	MAL-0000-invisirisk-aetheria-baileys	https://github.com/ossf/malicious-packages/blob/9c2db1f39a8c3a8306d4ca63111cc0341924db81/osv/malicious/npm/aetheria-baileys/MAL-0000-invisirisk-aetheria-baileys.json
+aetheria-baileys	1.0.1	MAL-2026-21037	https://osv.dev/vulnerability/MAL-2026-21037
 aetheria-baileys	1.0.2	MAL-0000-aetheria-baileys	https://github.com/ossf/malicious-packages/pull/1894
-aetheria-baileys	1.0.2	MAL-0000-invisirisk-aetheria-baileys	https://github.com/ossf/malicious-packages/blob/9c2db1f39a8c3a8306d4ca63111cc0341924db81/osv/malicious/npm/aetheria-baileys/MAL-0000-invisirisk-aetheria-baileys.json
+aetheria-baileys	1.0.2	MAL-2026-21037	https://osv.dev/vulnerability/MAL-2026-21037
 aetherlog	*	MAL-2025-14132	https://osv.dev/vulnerability/MAL-2025-14132
 aeux	*	MAL-2022-880	https://osv.dev/vulnerability/MAL-2022-880
 aeynrshfkolcvpjq	*	MAL-2025-14133	https://osv.dev/vulnerability/MAL-2025-14133
