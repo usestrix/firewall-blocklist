@@ -75661,7 +75661,7 @@ enclose-eslint	99.99.2	MAL-2025-192352	https://osv.dev/vulnerability/MAL-2025-19
 encode-promise-cold-awk-easy	*	MAL-2025-186739	https://osv.dev/vulnerability/MAL-2025-186739
 encode-rain-refactor-execute-pi	*	MAL-2025-186740	https://osv.dev/vulnerability/MAL-2025-186740
 encode-route-deserialize-eta-export	*	MAL-2025-186741	https://osv.dev/vulnerability/MAL-2025-186741
-encodec	*	MAL-0000-ghsa-malware-4b1c4308bb2d4266	https://github.com/ossf/malicious-packages/blob/2dd0ce77209e9e0f1af755a12ff432e151211ffa/osv/malicious/npm/encodec/MAL-0000-ghsa-malware-4b1c4308bb2d4266.json
+encodec	*	MAL-2026-21075	https://osv.dev/vulnerability/MAL-2026-21075
 encodeco	*	MAL-2025-19641	https://osv.dev/vulnerability/MAL-2025-19641
 encodelen	*	MAL-2024-1362	https://osv.dev/vulnerability/MAL-2024-1362
 encounter-playground	0.0.2	MAL-2025-47312	https://osv.dev/vulnerability/MAL-2025-47312
