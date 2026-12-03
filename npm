@@ -142183,8 +142183,8 @@ mycompany-internal-fuzz	*	MAL-2022-4758	https://osv.dev/vulnerability/MAL-2022-4
 myconfusedfunctionpoctestpackage	*	MAL-2025-1507	https://osv.dev/vulnerability/MAL-2025-1507
 mycore-ledger-sdk	99.0.0	MAL-0000-invisirisk-mycore-ledger-sdk	https://github.com/ossf/malicious-packages/pull/1893
 mycore-processor-sdk	99.0.0	MAL-0000-invisirisk-mycore-processor-sdk	https://github.com/ossf/malicious-packages/pull/1893
-mycore-sdk	99.0.0	MAL-0000-mycore-sdk	https://github.com/ossf/malicious-packages/pull/1889
-mycore-sdk	99.0.1	MAL-0000-mycore-sdk	https://github.com/ossf/malicious-packages/pull/1889
+mycore-sdk	99.0.0	MAL-0000-mycore-sdk	https://github.com/ossf/malicious-packages/blob/94e1e8431e91aa93305ed8cc4c71f3bddcfd729c/osv/malicious/npm/mycore-sdk/MAL-0000-mycore-sdk.json
+mycore-sdk	99.0.1	MAL-0000-mycore-sdk	https://github.com/ossf/malicious-packages/blob/94e1e8431e91aa93305ed8cc4c71f3bddcfd729c/osv/malicious/npm/mycore-sdk/MAL-0000-mycore-sdk.json
 mycryptoapi-adapter	*	MAL-2022-4759	https://osv.dev/vulnerability/MAL-2022-4759
 mydctest	>=1.0.0	MAL-2025-41396	https://osv.dev/vulnerability/MAL-2025-41396
 mydctest1	9.9.9	MAL-2025-41397	https://osv.dev/vulnerability/MAL-2025-41397
