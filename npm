@@ -50568,6 +50568,7 @@ chalk-tempalte	1.0.17	MAL-2026-4517	https://osv.dev/vulnerability/MAL-2026-4517
 chalk-tempalte	1.0.19	MAL-2026-4517	https://osv.dev/vulnerability/MAL-2026-4517
 chalk-tempalte	1.0.20	MAL-2026-4517	https://osv.dev/vulnerability/MAL-2026-4517
 chalk-template	1.1.1	MAL-2025-46970	https://osv.dev/vulnerability/MAL-2025-46970
+chalk-ts-logger	*	MAL-0000-ghsa-malware-b5b607e8a62412d0	https://github.com/ossf/malicious-packages/blob/94bdeab2c3f0d57a979db4fb5e50cbc47b1c5a30/osv/malicious/npm/chalk-ts-logger/MAL-0000-ghsa-malware-b5b607e8a62412d0.json
 chalk-ultra	*	MAL-2026-6300	https://osv.dev/vulnerability/MAL-2026-6300
 chalk-ursa-leda-pegasus	*	MAL-2025-140659	https://osv.dev/vulnerability/MAL-2025-140659
 chalk-util	1.0.0	MAL-2026-14168	https://osv.dev/vulnerability/MAL-2026-14168
@@ -164131,6 +164132,7 @@ polyfill039	1.12.20	MAL-2025-47718	https://osv.dev/vulnerability/MAL-2025-47718
 polyfliof92	*	MAL-2025-42134	https://osv.dev/vulnerability/MAL-2025-42134
 polygon-adapter	*	MAL-2022-5408	https://osv.dev/vulnerability/MAL-2022-5408
 polygon-bitquery-api	*	MAL-2026-1204	https://osv.dev/vulnerability/MAL-2026-1204
+polygon-bitquery-apis	*	MAL-0000-ghsa-malware-45e7ef3c0290b2aa	https://github.com/ossf/malicious-packages/blob/94bdeab2c3f0d57a979db4fb5e50cbc47b1c5a30/osv/malicious/npm/polygon-bitquery-apis/MAL-0000-ghsa-malware-45e7ef3c0290b2aa.json
 polygon-gama-apis	*	MAL-2026-10147	https://osv.dev/vulnerability/MAL-2026-10147
 polygon-gamma-api	*	MAL-2026-1333	https://osv.dev/vulnerability/MAL-2026-1333
 polygon-gamma-apis	*	MAL-2026-10148	https://osv.dev/vulnerability/MAL-2026-10148
@@ -164153,6 +164155,7 @@ polymarket-clob-client	2.1.1	MAL-2026-4643	https://osv.dev/vulnerability/MAL-202
 polymarket-clob-math	*	MAL-2026-6556	https://osv.dev/vulnerability/MAL-2026-6556
 polymarket-clob-maths	*	MAL-2026-6691	https://osv.dev/vulnerability/MAL-2026-6691
 polymarket-copy-trading	*	MAL-2026-4213	https://osv.dev/vulnerability/MAL-2026-4213
+polymarket-gamma-api	*	MAL-0000-ghsa-malware-06f2f3d78af24130	https://github.com/ossf/malicious-packages/blob/94bdeab2c3f0d57a979db4fb5e50cbc47b1c5a30/osv/malicious/npm/polymarket-gamma-api/MAL-0000-ghsa-malware-06f2f3d78af24130.json
 polymarket-gamma-apis	*	MAL-2026-10149	https://osv.dev/vulnerability/MAL-2026-10149
 polymarket-kelly-math	3.5.2	MAL-2026-10068	https://osv.dev/vulnerability/MAL-2026-10068
 polymarket-kelly-math-stake	*	MAL-2026-10199	https://osv.dev/vulnerability/MAL-2026-10199
