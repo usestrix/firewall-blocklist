@@ -17269,7 +17269,7 @@
 @trashcore/baileys	4.2.5	MAL-2026-18905	https://osv.dev/vulnerability/MAL-2026-18905
 @trashcore/baileys	4.2.6	MAL-2026-18905	https://osv.dev/vulnerability/MAL-2026-18905
 @trashcore/baileys	4.2.7	MAL-2026-18905	https://osv.dev/vulnerability/MAL-2026-18905
-@travaxis/travaxis-motion-engine	*	MAL-0000-ghsa-malware-3ba7eaf9fdcbdc63	https://github.com/ossf/malicious-packages/blob/7089aae4dfa70d669e00e8735a5762cc354cfd50/osv/malicious/npm/@travaxis/travaxis-motion-engine/MAL-0000-ghsa-malware-3ba7eaf9fdcbdc63.json
+@travaxis/travaxis-motion-engine	*	MAL-2026-21145	https://osv.dev/vulnerability/MAL-2026-21145
 @trefox/sleekshop-js	0.1.6	MAL-2025-191058	https://osv.dev/vulnerability/MAL-2025-191058
 @trein/puik	*	MAL-2023-68	https://osv.dev/vulnerability/MAL-2023-68
 @trein/puik-experimental	*	MAL-2023-69	https://osv.dev/vulnerability/MAL-2023-69
@@ -219783,7 +219783,7 @@ veldora	*	MAL-2026-11018	https://osv.dev/vulnerability/MAL-2026-11018
 veli5631	*	MAL-2025-71426	https://osv.dev/vulnerability/MAL-2025-71426
 vell	*	MAL-2025-38192	https://osv.dev/vulnerability/MAL-2025-38192
 vellent	*	MAL-2025-38193	https://osv.dev/vulnerability/MAL-2025-38193
-velnoric-schema-weaver	*	MAL-0000-ghsa-malware-0f23b6c44017c4d3	https://github.com/ossf/malicious-packages/blob/7089aae4dfa70d669e00e8735a5762cc354cfd50/osv/malicious/npm/velnoric-schema-weaver/MAL-0000-ghsa-malware-0f23b6c44017c4d3.json
+velnoric-schema-weaver	*	MAL-2026-21146	https://osv.dev/vulnerability/MAL-2026-21146
 velo-docs	*	MAL-2022-6902	https://osv.dev/vulnerability/MAL-2022-6902
 velo-external-database-adapter	*	MAL-2023-933	https://osv.dev/vulnerability/MAL-2023-933
 velocity_0cwg7_h1n7q_blossom	*	MAL-2025-38194	https://osv.dev/vulnerability/MAL-2025-38194
