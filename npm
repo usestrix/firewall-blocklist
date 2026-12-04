@@ -6179,6 +6179,7 @@
 @espn/fetlife-assets	*	MAL-2022-253	https://osv.dev/vulnerability/MAL-2022-253
 @esportal/ui-kit	8.3.3	MAL-2024-3258	https://osv.dev/vulnerability/MAL-2024-3258
 @esportal/ui-kit	8.3.4	MAL-2024-3258	https://osv.dev/vulnerability/MAL-2024-3258
+@estheryu/baileys	1.0.0	MAL-0000-invisirisk-estheryu-baileys	https://github.com/ossf/malicious-packages/pull/1906
 @etech-flex-sre/ls-loading-spinner	*	MAL-2025-5596	https://osv.dev/vulnerability/MAL-2025-5596
 @ethena/shared-ui	*	MAL-2025-2023	https://osv.dev/vulnerability/MAL-2025-2023
 @ethers-js/contracts	6.9.0	MAL-2026-13937	https://osv.dev/vulnerability/MAL-2026-13937
