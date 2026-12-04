@@ -83174,8 +83174,8 @@ farout-sync-regulus-node-config	*	MAL-2025-142426	https://osv.dev/vulnerability/
 farout-tethys-antares-koa	*	MAL-2025-142427	https://osv.dev/vulnerability/MAL-2025-142427
 farout-vega-vulcan-rollup	*	MAL-2025-142428	https://osv.dev/vulnerability/MAL-2025-142428
 farout-yonder-convict-iota	*	MAL-2025-142429	https://osv.dev/vulnerability/MAL-2025-142429
-farplotzy	0.1.0	MAL-0000-chainguard-farplotzy	https://github.com/ossf/malicious-packages/pull/1896
-farplotzy	1.0.1	MAL-0000-chainguard-farplotzy	https://github.com/ossf/malicious-packages/pull/1896
+farplotzy	0.1.0	MAL-0000-chainguard-farplotzy	https://github.com/ossf/malicious-packages/blob/f1400a0cd96ea51ac0d8b58e63a2558aaf1a85c7/osv/malicious/npm/farplotzy/MAL-0000-chainguard-farplotzy.json
+farplotzy	1.0.1	MAL-0000-chainguard-farplotzy	https://github.com/ossf/malicious-packages/blob/f1400a0cd96ea51ac0d8b58e63a2558aaf1a85c7/osv/malicious/npm/farplotzy/MAL-0000-chainguard-farplotzy.json
 farwolf	*	MAL-2025-20232	https://osv.dev/vulnerability/MAL-2025-20232
 fas_elbridge_server	*	MAL-2023-8339	https://osv.dev/vulnerability/MAL-2023-8339
 fascinating-blush-gecko	*	MAL-2025-68250	https://osv.dev/vulnerability/MAL-2025-68250
