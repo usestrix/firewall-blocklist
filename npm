@@ -4510,6 +4510,7 @@
 @cygnus-dao/core	*	MAL-2026-19982	https://osv.dev/vulnerability/MAL-2026-19982
 @cygnus-finance/sdk	*	MAL-2026-19983	https://osv.dev/vulnerability/MAL-2026-19983
 @cygnusfi/sdk	*	MAL-2026-19984	https://osv.dev/vulnerability/MAL-2026-19984
+@d0ug_dc_1/fulfillment-cuprum-auth-widget	0.0.1	MAL-0000-invisirisk-d0ug_dc_1-fulfillment-cuprum-auth-widget	https://github.com/ossf/malicious-packages/pull/1908
 @daffaadev/baileys	1.0.1	MAL-2026-18813	https://osv.dev/vulnerability/MAL-2026-18813
 @daffaadev/baileyss	1.0.0	MAL-2026-18814	https://osv.dev/vulnerability/MAL-2026-18814
 @daffadeveloper/baileys	*	MAL-2026-1117	https://osv.dev/vulnerability/MAL-2026-1117
@@ -88752,6 +88753,7 @@ fulfillment-cuprum-auth-widget	1.0.0	MAL-2026-16176	https://osv.dev/vulnerabilit
 fulfillment-cuprum-auth-widget	3.7.0-rc-37	MAL-2026-16176	https://osv.dev/vulnerability/MAL-2026-16176
 fulfillment-cuprum-auth-widget	3.7.1	MAL-2026-16176	https://osv.dev/vulnerability/MAL-2026-16176
 fulfillment-cuprum-auth-widget	3.7.2	MAL-2026-16176	https://osv.dev/vulnerability/MAL-2026-16176
+fulfillment-cuprum-auth-widget	3.7.3	MAL-0000-invisirisk-fulfillment-cuprum-auth-widget	https://github.com/ossf/malicious-packages/pull/1908
 fulfillment-portal-common	*	MAL-2024-10975	https://osv.dev/vulnerability/MAL-2024-10975
 full-beige-angelfish	*	MAL-2025-138739	https://osv.dev/vulnerability/MAL-2025-138739
 full-crimson-shark	9.9.9	MAL-2024-9637	https://osv.dev/vulnerability/MAL-2024-9637
