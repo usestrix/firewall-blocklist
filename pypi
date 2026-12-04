@@ -12179,6 +12179,7 @@ raknet-testing-package2	0.0.1	MAL-2025-41730	https://osv.dev/vulnerability/MAL-2
 raknet-testing-package2	0.0.2	MAL-2025-41730	https://osv.dev/vulnerability/MAL-2025-41730
 raknet-testing-package2	0.0.3	MAL-2025-41730	https://osv.dev/vulnerability/MAL-2025-41730
 ramad	*	MAL-2023-5836	https://osv.dev/vulnerability/MAL-2023-5836
+ramap	1.0.0	MAL-0000-kam193-c43dad858a038de7	https://github.com/ossf/malicious-packages/blob/6a8d21d8dc025df6567c7c18c1fe8f79825e9340/osv/malicious/pypi/ramap/MAL-0000-kam193-c43dad858a038de7.json
 ramcandy	*	MAL-2023-5837	https://osv.dev/vulnerability/MAL-2023-5837
 ramcc	*	MAL-2023-5838	https://osv.dev/vulnerability/MAL-2023-5838
 ramcontrol	*	MAL-2023-5839	https://osv.dev/vulnerability/MAL-2023-5839
