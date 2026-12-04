@@ -2260,6 +2260,7 @@ computestpspeedcomp	0.6	MAL-2025-191704	https://osv.dev/vulnerability/MAL-2025-1
 computestpspeedcomp	0.7	MAL-2025-191704	https://osv.dev/vulnerability/MAL-2025-191704
 computestpspeedcompcomp	0.5	MAL-2025-191705	https://osv.dev/vulnerability/MAL-2025-191705
 conda-package-handling111	3.0.0	MAL-2025-41639	https://osv.dev/vulnerability/MAL-2025-41639
+confext	0.7.2	MAL-0000-kam193-6112b9028d45611a	https://github.com/ossf/malicious-packages/blob/33737dfd28d130c4527e6d319b76be9eff81211f/osv/malicious/pypi/confext/MAL-0000-kam193-6112b9028d45611a.json
 config-toolkit	1.0.11	MAL-2026-855	https://osv.dev/vulnerability/MAL-2026-855
 config4py	0.0.1	MAL-2025-41640	https://osv.dev/vulnerability/MAL-2025-41640
 config4py	0.0.16	MAL-2025-41640	https://osv.dev/vulnerability/MAL-2025-41640
@@ -7700,6 +7701,8 @@ magique	0.6.9	MAL-2026-5296	https://osv.dev/vulnerability/MAL-2026-5296
 magique-ai	0.4.4	MAL-2026-5294	https://osv.dev/vulnerability/MAL-2026-5294
 magique-ai	0.4.5	MAL-2026-5294	https://osv.dev/vulnerability/MAL-2026-5294
 magtape	0.3.0	MAL-2026-2240	https://osv.dev/vulnerability/MAL-2026-2240
+mailreader	2.7.1	MAL-0000-kam193-5cdfaf571cba9219	https://github.com/ossf/malicious-packages/blob/33737dfd28d130c4527e6d319b76be9eff81211f/osv/malicious/pypi/mailreader/MAL-0000-kam193-5cdfaf571cba9219.json
+mailreader	2.7.2	MAL-0000-kam193-5cdfaf571cba9219	https://github.com/ossf/malicious-packages/blob/33737dfd28d130c4527e6d319b76be9eff81211f/osv/malicious/pypi/mailreader/MAL-0000-kam193-5cdfaf571cba9219.json
 mainx	0.1	MAL-2025-6540	https://osv.dev/vulnerability/MAL-2025-6540
 mainx	0.4	MAL-2025-6540	https://osv.dev/vulnerability/MAL-2025-6540
 mainx	0.5	MAL-2025-6540	https://osv.dev/vulnerability/MAL-2025-6540
@@ -9098,8 +9101,11 @@ packagename69	1	MAL-2024-5447	https://osv.dev/vulnerability/MAL-2024-5447
 packagescrape	0.9.0	MAL-2024-5448	https://osv.dev/vulnerability/MAL-2024-5448
 packagescraping	0.9.0	MAL-2024-5449	https://osv.dev/vulnerability/MAL-2024-5449
 packed-w3shi	0.0.1	MAL-2025-191809	https://osv.dev/vulnerability/MAL-2025-191809
+pafer	0.9.7	MAL-0000-kam193-fbba18ee1d967575	https://github.com/ossf/malicious-packages/blob/33737dfd28d130c4527e6d319b76be9eff81211f/osv/malicious/pypi/pafer/MAL-0000-kam193-fbba18ee1d967575.json
 pafer	0.9.7	MAL-2026-17756	https://osv.dev/vulnerability/MAL-2026-17756
+pafer	0.9.8	MAL-0000-kam193-fbba18ee1d967575	https://github.com/ossf/malicious-packages/blob/33737dfd28d130c4527e6d319b76be9eff81211f/osv/malicious/pypi/pafer/MAL-0000-kam193-fbba18ee1d967575.json
 pafer	0.9.8	MAL-2026-17756	https://osv.dev/vulnerability/MAL-2026-17756
+pafex	2.3	MAL-0000-kam193-c93c0154e8b1093a	https://github.com/ossf/malicious-packages/blob/33737dfd28d130c4527e6d319b76be9eff81211f/osv/malicious/pypi/pafex/MAL-0000-kam193-c93c0154e8b1093a.json
 pafex	2.3	MAL-2026-18094	https://osv.dev/vulnerability/MAL-2026-18094
 paintpy	2.0	MAL-2024-5450	https://osv.dev/vulnerability/MAL-2024-5450
 pam98wyfupa98w	0.0.1	MAL-2025-191810	https://osv.dev/vulnerability/MAL-2025-191810
@@ -12661,6 +12667,7 @@ res-adapter	912.6	MAL-2024-11692	https://osv.dev/vulnerability/MAL-2024-11692
 research-learn	0.0.1	MAL-2025-6577	https://osv.dev/vulnerability/MAL-2025-6577
 research-probe-6150c1c915	0.1.0	MAL-2026-18097	https://osv.dev/vulnerability/MAL-2026-18097
 researchpoc	99.99.9	MAL-2026-504	https://osv.dev/vulnerability/MAL-2026-504
+resion	22.0.1	MAL-0000-kam193-faef2fa312f47368	https://github.com/ossf/malicious-packages/blob/33737dfd28d130c4527e6d319b76be9eff81211f/osv/malicious/pypi/resion/MAL-0000-kam193-faef2fa312f47368.json
 resion	22.0.1	MAL-2026-18095	https://osv.dev/vulnerability/MAL-2026-18095
 resplit	*	MAL-2023-5928	https://osv.dev/vulnerability/MAL-2023-5928
 ressend	0.8	MAL-2024-5938	https://osv.dev/vulnerability/MAL-2024-5938
@@ -17332,6 +17339,7 @@ webockets	*	MAL-2023-2365	https://osv.dev/vulnerability/MAL-2023-2365
 weboscket-client	*	MAL-2023-2366	https://osv.dev/vulnerability/MAL-2023-2366
 webosckets	*	MAL-2023-2367	https://osv.dev/vulnerability/MAL-2023-2367
 webquickauth	2.3.5	MAL-2024-1651	https://osv.dev/vulnerability/MAL-2024-1651
+webreader	2.3.8	MAL-0000-kam193-de08ef5654b024f0	https://github.com/ossf/malicious-packages/blob/33737dfd28d130c4527e6d319b76be9eff81211f/osv/malicious/pypi/webreader/MAL-0000-kam193-de08ef5654b024f0.json
 webreader	2.3.8	MAL-2026-17757	https://osv.dev/vulnerability/MAL-2026-17757
 webscket-client	*	MAL-2023-2368	https://osv.dev/vulnerability/MAL-2023-2368
 websckets	*	MAL-2023-2369	https://osv.dev/vulnerability/MAL-2023-2369
