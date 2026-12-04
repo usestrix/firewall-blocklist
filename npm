@@ -62825,7 +62825,7 @@ demo-npm-dmm	*	MAL-2025-18273	https://osv.dev/vulnerability/MAL-2025-18273
 demo-pet-store	2.0.1	MAL-2025-48559	https://osv.dev/vulnerability/MAL-2025-48559
 demo-pet-store	2.0.2	MAL-2025-48559	https://osv.dev/vulnerability/MAL-2025-48559
 demo-pipelinetest	*	MAL-2026-1219	https://osv.dev/vulnerability/MAL-2026-1219
-demo-pkg-e2e	1.0.0	MAL-0000-demo-pkg-e2e	https://github.com/ossf/malicious-packages/pull/1903
+demo-pkg-e2e	1.0.0	MAL-0000-demo-pkg-e2e	https://github.com/ossf/malicious-packages/blob/1f79b3343abb105d8509dfa95dc61c6a58be9a8d/osv/malicious/npm/demo-pkg-e2e/MAL-0000-demo-pkg-e2e.json
 demo-resources	*	MAL-2024-11165	https://osv.dev/vulnerability/MAL-2024-11165
 demo-saas	*	MAL-2023-8418	https://osv.dev/vulnerability/MAL-2023-8418
 demo-sridhar.com	*	MAL-2024-1508	https://osv.dev/vulnerability/MAL-2024-1508
