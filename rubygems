@@ -2025,6 +2025,7 @@ enc30747	0.0.1	MAL-2026-7669	https://osv.dev/vulnerability/MAL-2026-7669
 enc30778	0.0.1	MAL-2026-7670	https://osv.dev/vulnerability/MAL-2026-7670
 enc30809	0.0.1	MAL-2026-7671	https://osv.dev/vulnerability/MAL-2026-7671
 endosome	22.55.0	MAL-2024-6890	https://osv.dev/vulnerability/MAL-2024-6890
+enkash-pg	1.0.0	MAL-0000-amazon-inspector-9d1650b5e956f4d9	https://github.com/ossf/malicious-packages/blob/30809f07697b0af14d0193d1e354454b87814af7/osv/malicious/rubygems/enkash-pg/MAL-0000-amazon-inspector-9d1650b5e956f4d9.json
 enpit-weather	0.1.0	MAL-2024-6891	https://osv.dev/vulnerability/MAL-2024-6891
 erc20-approve-audit	0.9.1	MAL-2026-17785	https://osv.dev/vulnerability/MAL-2026-17785
 et_azure_insights	0.4.0	MAL-2024-6892	https://osv.dev/vulnerability/MAL-2024-6892
@@ -4078,6 +4079,9 @@ uxwcookie1	0.0.1	MAL-2026-9069	https://osv.dev/vulnerability/MAL-2026-9069
 uxwcookie2	0.0.1	MAL-2026-9070	https://osv.dev/vulnerability/MAL-2026-9070
 uxwcookie3	0.0.1	MAL-2026-9071	https://osv.dev/vulnerability/MAL-2026-9071
 uxwcookie4	0.0.1	MAL-2026-9072	https://osv.dev/vulnerability/MAL-2026-9072
+uznex	99.0.0	MAL-0000-amazon-inspector-58714e58dc6e1990	https://github.com/ossf/malicious-packages/blob/30809f07697b0af14d0193d1e354454b87814af7/osv/malicious/rubygems/uznex/MAL-0000-amazon-inspector-58714e58dc6e1990.json
+uznex-api-doc	99.0.0	MAL-0000-amazon-inspector-d4acfad299a2c9f1	https://github.com/ossf/malicious-packages/blob/30809f07697b0af14d0193d1e354454b87814af7/osv/malicious/rubygems/uznex-api-doc/MAL-0000-amazon-inspector-d4acfad299a2c9f1.json
+uznex-api-doc	99.0.1	MAL-0000-amazon-inspector-ccde29e74cae8ccd	https://github.com/ossf/malicious-packages/blob/30809f07697b0af14d0193d1e354454b87814af7/osv/malicious/rubygems/uznex-api-doc/MAL-0000-amazon-inspector-ccde29e74cae8ccd.json
 v10zzgbqvirfx	0.0.1	MAL-2026-9073	https://osv.dev/vulnerability/MAL-2026-9073
 v11zzgbqvirfx	0.0.1	MAL-2026-9074	https://osv.dev/vulnerability/MAL-2026-9074
 v12zzgbqvirfx	0.0.1	MAL-2026-9075	https://osv.dev/vulnerability/MAL-2026-9075
