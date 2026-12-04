@@ -5221,8 +5221,8 @@ gigl-core	0.3.1	MAL-2026-5811	https://osv.dev/vulnerability/MAL-2026-5811
 giitpython	*	MAL-2023-1855	https://osv.dev/vulnerability/MAL-2023-1855
 giptython	*	MAL-2023-1856	https://osv.dev/vulnerability/MAL-2023-1856
 gipython	*	MAL-2023-1857	https://osv.dev/vulnerability/MAL-2023-1857
-git-apple-llvm	0.0.0	MAL-0000-kam193-6db52d3555417578	https://github.com/ossf/malicious-packages/blob/138c9153d980a992dc87557e9fc5aafc1dee8bf2/osv/malicious/pypi/git-apple-llvm/MAL-0000-kam193-6db52d3555417578.json
-git-apple-llvm	0.1.0	MAL-0000-kam193-6db52d3555417578	https://github.com/ossf/malicious-packages/blob/138c9153d980a992dc87557e9fc5aafc1dee8bf2/osv/malicious/pypi/git-apple-llvm/MAL-0000-kam193-6db52d3555417578.json
+git-apple-llvm	0.0.0	MAL-2026-21144	https://osv.dev/vulnerability/MAL-2026-21144
+git-apple-llvm	0.1.0	MAL-2026-21144	https://osv.dev/vulnerability/MAL-2026-21144
 git-config-sync	0.1.0	MAL-2026-4273	https://osv.dev/vulnerability/MAL-2026-4273
 git-config-sync	0.1.1	MAL-2026-4273	https://osv.dev/vulnerability/MAL-2026-4273
 giteegit	1.0.0	MAL-2025-191739	https://osv.dev/vulnerability/MAL-2025-191739
