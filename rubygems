@@ -4079,10 +4079,10 @@ uxwcookie1	0.0.1	MAL-2026-9069	https://osv.dev/vulnerability/MAL-2026-9069
 uxwcookie2	0.0.1	MAL-2026-9070	https://osv.dev/vulnerability/MAL-2026-9070
 uxwcookie3	0.0.1	MAL-2026-9071	https://osv.dev/vulnerability/MAL-2026-9071
 uxwcookie4	0.0.1	MAL-2026-9072	https://osv.dev/vulnerability/MAL-2026-9072
-uznex	100.0.0	MAL-0000-amazon-inspector-b844b2d7e0ed833d	https://github.com/ossf/malicious-packages/blob/f10e6364a2da4dfbc2d89e097a710d1ec52c822a/osv/malicious/rubygems/uznex/MAL-0000-amazon-inspector-b844b2d7e0ed833d.json
+uznex	100.0.0	MAL-2026-21133	https://osv.dev/vulnerability/MAL-2026-21133
 uznex	99.0.0	MAL-2026-21133	https://osv.dev/vulnerability/MAL-2026-21133
-uznex-api	100.0.0	MAL-0000-amazon-inspector-afb22e94075c4f18	https://github.com/ossf/malicious-packages/blob/f10e6364a2da4dfbc2d89e097a710d1ec52c822a/osv/malicious/rubygems/uznex-api/MAL-0000-amazon-inspector-afb22e94075c4f18.json
-uznex-api-doc	100.0.0	MAL-0000-amazon-inspector-e262eb96d7f7e0bb	https://github.com/ossf/malicious-packages/blob/f10e6364a2da4dfbc2d89e097a710d1ec52c822a/osv/malicious/rubygems/uznex-api-doc/MAL-0000-amazon-inspector-e262eb96d7f7e0bb.json
+uznex-api	100.0.0	MAL-2026-21155	https://osv.dev/vulnerability/MAL-2026-21155
+uznex-api-doc	100.0.0	MAL-2026-21134	https://osv.dev/vulnerability/MAL-2026-21134
 uznex-api-doc	99.0.0	MAL-2026-21134	https://osv.dev/vulnerability/MAL-2026-21134
 uznex-api-doc	99.0.1	MAL-2026-21134	https://osv.dev/vulnerability/MAL-2026-21134
 v10zzgbqvirfx	0.0.1	MAL-2026-9073	https://osv.dev/vulnerability/MAL-2026-9073
