@@ -530,9 +530,15 @@ apihypixel	1.0.5	MAL-2024-4773	https://osv.dev/vulnerability/MAL-2024-4773
 apihypixel	1.0.6	MAL-2024-4773	https://osv.dev/vulnerability/MAL-2024-4773
 apihypixel	1.0.7	MAL-2024-4773	https://osv.dev/vulnerability/MAL-2024-4773
 apilogicserver	14.5.0	MAL-2025-3929	https://osv.dev/vulnerability/MAL-2025-3929
+apimpact	1.0.0	MAL-0000-kam193-68cddfd7223eedc4	https://github.com/ossf/malicious-packages/blob/61a6126479d48b6f7ceef54b569cec521d7fb06f/osv/malicious/pypi/apimpact/MAL-0000-kam193-68cddfd7223eedc4.json
 apimpact	1.0.0	MAL-2026-21153	https://osv.dev/vulnerability/MAL-2026-21153
+apimpact	1.0.1	MAL-0000-kam193-68cddfd7223eedc4	https://github.com/ossf/malicious-packages/blob/61a6126479d48b6f7ceef54b569cec521d7fb06f/osv/malicious/pypi/apimpact/MAL-0000-kam193-68cddfd7223eedc4.json
 apimpact	1.0.1	MAL-2026-21153	https://osv.dev/vulnerability/MAL-2026-21153
+apimpact	1.0.2	MAL-0000-kam193-68cddfd7223eedc4	https://github.com/ossf/malicious-packages/blob/61a6126479d48b6f7ceef54b569cec521d7fb06f/osv/malicious/pypi/apimpact/MAL-0000-kam193-68cddfd7223eedc4.json
 apimpact	1.0.2	MAL-2026-21153	https://osv.dev/vulnerability/MAL-2026-21153
+apimpact-sync	1.0.0	MAL-0000-kam193-56314f7fa4494de5	https://github.com/ossf/malicious-packages/blob/61a6126479d48b6f7ceef54b569cec521d7fb06f/osv/malicious/pypi/apimpact-sync/MAL-0000-kam193-56314f7fa4494de5.json
+apimpact-sync	1.0.1	MAL-0000-kam193-56314f7fa4494de5	https://github.com/ossf/malicious-packages/blob/61a6126479d48b6f7ceef54b569cec521d7fb06f/osv/malicious/pypi/apimpact-sync/MAL-0000-kam193-56314f7fa4494de5.json
+apimpact-sync	1.0.2	MAL-0000-kam193-56314f7fa4494de5	https://github.com/ossf/malicious-packages/blob/61a6126479d48b6f7ceef54b569cec521d7fb06f/osv/malicious/pypi/apimpact-sync/MAL-0000-kam193-56314f7fa4494de5.json
 apkeep	0.1.0	MAL-2026-3431	https://osv.dev/vulnerability/MAL-2026-3431
 apkeep	1.0.1	MAL-2026-3431	https://osv.dev/vulnerability/MAL-2026-3431
 apndas	*	MAL-2023-1585	https://osv.dev/vulnerability/MAL-2023-1585
