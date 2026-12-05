@@ -2260,6 +2260,7 @@ compilecls	1.0.6	MAL-2024-4990	https://osv.dev/vulnerability/MAL-2024-4990
 compose-rl	99.0.0	MAL-2026-2145	https://osv.dev/vulnerability/MAL-2026-2145
 composer-dev	9.9.9	MAL-2026-1987	https://osv.dev/vulnerability/MAL-2026-1987
 compresai	94.6	MAL-2024-10637	https://osv.dev/vulnerability/MAL-2024-10637
+compress-template	0.4.6	MAL-0000-kam193-d32135ffe6880ba1	https://github.com/ossf/malicious-packages/blob/290f444b2963afb3f417b4869a09e751e5aecb32/osv/malicious/pypi/compress-template/MAL-0000-kam193-d32135ffe6880ba1.json
 compressa	94.6	MAL-2024-10638	https://osv.dev/vulnerability/MAL-2024-10638
 compressi	94.6	MAL-2024-10639	https://osv.dev/vulnerability/MAL-2024-10639
 compute-st-speed	0.1	MAL-2025-191703	https://osv.dev/vulnerability/MAL-2025-191703
