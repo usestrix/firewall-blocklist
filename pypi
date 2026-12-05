@@ -10549,6 +10549,7 @@ py-osintultraad	*	MAL-2023-5387	https://osv.dev/vulnerability/MAL-2023-5387
 py-osintvirtualgui	*	MAL-2023-5388	https://osv.dev/vulnerability/MAL-2023-5388
 py-osintvirtualload	*	MAL-2023-5389	https://osv.dev/vulnerability/MAL-2023-5389
 py-osintvisa	*	MAL-2023-5390	https://osv.dev/vulnerability/MAL-2023-5390
+py-parsedecode	*	MAL-0000-py-parsedecode	https://github.com/ossf/malicious-packages/pull/1915
 py-paypalcandyping	*	MAL-2023-5391	https://osv.dev/vulnerability/MAL-2023-5391
 py-paypalgetmine	*	MAL-2023-5392	https://osv.dev/vulnerability/MAL-2023-5392
 py-paypalgetultra	*	MAL-2023-5393	https://osv.dev/vulnerability/MAL-2023-5393
