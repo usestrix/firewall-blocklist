@@ -530,6 +530,9 @@ apihypixel	1.0.5	MAL-2024-4773	https://osv.dev/vulnerability/MAL-2024-4773
 apihypixel	1.0.6	MAL-2024-4773	https://osv.dev/vulnerability/MAL-2024-4773
 apihypixel	1.0.7	MAL-2024-4773	https://osv.dev/vulnerability/MAL-2024-4773
 apilogicserver	14.5.0	MAL-2025-3929	https://osv.dev/vulnerability/MAL-2025-3929
+apimpact	1.0.0	MAL-0000-kam193-c7b49cb42e4bfc22	https://github.com/ossf/malicious-packages/blob/f10e6364a2da4dfbc2d89e097a710d1ec52c822a/osv/malicious/pypi/apimpact/MAL-0000-kam193-c7b49cb42e4bfc22.json
+apimpact	1.0.1	MAL-0000-kam193-c7b49cb42e4bfc22	https://github.com/ossf/malicious-packages/blob/f10e6364a2da4dfbc2d89e097a710d1ec52c822a/osv/malicious/pypi/apimpact/MAL-0000-kam193-c7b49cb42e4bfc22.json
+apimpact	1.0.2	MAL-0000-kam193-c7b49cb42e4bfc22	https://github.com/ossf/malicious-packages/blob/f10e6364a2da4dfbc2d89e097a710d1ec52c822a/osv/malicious/pypi/apimpact/MAL-0000-kam193-c7b49cb42e4bfc22.json
 apkeep	0.1.0	MAL-2026-3431	https://osv.dev/vulnerability/MAL-2026-3431
 apkeep	1.0.1	MAL-2026-3431	https://osv.dev/vulnerability/MAL-2026-3431
 apndas	*	MAL-2023-1585	https://osv.dev/vulnerability/MAL-2023-1585
@@ -11525,6 +11528,8 @@ pypackscraper	1.0.4	MAL-2024-10120	https://osv.dev/vulnerability/MAL-2024-10120
 pypackscraper	1.0.5	MAL-2024-10120	https://osv.dev/vulnerability/MAL-2024-10120
 pypackscraper	1.0.6	MAL-2024-10120	https://osv.dev/vulnerability/MAL-2024-10120
 pypackscraper	1.1.0	MAL-2024-10120	https://osv.dev/vulnerability/MAL-2024-10120
+pyparserdecode	3.3.3	MAL-0000-kam193-fb534c2abcf1a4de	https://github.com/ossf/malicious-packages/blob/f10e6364a2da4dfbc2d89e097a710d1ec52c822a/osv/malicious/pypi/pyparserdecode/MAL-0000-kam193-fb534c2abcf1a4de.json
+pyparserdecode	3.3.4	MAL-0000-kam193-fb534c2abcf1a4de	https://github.com/ossf/malicious-packages/blob/f10e6364a2da4dfbc2d89e097a710d1ec52c822a/osv/malicious/pypi/pyparserdecode/MAL-0000-kam193-fb534c2abcf1a4de.json
 pypdf-fork	6.10.2	MAL-2026-2999	https://osv.dev/vulnerability/MAL-2026-2999
 pypdf-fork	6.10.3	MAL-2026-2999	https://osv.dev/vulnerability/MAL-2026-2999
 pypep	*	MAL-2023-5795	https://osv.dev/vulnerability/MAL-2023-5795
