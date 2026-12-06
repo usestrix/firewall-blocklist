@@ -230499,6 +230499,7 @@ wynn-and-encore	1.0.0	MAL-2024-11503	https://osv.dev/vulnerability/MAL-2024-1150
 wynn-and-encore	100.0.5	MAL-2024-11503	https://osv.dev/vulnerability/MAL-2024-11503
 wynston	*	MAL-2025-39541	https://osv.dev/vulnerability/MAL-2025-39541
 wyrj3i	*	MAL-2026-18577	https://osv.dev/vulnerability/MAL-2026-18577
+wyverent	99.0.0	MAL-0000-ossf-package-analysis-86013fc133925dec	https://github.com/ossf/malicious-packages/blob/31662122aa430f0f5bf9af959468ced1d557efaa/osv/malicious/npm/wyverent/MAL-0000-ossf-package-analysis-86013fc133925dec.json
 wzdui	*	MAL-2025-2722	https://osv.dev/vulnerability/MAL-2025-2722
 wzkbyd-devapp	*	MAL-2025-111047	https://osv.dev/vulnerability/MAL-2025-111047
 wzlsfhxyaqgrnptc	*	MAL-2025-39542	https://osv.dev/vulnerability/MAL-2025-39542
