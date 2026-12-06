@@ -116377,7 +116377,7 @@ kahanmpi	*	MAL-2025-24160	https://osv.dev/vulnerability/MAL-2025-24160
 kahoot-wp	*	MAL-2024-8779	https://osv.dev/vulnerability/MAL-2024-8779
 kaiko-adapter	*	MAL-2022-4094	https://osv.dev/vulnerability/MAL-2022-4094
 kaileys	*	MAL-2026-20779	https://osv.dev/vulnerability/MAL-2026-20779
-kairo-bail-f3	7.0.0-rc13	MAL-0000-ghsa-malware-76a5b2ff2d40c0a3	https://github.com/ossf/malicious-packages/blob/5d3ea25028e68e2dd24b4a797d85eebd0a46736b/osv/malicious/npm/kairo-bail-f3/MAL-0000-ghsa-malware-76a5b2ff2d40c0a3.json
+kairo-bail-f3	7.0.0-rc13	MAL-2026-21159	https://osv.dev/vulnerability/MAL-2026-21159
 kaisarameen	*	MAL-2025-171433	https://osv.dev/vulnerability/MAL-2025-171433
 kaisarazeshem	*	MAL-2025-171434	https://osv.dev/vulnerability/MAL-2025-171434
 kaitlynrivera	*	MAL-2025-171435	https://osv.dev/vulnerability/MAL-2025-171435
