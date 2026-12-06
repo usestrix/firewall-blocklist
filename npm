@@ -16106,7 +16106,7 @@
 @supera/asjnakwndlja	*	MAL-2025-2235	https://osv.dev/vulnerability/MAL-2025-2235
 @supera/share	*	MAL-2025-2236	https://osv.dev/vulnerability/MAL-2025-2236
 @supera/shared	*	MAL-2025-1472	https://osv.dev/vulnerability/MAL-2025-1472
-@superbased/observer-linux-arm64	1.40.0	MAL-0000-ghsa-malware-4a7a6c8c2599c9b1	https://github.com/ossf/malicious-packages/blob/88bc897b918645c88c6111632a5de31977422848/osv/malicious/npm/@superbased/observer-linux-arm64/MAL-0000-ghsa-malware-4a7a6c8c2599c9b1.json
+@superbased/observer-linux-arm64	1.40.0	MAL-2026-21163	https://osv.dev/vulnerability/MAL-2026-21163
 @superbet-group/allowances-js	*	MAL-2023-57	https://osv.dev/vulnerability/MAL-2023-57
 @superbet-group/betting.lib.payments	*	MAL-2023-58	https://osv.dev/vulnerability/MAL-2023-58
 @superbet-group/martech.lib.google-analytics	*	MAL-2023-59	https://osv.dev/vulnerability/MAL-2023-59
@@ -224666,7 +224666,7 @@ watching-shazam-fury-of-the-gods-movie-online-on-free-at-the-home	1.0.0	MAL-2024
 watching-shazam-fury-of-the-gods-movie-online-on-free-at-the-home-free	1.0.0	MAL-2024-3935	https://osv.dev/vulnerability/MAL-2024-3935
 watchlist-widget	*	MAL-2022-7046	https://osv.dev/vulnerability/MAL-2022-7046
 watchman-search-ui	*	MAL-2023-8443	https://osv.dev/vulnerability/MAL-2023-8443
-watchmen-cli-win32-x64	3.2.1	MAL-0000-ghsa-malware-95ac6ef643997652	https://github.com/ossf/malicious-packages/blob/88bc897b918645c88c6111632a5de31977422848/osv/malicious/npm/watchmen-cli-win32-x64/MAL-0000-ghsa-malware-95ac6ef643997652.json
+watchmen-cli-win32-x64	3.2.1	MAL-2026-21164	https://osv.dev/vulnerability/MAL-2026-21164
 water-assert-file-data-emulate	*	MAL-2025-190237	https://osv.dev/vulnerability/MAL-2025-190237
 water-await-kappa-byte-minify	*	MAL-2025-190238	https://osv.dev/vulnerability/MAL-2025-190238
 water-balance-serialize-omicron-deploy	*	MAL-2025-190239	https://osv.dev/vulnerability/MAL-2025-190239
