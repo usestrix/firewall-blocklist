@@ -6410,6 +6410,8 @@ kimportsetup	0.1.1	MAL-2025-47779	https://osv.dev/vulnerability/MAL-2025-47779
 kingwork-test	1.0.1	MAL-2025-191775	https://osv.dev/vulnerability/MAL-2025-191775
 kinto-slack	2.2160.0	MAL-2026-5815	https://osv.dev/vulnerability/MAL-2026-5815
 kirux189894	0.1	MAL-2025-191642	https://osv.dev/vulnerability/MAL-2025-191642
+kitani-validator	0.1.0	MAL-0000-kam193-e50e74a324375083	https://github.com/ossf/malicious-packages/blob/83a82307b55b41279bc80a420dcc36eb8926cc15/osv/malicious/pypi/kitani-validator/MAL-0000-kam193-e50e74a324375083.json
+kitani-validator	0.1.1	MAL-0000-kam193-e50e74a324375083	https://github.com/ossf/malicious-packages/blob/83a82307b55b41279bc80a420dcc36eb8926cc15/osv/malicious/pypi/kitani-validator/MAL-0000-kam193-e50e74a324375083.json
 kjfgjsfgj	0.0.1	MAL-2024-5294	https://osv.dev/vulnerability/MAL-2024-5294
 kjfgjsfgj1	0.0.1	MAL-2024-5295	https://osv.dev/vulnerability/MAL-2024-5295
 kjfgjsfgj12	0.0.1	MAL-2024-5296	https://osv.dev/vulnerability/MAL-2024-5296
