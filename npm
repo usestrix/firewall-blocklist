@@ -44173,8 +44173,8 @@ body-time	*	MAL-2022-1640	https://osv.dev/vulnerability/MAL-2022-1640
 bodyfpvarser	*	MAL-2022-1641	https://osv.dev/vulnerability/MAL-2022-1641
 bodyfuel	*	MAL-2025-15927	https://osv.dev/vulnerability/MAL-2025-15927
 boehmtest	*	MAL-2025-15928	https://osv.dev/vulnerability/MAL-2025-15928
-boevtracker-backend	99.0.0	MAL-0000-ossf-package-analysis-9fbe0c7857702371	https://github.com/ossf/malicious-packages/blob/ca990efe56635c3037d2f1d3cb2e80e96960983e/osv/malicious/npm/boevtracker-backend/MAL-0000-ossf-package-analysis-9fbe0c7857702371.json
-boevtracker-frontend	99.0.0	MAL-0000-ossf-package-analysis-420d7f0d8b819145	https://github.com/ossf/malicious-packages/blob/ca990efe56635c3037d2f1d3cb2e80e96960983e/osv/malicious/npm/boevtracker-frontend/MAL-0000-ossf-package-analysis-420d7f0d8b819145.json
+boevtracker-backend	99.0.0	MAL-2026-21169	https://osv.dev/vulnerability/MAL-2026-21169
+boevtracker-frontend	99.0.0	MAL-2026-21170	https://osv.dev/vulnerability/MAL-2026-21170
 bogbuk	*	MAL-2025-15929	https://osv.dev/vulnerability/MAL-2025-15929
 bohemiaa	*	MAL-2025-15930	https://osv.dev/vulnerability/MAL-2025-15930
 bohr-web	*	MAL-2025-42159	https://osv.dev/vulnerability/MAL-2025-42159
