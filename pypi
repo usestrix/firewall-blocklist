@@ -10239,6 +10239,7 @@ py-cxrd	1.0.0	MAL-2024-5629	https://osv.dev/vulnerability/MAL-2024-5629
 py-cyrd	1.0.0	MAL-2024-5630	https://osv.dev/vulnerability/MAL-2024-5630
 py-czrd	1.0.0	MAL-2024-5631	https://osv.dev/vulnerability/MAL-2024-5631
 py-devoli-common	999.999.999	MAL-2026-15693	https://osv.dev/vulnerability/MAL-2026-15693
+py-dparsing	3.3.4	MAL-0000-kam193-ec6baefa99b2c990	https://github.com/ossf/malicious-packages/blob/3c743c09e986d413bb12cc5dc1ef0f9b62748828/osv/malicious/pypi/py-dparsing/MAL-0000-kam193-ec6baefa99b2c990.json
 py-edccload	*	MAL-2023-5081	https://osv.dev/vulnerability/MAL-2023-5081
 py-edpip	*	MAL-2023-5082	https://osv.dev/vulnerability/MAL-2023-5082
 py-edpipcc	*	MAL-2023-5083	https://osv.dev/vulnerability/MAL-2023-5083
