@@ -107818,6 +107818,7 @@ insightvm-ui-nav-menus	*	MAL-2026-288	https://osv.dev/vulnerability/MAL-2026-288
 insomnia-api	99.0.0	MAL-2026-2773	https://osv.dev/vulnerability/MAL-2026-2773
 insomnia-api	99.0.1	MAL-2026-2773	https://osv.dev/vulnerability/MAL-2026-2773
 insomnia-plugin-api-lint-helper	1.0.0	MAL-2026-17561	https://osv.dev/vulnerability/MAL-2026-17561
+insomnia-plugin-api-lint-utils	1.0.0	MAL-0000-amazon-inspector-5fc163d2257ebded	https://github.com/ossf/malicious-packages/blob/ff330e684e442c1d9dd7348fa9710dd02929d7fe/osv/malicious/npm/insomnia-plugin-api-lint-utils/MAL-0000-amazon-inspector-5fc163d2257ebded.json
 insomnia-plugin-poc-m4gester	*	MAL-2026-6552	https://osv.dev/vulnerability/MAL-2026-6552
 insomnia-plugin-poc-m4gester-run	1.0.0	MAL-2026-10493	https://osv.dev/vulnerability/MAL-2026-10493
 insomnia-plugin-poc-m4gester2	*	MAL-2026-6553	https://osv.dev/vulnerability/MAL-2026-6553
