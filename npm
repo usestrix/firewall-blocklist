@@ -183887,11 +183887,11 @@ sanka-baileyss	2.7.1	MAL-0000-sanka-baileyss	https://github.com/ossf/malicious-p
 sanka-baileyss	2.7.1	MAL-2026-20948	https://osv.dev/vulnerability/MAL-2026-20948
 sanka-baileyss	2.7.2	MAL-0000-sanka-baileyss	https://github.com/ossf/malicious-packages/pull/1884
 sanka-baileyss	2.7.2	MAL-2026-20948	https://osv.dev/vulnerability/MAL-2026-20948
-sanka-baileyss	2.7.3	MAL-0000-invisirisk-sanka-baileyss	https://github.com/ossf/malicious-packages/blob/48554999ee5352c80c1888df19a15f66e0d4f1e8/osv/malicious/npm/sanka-baileyss/MAL-0000-invisirisk-sanka-baileyss.json
-sanka-baileyss	2.7.4	MAL-0000-invisirisk-sanka-baileyss	https://github.com/ossf/malicious-packages/blob/48554999ee5352c80c1888df19a15f66e0d4f1e8/osv/malicious/npm/sanka-baileyss/MAL-0000-invisirisk-sanka-baileyss.json
-sanka-baileyss	2.7.5	MAL-0000-invisirisk-sanka-baileyss	https://github.com/ossf/malicious-packages/blob/48554999ee5352c80c1888df19a15f66e0d4f1e8/osv/malicious/npm/sanka-baileyss/MAL-0000-invisirisk-sanka-baileyss.json
-sanka-baileyss	2.7.6	MAL-0000-invisirisk-sanka-baileyss	https://github.com/ossf/malicious-packages/blob/48554999ee5352c80c1888df19a15f66e0d4f1e8/osv/malicious/npm/sanka-baileyss/MAL-0000-invisirisk-sanka-baileyss.json
-sanka-baileyss	2.7.7	MAL-0000-invisirisk-sanka-baileyss	https://github.com/ossf/malicious-packages/blob/48554999ee5352c80c1888df19a15f66e0d4f1e8/osv/malicious/npm/sanka-baileyss/MAL-0000-invisirisk-sanka-baileyss.json
+sanka-baileyss	2.7.3	MAL-2026-20948	https://osv.dev/vulnerability/MAL-2026-20948
+sanka-baileyss	2.7.4	MAL-2026-20948	https://osv.dev/vulnerability/MAL-2026-20948
+sanka-baileyss	2.7.5	MAL-2026-20948	https://osv.dev/vulnerability/MAL-2026-20948
+sanka-baileyss	2.7.6	MAL-2026-20948	https://osv.dev/vulnerability/MAL-2026-20948
+sanka-baileyss	2.7.7	MAL-2026-20948	https://osv.dev/vulnerability/MAL-2026-20948
 sankson	1.1.2	MAL-2023-1496	https://osv.dev/vulnerability/MAL-2023-1496
 sankson	1.1.4	MAL-2023-1496	https://osv.dev/vulnerability/MAL-2023-1496
 sanshitian-xuehui-linghun-chuti	*	MAL-2025-45955	https://osv.dev/vulnerability/MAL-2025-45955
