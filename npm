@@ -61772,6 +61772,8 @@ dc-test1-asdf	1.0.4	MAL-2024-1619	https://osv.dev/vulnerability/MAL-2024-1619
 dc-test1-asdf	1.0.7	MAL-2024-1619	https://osv.dev/vulnerability/MAL-2024-1619
 dc-testing	99.9.9	MAL-2024-8911	https://osv.dev/vulnerability/MAL-2024-8911
 dc-web-app	*	MAL-2026-1094	https://osv.dev/vulnerability/MAL-2026-1094
+dc_poc_runner_smoke	0.0.1	MAL-0000-invisirisk-dc_poc_runner_smoke	https://github.com/ossf/malicious-packages/pull/1908
+dc_poc_runner_smoke	0.0.2	MAL-0000-invisirisk-dc_poc_runner_smoke	https://github.com/ossf/malicious-packages/pull/1908
 dca-http-searcher	*	MAL-2023-230	https://osv.dev/vulnerability/MAL-2023-230
 dca-huykaiser	*	MAL-2023-7933	https://osv.dev/vulnerability/MAL-2023-7933
 dcapps-cli	*	MAL-2024-11184	https://osv.dev/vulnerability/MAL-2024-11184
@@ -119270,6 +119272,10 @@ kiut-acog-efifav	*	MAL-2025-179772	https://osv.dev/vulnerability/MAL-2025-179772
 kiut-acog-efiufav	*	MAL-2025-179773	https://osv.dev/vulnerability/MAL-2025-179773
 kiut-acog-efv	*	MAL-2025-179774	https://osv.dev/vulnerability/MAL-2025-179774
 kivra_accounts	*	MAL-2025-24571	https://osv.dev/vulnerability/MAL-2025-24571
+kivra_client	0.0.2	MAL-0000-invisirisk-kivra_client	https://github.com/ossf/malicious-packages/pull/1908
+kivra_client	0.0.3	MAL-0000-invisirisk-kivra_client	https://github.com/ossf/malicious-packages/pull/1908
+kivra_client	0.0.4	MAL-0000-invisirisk-kivra_client	https://github.com/ossf/malicious-packages/pull/1908
+kivra_client	0.0.5	MAL-0000-invisirisk-kivra_client	https://github.com/ossf/malicious-packages/pull/1908
 kiwi-11i-project	*	MAL-2025-24572	https://osv.dev/vulnerability/MAL-2025-24572
 kiwi-1in-project	*	MAL-2025-24573	https://osv.dev/vulnerability/MAL-2025-24573
 kiwi-5p3-project	*	MAL-2025-24574	https://osv.dev/vulnerability/MAL-2025-24574
