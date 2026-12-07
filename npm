@@ -171355,9 +171355,6 @@ qaccel	*	MAL-2025-30984	https://osv.dev/vulnerability/MAL-2025-30984
 qaceozkygxufhwin	*	MAL-2025-30985	https://osv.dev/vulnerability/MAL-2025-30985
 qadeerafzal	*	MAL-2025-171733	https://osv.dev/vulnerability/MAL-2025-171733
 qadeerxtechxbaileys	*	MAL-2026-21044	https://osv.dev/vulnerability/MAL-2026-21044
-qadeerxtechxbaileys	7.0.0-rc16	MAL-0000-invisirisk-qadeerxtechxbaileys	https://github.com/ossf/malicious-packages/blob/0131ef2ce7bbc9c2b17f3e80693a670e508399f9/osv/malicious/npm/qadeerxtechxbaileys/MAL-0000-invisirisk-qadeerxtechxbaileys.json
-qadeerxtechxbaileys	7.0.0-rc17	MAL-0000-invisirisk-qadeerxtechxbaileys	https://github.com/ossf/malicious-packages/blob/0131ef2ce7bbc9c2b17f3e80693a670e508399f9/osv/malicious/npm/qadeerxtechxbaileys/MAL-0000-invisirisk-qadeerxtechxbaileys.json
-qadeerxtechxbaileys	7.0.0-rc18	MAL-0000-invisirisk-qadeerxtechxbaileys	https://github.com/ossf/malicious-packages/blob/0131ef2ce7bbc9c2b17f3e80693a670e508399f9/osv/malicious/npm/qadeerxtechxbaileys/MAL-0000-invisirisk-qadeerxtechxbaileys.json
 qadirjamal	*	MAL-2025-171734	https://osv.dev/vulnerability/MAL-2025-171734
 qaisarnasir	*	MAL-2025-171735	https://osv.dev/vulnerability/MAL-2025-171735
 qanreoytksjkwxch	*	MAL-2025-30986	https://osv.dev/vulnerability/MAL-2025-30986
