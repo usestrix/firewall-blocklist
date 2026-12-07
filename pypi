@@ -533,8 +533,10 @@ apilogicserver	14.5.0	MAL-2025-3929	https://osv.dev/vulnerability/MAL-2025-3929
 apimpact	1.0.0	MAL-2026-21153	https://osv.dev/vulnerability/MAL-2026-21153
 apimpact	1.0.1	MAL-2026-21153	https://osv.dev/vulnerability/MAL-2026-21153
 apimpact	1.0.2	MAL-2026-21153	https://osv.dev/vulnerability/MAL-2026-21153
+apimpact-sync	1.0.0	MAL-0000-amazon-inspector-f059404975bbb518	https://github.com/ossf/malicious-packages/blob/f830b0affb44944daa96dcf2b83f1bbacf78a1fd/osv/malicious/pypi/apimpact-sync/MAL-0000-amazon-inspector-f059404975bbb518.json
 apimpact-sync	1.0.0	MAL-2026-21156	https://osv.dev/vulnerability/MAL-2026-21156
 apimpact-sync	1.0.1	MAL-2026-21156	https://osv.dev/vulnerability/MAL-2026-21156
+apimpact-sync	1.0.2	MAL-0000-amazon-inspector-73915df60a2f6ea7	https://github.com/ossf/malicious-packages/blob/f830b0affb44944daa96dcf2b83f1bbacf78a1fd/osv/malicious/pypi/apimpact-sync/MAL-0000-amazon-inspector-73915df60a2f6ea7.json
 apimpact-sync	1.0.2	MAL-2026-21156	https://osv.dev/vulnerability/MAL-2026-21156
 apkeep	0.1.0	MAL-2026-3431	https://osv.dev/vulnerability/MAL-2026-3431
 apkeep	1.0.1	MAL-2026-3431	https://osv.dev/vulnerability/MAL-2026-3431
@@ -1020,6 +1022,7 @@ bash8	1.0.0	MAL-2026-5768	https://osv.dev/vulnerability/MAL-2026-5768
 basic-arithmetics	1.0.0	MAL-2024-12214	https://osv.dev/vulnerability/MAL-2024-12214
 basic-crypt	1.5.2	MAL-2026-21149	https://osv.dev/vulnerability/MAL-2026-21149
 basic-crypt	1.5.3	MAL-2026-21149	https://osv.dev/vulnerability/MAL-2026-21149
+basic-crypt	1.5.4	MAL-0000-amazon-inspector-13049b5ed8c392ca	https://github.com/ossf/malicious-packages/blob/f830b0affb44944daa96dcf2b83f1bbacf78a1fd/osv/malicious/pypi/basic-crypt/MAL-0000-amazon-inspector-13049b5ed8c392ca.json
 basic-crypt	1.5.4	MAL-2026-21149	https://osv.dev/vulnerability/MAL-2026-21149
 batch-shipyard	99.0.0	MAL-2026-2174	https://osv.dev/vulnerability/MAL-2026-2174
 batchran	912.6	MAL-2024-10445	https://osv.dev/vulnerability/MAL-2024-10445
@@ -9199,6 +9202,7 @@ pdf-converter-pro	*	MAL-2026-6541	https://osv.dev/vulnerability/MAL-2026-6541
 pdf2doc	0.3.9	MAL-2024-11657	https://osv.dev/vulnerability/MAL-2024-11657
 pdsuax	0.0.2	MAL-2024-10101	https://osv.dev/vulnerability/MAL-2024-10101
 pdsuax4	0.0.1	MAL-2024-10102	https://osv.dev/vulnerability/MAL-2024-10102
+pearlrunner	0.1.0	MAL-0000-amazon-inspector-c4f1113636469075	https://github.com/ossf/malicious-packages/blob/f830b0affb44944daa96dcf2b83f1bbacf78a1fd/osv/malicious/pypi/pearlrunner/MAL-0000-amazon-inspector-c4f1113636469075.json
 pearlrunner	0.1.0	MAL-2026-21162	https://osv.dev/vulnerability/MAL-2026-21162
 peew	1.0	MAL-2025-41714	https://osv.dev/vulnerability/MAL-2025-41714
 pehttps	0.0.2	MAL-2024-5462	https://osv.dev/vulnerability/MAL-2024-5462
@@ -10239,6 +10243,7 @@ py-cxrd	1.0.0	MAL-2024-5629	https://osv.dev/vulnerability/MAL-2024-5629
 py-cyrd	1.0.0	MAL-2024-5630	https://osv.dev/vulnerability/MAL-2024-5630
 py-czrd	1.0.0	MAL-2024-5631	https://osv.dev/vulnerability/MAL-2024-5631
 py-devoli-common	999.999.999	MAL-2026-15693	https://osv.dev/vulnerability/MAL-2026-15693
+py-dparsing	3.3.4	MAL-0000-amazon-inspector-1695525e9b88d7ac	https://github.com/ossf/malicious-packages/blob/f830b0affb44944daa96dcf2b83f1bbacf78a1fd/osv/malicious/pypi/py-dparsing/MAL-0000-amazon-inspector-1695525e9b88d7ac.json
 py-dparsing	3.3.4	MAL-2026-21188	https://osv.dev/vulnerability/MAL-2026-21188
 py-edccload	*	MAL-2023-5081	https://osv.dev/vulnerability/MAL-2023-5081
 py-edpip	*	MAL-2023-5082	https://osv.dev/vulnerability/MAL-2023-5082
