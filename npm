@@ -15543,6 +15543,7 @@
 @skyzopedia/libsignal-node	*	MAL-2026-1069	https://osv.dev/vulnerability/MAL-2026-1069
 @skyzopedia/ubot	*	MAL-2026-1070	https://osv.dev/vulnerability/MAL-2026-1070
 @sl4x0/internal-package	*	MAL-2025-4295	https://osv.dev/vulnerability/MAL-2025-4295
+@slashbot/baileys	1.0.1	MAL-0000-slashbot-baileys-phantomsub	https://github.com/ossf/malicious-packages/pull/1927
 @slashkit/core	*	MAL-2022-593	https://osv.dev/vulnerability/MAL-2022-593
 @slipless/sdk	1.0.0	MAL-2026-4815	https://osv.dev/vulnerability/MAL-2026-4815
 @smart-dev-wa/baileys	*	MAL-2026-17442	https://osv.dev/vulnerability/MAL-2026-17442
