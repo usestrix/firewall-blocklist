@@ -56077,8 +56077,7 @@ com.unity.editor.tasks	10.0.1	MAL-2025-47628	https://osv.dev/vulnerability/MAL-2
 com.unity.editorcoroutines	*	MAL-2022-2058	https://osv.dev/vulnerability/MAL-2022-2058
 com.unity.entities	*	MAL-2024-11768	https://osv.dev/vulnerability/MAL-2024-11768
 com.unity.ext.nunit	*	MAL-2025-17354	https://osv.dev/vulnerability/MAL-2025-17354
-com.unity.external-dependency-manager	*	MAL-0000-ghsa-malware-6e5a6df8738df004	https://github.com/ossf/malicious-packages/blob/66f0a03739b2aa994e569708a95fe350d7bfb62e/osv/malicious/npm/com.unity.external-dependency-manager/MAL-0000-ghsa-malware-6e5a6df8738df004.json
-com.unity.external-dependency-manager	2.1.1	MAL-2026-20428	https://osv.dev/vulnerability/MAL-2026-20428
+com.unity.external-dependency-manager	*	MAL-2026-20428	https://osv.dev/vulnerability/MAL-2026-20428
 com.unity.external.test-protocol	10.0.1	MAL-2025-47629	https://osv.dev/vulnerability/MAL-2025-47629
 com.unity.formats.fbx	*	MAL-2025-3727	https://osv.dev/vulnerability/MAL-2025-3727
 com.unity.furioos-connection-kit	*	MAL-2025-3728	https://osv.dev/vulnerability/MAL-2025-3728
@@ -81411,8 +81410,8 @@ fable-1gy3t-t9z99-xenon-project	*	MAL-2025-20132	https://osv.dev/vulnerability/M
 fable-2jhy3-dbplf-juniper-project	*	MAL-2025-20133	https://osv.dev/vulnerability/MAL-2025-20133
 fable-501vd-qim9k-moonstone-project	*	MAL-2025-20134	https://osv.dev/vulnerability/MAL-2025-20134
 fable-bmpfz-eqd5r-thunder-project	*	MAL-2025-20135	https://osv.dev/vulnerability/MAL-2025-20135
-fable-csp-poc	*	MAL-0000-ghsa-malware-1761b93c98a6ad8b	https://github.com/ossf/malicious-packages/blob/66f0a03739b2aa994e569708a95fe350d7bfb62e/osv/malicious/npm/fable-csp-poc/MAL-0000-ghsa-malware-1761b93c98a6ad8b.json
-fable-csp-poc-v2	*	MAL-0000-ghsa-malware-de09fcc8de777e13	https://github.com/ossf/malicious-packages/blob/66f0a03739b2aa994e569708a95fe350d7bfb62e/osv/malicious/npm/fable-csp-poc-v2/MAL-0000-ghsa-malware-de09fcc8de777e13.json
+fable-csp-poc	*	MAL-2026-21186	https://osv.dev/vulnerability/MAL-2026-21186
+fable-csp-poc-v2	*	MAL-2026-21187	https://osv.dev/vulnerability/MAL-2026-21187
 fable-d60nj-92p6f-lunar-project	*	MAL-2025-20136	https://osv.dev/vulnerability/MAL-2025-20136
 fable-i5rf0-fh8uj-fern-project	*	MAL-2025-20137	https://osv.dev/vulnerability/MAL-2025-20137
 fable-ronu2-be0jn-jasper-project	*	MAL-2025-20138	https://osv.dev/vulnerability/MAL-2025-20138
