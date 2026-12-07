@@ -2260,7 +2260,6 @@ compilecls	1.0.6	MAL-2024-4990	https://osv.dev/vulnerability/MAL-2024-4990
 compose-rl	99.0.0	MAL-2026-2145	https://osv.dev/vulnerability/MAL-2026-2145
 composer-dev	9.9.9	MAL-2026-1987	https://osv.dev/vulnerability/MAL-2026-1987
 compresai	94.6	MAL-2024-10637	https://osv.dev/vulnerability/MAL-2024-10637
-compress-template	0.4.6	MAL-0000-amazon-inspector-98d454203f4e86fb	https://github.com/ossf/malicious-packages/blob/3b0c63efeaa562c2b68e9aa53ed2d1839429df47/osv/malicious/pypi/compress-template/MAL-0000-amazon-inspector-98d454203f4e86fb.json
 compress-template	0.4.6	MAL-2026-21158	https://osv.dev/vulnerability/MAL-2026-21158
 compressa	94.6	MAL-2024-10638	https://osv.dev/vulnerability/MAL-2024-10638
 compressi	94.6	MAL-2024-10639	https://osv.dev/vulnerability/MAL-2024-10639
@@ -6412,7 +6411,6 @@ kingwork-test	1.0.1	MAL-2025-191775	https://osv.dev/vulnerability/MAL-2025-19177
 kinto-slack	2.2160.0	MAL-2026-5815	https://osv.dev/vulnerability/MAL-2026-5815
 kirux189894	0.1	MAL-2025-191642	https://osv.dev/vulnerability/MAL-2025-191642
 kitani-validator	0.1.0	MAL-2026-21168	https://osv.dev/vulnerability/MAL-2026-21168
-kitani-validator	0.1.1	MAL-0000-amazon-inspector-ed42c0bf309987a4	https://github.com/ossf/malicious-packages/blob/3b0c63efeaa562c2b68e9aa53ed2d1839429df47/osv/malicious/pypi/kitani-validator/MAL-0000-amazon-inspector-ed42c0bf309987a4.json
 kitani-validator	0.1.1	MAL-2026-21168	https://osv.dev/vulnerability/MAL-2026-21168
 kjfgjsfgj	0.0.1	MAL-2024-5294	https://osv.dev/vulnerability/MAL-2024-5294
 kjfgjsfgj1	0.0.1	MAL-2024-5295	https://osv.dev/vulnerability/MAL-2024-5295
@@ -10557,7 +10555,6 @@ py-osintvirtualgui	*	MAL-2023-5388	https://osv.dev/vulnerability/MAL-2023-5388
 py-osintvirtualload	*	MAL-2023-5389	https://osv.dev/vulnerability/MAL-2023-5389
 py-osintvisa	*	MAL-2023-5390	https://osv.dev/vulnerability/MAL-2023-5390
 py-parsedecode	*	MAL-0000-py-parsedecode	https://github.com/ossf/malicious-packages/pull/1915
-py-parsedecode	3.3.4	MAL-0000-amazon-inspector-0282a6eda12a240b	https://github.com/ossf/malicious-packages/blob/3b0c63efeaa562c2b68e9aa53ed2d1839429df47/osv/malicious/pypi/py-parsedecode/MAL-0000-amazon-inspector-0282a6eda12a240b.json
 py-parsedecode	3.3.4	MAL-2026-21157	https://osv.dev/vulnerability/MAL-2026-21157
 py-paypalcandyping	*	MAL-2023-5391	https://osv.dev/vulnerability/MAL-2023-5391
 py-paypalgetmine	*	MAL-2023-5392	https://osv.dev/vulnerability/MAL-2023-5392
@@ -11541,9 +11538,7 @@ pypackscraper	1.0.4	MAL-2024-10120	https://osv.dev/vulnerability/MAL-2024-10120
 pypackscraper	1.0.5	MAL-2024-10120	https://osv.dev/vulnerability/MAL-2024-10120
 pypackscraper	1.0.6	MAL-2024-10120	https://osv.dev/vulnerability/MAL-2024-10120
 pypackscraper	1.1.0	MAL-2024-10120	https://osv.dev/vulnerability/MAL-2024-10120
-pyparserdecode	3.3.3	MAL-0000-amazon-inspector-ccea27d9dc4cfac3	https://github.com/ossf/malicious-packages/blob/3b0c63efeaa562c2b68e9aa53ed2d1839429df47/osv/malicious/pypi/pyparserdecode/MAL-0000-amazon-inspector-ccea27d9dc4cfac3.json
 pyparserdecode	3.3.3	MAL-2026-21154	https://osv.dev/vulnerability/MAL-2026-21154
-pyparserdecode	3.3.4	MAL-0000-amazon-inspector-d61a02628c5d0b45	https://github.com/ossf/malicious-packages/blob/3b0c63efeaa562c2b68e9aa53ed2d1839429df47/osv/malicious/pypi/pyparserdecode/MAL-0000-amazon-inspector-d61a02628c5d0b45.json
 pyparserdecode	3.3.4	MAL-2026-21154	https://osv.dev/vulnerability/MAL-2026-21154
 pypdf-fork	6.10.2	MAL-2026-2999	https://osv.dev/vulnerability/MAL-2026-2999
 pypdf-fork	6.10.3	MAL-2026-2999	https://osv.dev/vulnerability/MAL-2026-2999
@@ -12199,7 +12194,6 @@ raknet-testing-package2	0.0.1	MAL-2025-41730	https://osv.dev/vulnerability/MAL-2
 raknet-testing-package2	0.0.2	MAL-2025-41730	https://osv.dev/vulnerability/MAL-2025-41730
 raknet-testing-package2	0.0.3	MAL-2025-41730	https://osv.dev/vulnerability/MAL-2025-41730
 ramad	*	MAL-2023-5836	https://osv.dev/vulnerability/MAL-2023-5836
-ramap	1.0.0	MAL-0000-amazon-inspector-bb3ec17fccd6befe	https://github.com/ossf/malicious-packages/blob/3b0c63efeaa562c2b68e9aa53ed2d1839429df47/osv/malicious/pypi/ramap/MAL-0000-amazon-inspector-bb3ec17fccd6befe.json
 ramap	1.0.0	MAL-2026-21152	https://osv.dev/vulnerability/MAL-2026-21152
 ramcandy	*	MAL-2023-5837	https://osv.dev/vulnerability/MAL-2023-5837
 ramcc	*	MAL-2023-5838	https://osv.dev/vulnerability/MAL-2023-5838
