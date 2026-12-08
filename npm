@@ -44265,9 +44265,7 @@ body-time	*	MAL-2022-1640	https://osv.dev/vulnerability/MAL-2022-1640
 bodyfpvarser	*	MAL-2022-1641	https://osv.dev/vulnerability/MAL-2022-1641
 bodyfuel	*	MAL-2025-15927	https://osv.dev/vulnerability/MAL-2025-15927
 boehmtest	*	MAL-2025-15928	https://osv.dev/vulnerability/MAL-2025-15928
-boevtracker-backend	99.0.0	MAL-0000-invisirisk-boevtracker-backend	https://github.com/ossf/malicious-packages/blob/a907bd156cf9143f44857cf96043a2d828645535/osv/malicious/npm/boevtracker-backend/MAL-0000-invisirisk-boevtracker-backend.json
 boevtracker-backend	99.0.0	MAL-2026-21169	https://osv.dev/vulnerability/MAL-2026-21169
-boevtracker-frontend	99.0.0	MAL-0000-invisirisk-boevtracker-frontend	https://github.com/ossf/malicious-packages/blob/a907bd156cf9143f44857cf96043a2d828645535/osv/malicious/npm/boevtracker-frontend/MAL-0000-invisirisk-boevtracker-frontend.json
 boevtracker-frontend	99.0.0	MAL-2026-21170	https://osv.dev/vulnerability/MAL-2026-21170
 bogbuk	*	MAL-2025-15929	https://osv.dev/vulnerability/MAL-2025-15929
 bohemiaa	*	MAL-2025-15930	https://osv.dev/vulnerability/MAL-2025-15930
@@ -195069,7 +195067,6 @@ store-locator-widget	9999.0.0	MAL-2026-12804	https://osv.dev/vulnerability/MAL-2
 store-service-worker	0.0.1-security	MAL-2025-49239	https://osv.dev/vulnerability/MAL-2025-49239
 store-service-worker	1.0.0	MAL-2025-49239	https://osv.dev/vulnerability/MAL-2025-49239
 store-std	*	MAL-2025-49240	https://osv.dev/vulnerability/MAL-2025-49240
-store-topstraching-by	99.0.0	MAL-0000-invisirisk-store-topstraching-by	https://github.com/ossf/malicious-packages/blob/a907bd156cf9143f44857cf96043a2d828645535/osv/malicious/npm/store-topstraching-by/MAL-0000-invisirisk-store-topstraching-by.json
 store-topstraching-by	99.0.0	MAL-2026-21419	https://osv.dev/vulnerability/MAL-2026-21419
 store-webpack-config	0.0.1-security	MAL-2025-49241	https://osv.dev/vulnerability/MAL-2025-49241
 store-webpack-config	1.0.0	MAL-2025-49241	https://osv.dev/vulnerability/MAL-2025-49241
@@ -230916,7 +230913,6 @@ wynn-and-encore	1.0.0	MAL-2024-11503	https://osv.dev/vulnerability/MAL-2024-1150
 wynn-and-encore	100.0.5	MAL-2024-11503	https://osv.dev/vulnerability/MAL-2024-11503
 wynston	*	MAL-2025-39541	https://osv.dev/vulnerability/MAL-2025-39541
 wyrj3i	*	MAL-2026-18577	https://osv.dev/vulnerability/MAL-2026-18577
-wyverent	99.0.0	MAL-0000-invisirisk-wyverent	https://github.com/ossf/malicious-packages/blob/a907bd156cf9143f44857cf96043a2d828645535/osv/malicious/npm/wyverent/MAL-0000-invisirisk-wyverent.json
 wyverent	99.0.0	MAL-2026-21160	https://osv.dev/vulnerability/MAL-2026-21160
 wzdui	*	MAL-2025-2722	https://osv.dev/vulnerability/MAL-2025-2722
 wzkbyd-devapp	*	MAL-2025-111047	https://osv.dev/vulnerability/MAL-2025-111047
