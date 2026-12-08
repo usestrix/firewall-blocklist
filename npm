@@ -158441,6 +158441,7 @@ org.mixedrealitytoolkit.spatialmanipulation	10.0.1	MAL-2025-47704	https://osv.de
 org.mixedrealitytoolkit.standardassets	10.0.1	MAL-2025-47705	https://osv.dev/vulnerability/MAL-2025-47705
 org.mixedrealitytoolkit.uxcore	10.0.1	MAL-2025-47706	https://osv.dev/vulnerability/MAL-2025-47706
 org.nuget.google.protobuf	3.36.2	MAL-2026-21417	https://osv.dev/vulnerability/MAL-2026-21417
+org.nuget.system.runtime.compilerservices.unsafe	6.0.0	MAL-0000-amazon-inspector-e818e991944370bf	https://github.com/ossf/malicious-packages/blob/56ba7f59d60877eab7425af3ebcfc03b377c3a96/osv/malicious/npm/org.nuget.system.runtime.compilerservices.unsafe/MAL-0000-amazon-inspector-e818e991944370bf.json
 org.nuget.system.runtime.compilerservices.unsafe	6.0.0	MAL-2026-21596	https://osv.dev/vulnerability/MAL-2026-21596
 org.slf4j.logger	*	MAL-2023-657	https://osv.dev/vulnerability/MAL-2023-657
 organic-aqua-asp	*	MAL-2025-69747	https://osv.dev/vulnerability/MAL-2025-69747
