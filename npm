@@ -61873,7 +61873,7 @@ dc-mobx	*	MAL-2026-1083	https://osv.dev/vulnerability/MAL-2026-1083
 dc-poc-test	>=0.4.0	MAL-2025-41379	https://osv.dev/vulnerability/MAL-2025-41379
 dc-renewals-layout2	9999.0.0	MAL-2026-12671	https://osv.dev/vulnerability/MAL-2026-12671
 dc-repro	2.1.2	MAL-2026-10102	https://osv.dev/vulnerability/MAL-2026-10102
-dc-scope-check-probe	*	MAL-0000-ghsa-malware-3cc5acf2bf93d49a	https://github.com/ossf/malicious-packages/blob/87566f18bc422997bec1f2cc9541252b08b9297b/osv/malicious/npm/dc-scope-check-probe/MAL-0000-ghsa-malware-3cc5acf2bf93d49a.json
+dc-scope-check-probe	*	MAL-2026-21598	https://osv.dev/vulnerability/MAL-2026-21598
 dc-spectrum-v3-core	*	MAL-2025-4697	https://osv.dev/vulnerability/MAL-2025-4697
 dc-test-jq	*	MAL-2022-2367	https://osv.dev/vulnerability/MAL-2022-2367
 dc-test1-asdf	1.0.1	MAL-2024-1619	https://osv.dev/vulnerability/MAL-2024-1619
@@ -61882,9 +61882,7 @@ dc-test1-asdf	1.0.4	MAL-2024-1619	https://osv.dev/vulnerability/MAL-2024-1619
 dc-test1-asdf	1.0.7	MAL-2024-1619	https://osv.dev/vulnerability/MAL-2024-1619
 dc-testing	99.9.9	MAL-2024-8911	https://osv.dev/vulnerability/MAL-2024-8911
 dc-web-app	*	MAL-2026-1094	https://osv.dev/vulnerability/MAL-2026-1094
-dc_poc_runner_smoke	*	MAL-0000-ghsa-malware-94d6fab012e13ad9	https://github.com/ossf/malicious-packages/blob/87566f18bc422997bec1f2cc9541252b08b9297b/osv/malicious/npm/dc_poc_runner_smoke/MAL-0000-ghsa-malware-94d6fab012e13ad9.json
-dc_poc_runner_smoke	0.0.1	MAL-2026-21178	https://osv.dev/vulnerability/MAL-2026-21178
-dc_poc_runner_smoke	0.0.2	MAL-2026-21178	https://osv.dev/vulnerability/MAL-2026-21178
+dc_poc_runner_smoke	*	MAL-2026-21178	https://osv.dev/vulnerability/MAL-2026-21178
 dca-http-searcher	*	MAL-2023-230	https://osv.dev/vulnerability/MAL-2023-230
 dca-huykaiser	*	MAL-2023-7933	https://osv.dev/vulnerability/MAL-2023-7933
 dcapps-cli	*	MAL-2024-11184	https://osv.dev/vulnerability/MAL-2024-11184
@@ -88937,13 +88935,7 @@ fulcrum-sessions	1.0.1	MAL-2026-4568	https://osv.dev/vulnerability/MAL-2026-4568
 fulcrum-sessions	1.1.0	MAL-2026-4568	https://osv.dev/vulnerability/MAL-2026-4568
 fulfillment-auth-widget	>=2.0.1	MAL-2025-6723	https://osv.dev/vulnerability/MAL-2025-6723
 fulfillment-common	*	MAL-2024-11040	https://osv.dev/vulnerability/MAL-2024-11040
-fulfillment-cuprum-auth-widget	*	MAL-0000-ghsa-malware-fabc88ae124bdcac	https://github.com/ossf/malicious-packages/blob/87566f18bc422997bec1f2cc9541252b08b9297b/osv/malicious/npm/fulfillment-cuprum-auth-widget/MAL-0000-ghsa-malware-fabc88ae124bdcac.json
-fulfillment-cuprum-auth-widget	1.0.0	MAL-2026-16176	https://osv.dev/vulnerability/MAL-2026-16176
-fulfillment-cuprum-auth-widget	3.7.0-rc-37	MAL-2026-16176	https://osv.dev/vulnerability/MAL-2026-16176
-fulfillment-cuprum-auth-widget	3.7.1	MAL-2026-16176	https://osv.dev/vulnerability/MAL-2026-16176
-fulfillment-cuprum-auth-widget	3.7.2	MAL-2026-16176	https://osv.dev/vulnerability/MAL-2026-16176
-fulfillment-cuprum-auth-widget	3.7.3	MAL-2026-16176	https://osv.dev/vulnerability/MAL-2026-16176
-fulfillment-cuprum-auth-widget	3.9.0-rc-47	MAL-2026-16176	https://osv.dev/vulnerability/MAL-2026-16176
+fulfillment-cuprum-auth-widget	*	MAL-2026-16176	https://osv.dev/vulnerability/MAL-2026-16176
 fulfillment-portal-common	*	MAL-2024-10975	https://osv.dev/vulnerability/MAL-2024-10975
 full-beige-angelfish	*	MAL-2025-138739	https://osv.dev/vulnerability/MAL-2025-138739
 full-crimson-shark	9.9.9	MAL-2024-9637	https://osv.dev/vulnerability/MAL-2024-9637
@@ -119484,11 +119476,7 @@ kiut-acog-efifav	*	MAL-2025-179772	https://osv.dev/vulnerability/MAL-2025-179772
 kiut-acog-efiufav	*	MAL-2025-179773	https://osv.dev/vulnerability/MAL-2025-179773
 kiut-acog-efv	*	MAL-2025-179774	https://osv.dev/vulnerability/MAL-2025-179774
 kivra_accounts	*	MAL-2025-24571	https://osv.dev/vulnerability/MAL-2025-24571
-kivra_client	*	MAL-0000-ghsa-malware-0e204a06b222bd2d	https://github.com/ossf/malicious-packages/blob/87566f18bc422997bec1f2cc9541252b08b9297b/osv/malicious/npm/kivra_client/MAL-0000-ghsa-malware-0e204a06b222bd2d.json
-kivra_client	0.0.2	MAL-2026-21179	https://osv.dev/vulnerability/MAL-2026-21179
-kivra_client	0.0.3	MAL-2026-21179	https://osv.dev/vulnerability/MAL-2026-21179
-kivra_client	0.0.4	MAL-2026-21179	https://osv.dev/vulnerability/MAL-2026-21179
-kivra_client	0.0.5	MAL-2026-21179	https://osv.dev/vulnerability/MAL-2026-21179
+kivra_client	*	MAL-2026-21179	https://osv.dev/vulnerability/MAL-2026-21179
 kiwi-11i-project	*	MAL-2025-24572	https://osv.dev/vulnerability/MAL-2025-24572
 kiwi-1in-project	*	MAL-2025-24573	https://osv.dev/vulnerability/MAL-2025-24573
 kiwi-5p3-project	*	MAL-2025-24574	https://osv.dev/vulnerability/MAL-2025-24574
