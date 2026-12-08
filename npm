@@ -57397,6 +57397,7 @@ condemned_swallow_z3n	*	MAL-2025-93716	https://osv.dev/vulnerability/MAL-2025-93
 condemned_tahr_z3n	*	MAL-2025-113200	https://osv.dev/vulnerability/MAL-2025-113200
 condemned_urial_0xrequest	*	MAL-2025-100828	https://osv.dev/vulnerability/MAL-2025-100828
 condemned_whale_z3n	*	MAL-2025-77407	https://osv.dev/vulnerability/MAL-2025-77407
+condemnedforce-bayiles	2.3.0-clean	MAL-0000-amazon-inspector-57ca5df6065e1b56	https://github.com/ossf/malicious-packages/blob/7ea0b23db20039abb344a9828c88d30f9471807c/osv/malicious/npm/condemnedforce-bayiles/MAL-0000-amazon-inspector-57ca5df6065e1b56.json
 conditionsjs	*	MAL-2025-47299	https://osv.dev/vulnerability/MAL-2025-47299
 conductor-managed-airflow-environment	*	MAL-2026-1385	https://osv.dev/vulnerability/MAL-2026-1385
 conductor-utils	*	MAL-2024-8863	https://osv.dev/vulnerability/MAL-2024-8863
