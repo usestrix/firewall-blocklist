@@ -103,5 +103,6 @@ github.com/shallowmulti/hypert	*	MAL-2025-2548	https://osv.dev/vulnerability/MAL
 github.com/thankfulmai/hypert	*	MAL-2025-2549	https://osv.dev/vulnerability/MAL-2025-2549
 github.com/utilizedsun/layout	*	MAL-2025-2550	https://osv.dev/vulnerability/MAL-2025-2550
 github.com/vainreboot/layout	*	MAL-2025-2551	https://osv.dev/vulnerability/MAL-2025-2551
+github.com/zannbryan-lab/go-sdk	*	MAL-0000-chainguard-zannbryan-lab-go-sdk	https://github.com/ossf/malicious-packages/pull/1933
 gocommunity.io/orderedbtree	*	MAL-2026-17453	https://osv.dev/vulnerability/MAL-2026-17453
 gogets.dev/btreex	*	MAL-2026-17454	https://osv.dev/vulnerability/MAL-2026-17454
