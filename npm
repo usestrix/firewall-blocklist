@@ -59788,9 +59788,9 @@ cryovolcano-transhumanism-scripts-janus	*	MAL-2025-186401	https://osv.dev/vulner
 crypapiapi	*	MAL-2026-20201	https://osv.dev/vulnerability/MAL-2026-20201
 crypt-osj	*	MAL-2022-2250	https://osv.dev/vulnerability/MAL-2022-2250
 crypt-research	*	MAL-2024-10957	https://osv.dev/vulnerability/MAL-2024-10957
-crypt-validater	1.1.2	MAL-0000-crypt-validater	https://github.com/ossf/malicious-packages/blob/82601ce92816b4efa2cd5a948ec266f35e1d6dce/osv/malicious/npm/crypt-validater/MAL-0000-crypt-validater.json
+crypt-validater	1.1.2	MAL-2026-21616	https://osv.dev/vulnerability/MAL-2026-21616
 crypt0co-walet-poc	1.0.0	MAL-2026-4540	https://osv.dev/vulnerability/MAL-2026-4540
-crypter-validater	1.1.2	MAL-0000-crypter-validater	https://github.com/ossf/malicious-packages/blob/82601ce92816b4efa2cd5a948ec266f35e1d6dce/osv/malicious/npm/crypter-validater/MAL-0000-crypter-validater.json
+crypter-validater	1.1.2	MAL-2026-21617	https://osv.dev/vulnerability/MAL-2026-21617
 crypto-addr-codec	0.1.9	MAL-2025-190694	https://osv.dev/vulnerability/MAL-2025-190694
 crypto-base-class-new	*	MAL-2025-4475	https://osv.dev/vulnerability/MAL-2025-4475
 crypto-base58	*	MAL-2026-6920	https://osv.dev/vulnerability/MAL-2026-6920
@@ -95086,7 +95086,7 @@ gramin-npm	*	MAL-2022-3444	https://osv.dev/vulnerability/MAL-2022-3444
 grammarly-desktop	10.5.1	MAL-2024-2436	https://osv.dev/vulnerability/MAL-2024-2436
 grammarly-editor	*	MAL-2022-3445	https://osv.dev/vulnerability/MAL-2022-3445
 grammarly-editor-sdk	*	MAL-2025-6092	https://osv.dev/vulnerability/MAL-2025-6092
-grammy-guards	1.1.3	MAL-0000-grammy-guards	https://github.com/ossf/malicious-packages/blob/82601ce92816b4efa2cd5a948ec266f35e1d6dce/osv/malicious/npm/grammy-guards/MAL-0000-grammy-guards.json
+grammy-guards	1.1.3	MAL-2026-21618	https://osv.dev/vulnerability/MAL-2026-21618
 grammy-key	*	MAL-2026-20615	https://osv.dev/vulnerability/MAL-2026-20615
 grammy-menu	*	MAL-2025-4082	https://osv.dev/vulnerability/MAL-2025-4082
 grammy-sdk	*	MAL-2025-4083	https://osv.dev/vulnerability/MAL-2025-4083
@@ -148499,9 +148499,9 @@ node-coremesh	*	MAL-2026-2226	https://osv.dev/vulnerability/MAL-2026-2226
 node-cron-master	*	MAL-2022-4882	https://osv.dev/vulnerability/MAL-2022-4882
 node-cron-master1	*	MAL-2022-4883	https://osv.dev/vulnerability/MAL-2022-4883
 node-crypto-helper	*	MAL-2025-4108	https://osv.dev/vulnerability/MAL-2025-4108
-node-crypto-validater	1.1.5	MAL-0000-node-crypto-validater	https://github.com/ossf/malicious-packages/blob/82601ce92816b4efa2cd5a948ec266f35e1d6dce/osv/malicious/npm/node-crypto-validater/MAL-0000-node-crypto-validater.json
-node-crypto-validater	1.1.7	MAL-0000-node-crypto-validater	https://github.com/ossf/malicious-packages/blob/82601ce92816b4efa2cd5a948ec266f35e1d6dce/osv/malicious/npm/node-crypto-validater/MAL-0000-node-crypto-validater.json
-node-crypto-validater	1.1.9	MAL-0000-node-crypto-validater	https://github.com/ossf/malicious-packages/blob/82601ce92816b4efa2cd5a948ec266f35e1d6dce/osv/malicious/npm/node-crypto-validater/MAL-0000-node-crypto-validater.json
+node-crypto-validater	1.1.5	MAL-2026-21619	https://osv.dev/vulnerability/MAL-2026-21619
+node-crypto-validater	1.1.7	MAL-2026-21619	https://osv.dev/vulnerability/MAL-2026-21619
+node-crypto-validater	1.1.9	MAL-2026-21619	https://osv.dev/vulnerability/MAL-2026-21619
 node-crypto-validator	*	MAL-2025-3908	https://osv.dev/vulnerability/MAL-2025-3908
 node-db-init	*	MAL-2025-47874	https://osv.dev/vulnerability/MAL-2025-47874
 node-denv	*	MAL-2026-5734	https://osv.dev/vulnerability/MAL-2026-5734
