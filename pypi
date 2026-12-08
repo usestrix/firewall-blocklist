@@ -9243,7 +9243,7 @@ perfviewer	14.2.3	MAL-2025-191814	https://osv.dev/vulnerability/MAL-2025-191814
 perfviewer	14.2.4	MAL-2025-191814	https://osv.dev/vulnerability/MAL-2025-191814
 perfviewer	14.2.5	MAL-2025-191814	https://osv.dev/vulnerability/MAL-2025-191814
 permsupping	1.0.0	MAL-2025-41717	https://osv.dev/vulnerability/MAL-2025-41717
-personals	1.1.1	MAL-0000-kam193-6a58ad527aee54b7	https://github.com/ossf/malicious-packages/blob/a8d34788683d39499169d2c4c571aed2ac196c2e/osv/malicious/pypi/personals/MAL-0000-kam193-6a58ad527aee54b7.json
+personals	1.1.1	MAL-2026-21599	https://osv.dev/vulnerability/MAL-2026-21599
 petace	0.1.1	MAL-2025-950	https://osv.dev/vulnerability/MAL-2025-950
 pgame	*	MAL-2023-1940	https://osv.dev/vulnerability/MAL-2023-1940
 pgmysql	0.0.0.1	MAL-2025-2986	https://osv.dev/vulnerability/MAL-2025-2986
