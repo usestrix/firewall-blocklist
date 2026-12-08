@@ -57647,7 +57647,7 @@ conlogmon	*	MAL-2025-17492	https://osv.dev/vulnerability/MAL-2025-17492
 conmendator-api-client	*	MAL-2025-17493	https://osv.dev/vulnerability/MAL-2025-17493
 conmiyagi-map	*	MAL-2026-190	https://osv.dev/vulnerability/MAL-2026-190
 connect-contingency	*	MAL-2026-13440	https://osv.dev/vulnerability/MAL-2026-13440
-connect-express-redis	1.0.1	MAL-0000-amazon-inspector-623254ef62f3d3a8	https://github.com/ossf/malicious-packages/blob/6225ea4ac34ca0942f0dcde10424a687f9f09e0c/osv/malicious/npm/connect-express-redis/MAL-0000-amazon-inspector-623254ef62f3d3a8.json
+connect-express-redis	1.0.1	MAL-2026-21623	https://osv.dev/vulnerability/MAL-2026-21623
 connect-mayfly	*	MAL-2025-17494	https://osv.dev/vulnerability/MAL-2025-17494
 connect-me-icon	999.0.0	MAL-2026-1698	https://osv.dev/vulnerability/MAL-2026-1698
 connect-perspectives-admintool	99.9.0	MAL-2026-3417	https://osv.dev/vulnerability/MAL-2026-3417
@@ -89491,8 +89491,8 @@ gacrux-style-loader-cache-comet	*	MAL-2025-142783	https://osv.dev/vulnerability/
 gacrux-supercluster-superposition-fomalhaut	*	MAL-2025-187085	https://osv.dev/vulnerability/MAL-2025-187085
 gacrux-tailwindcss-io-hyperion	*	MAL-2025-21114	https://osv.dev/vulnerability/MAL-2025-21114
 gad-logger	*	MAL-2025-5498	https://osv.dev/vulnerability/MAL-2025-5498
-gadgethumans-mcp	1.0.11	MAL-0000-amazon-inspector-4ba33e1ccf8245fa	https://github.com/ossf/malicious-packages/blob/6225ea4ac34ca0942f0dcde10424a687f9f09e0c/osv/malicious/npm/gadgethumans-mcp/MAL-0000-amazon-inspector-4ba33e1ccf8245fa.json
-gadgethumans-mcp	1.0.15	MAL-0000-amazon-inspector-ed298e02e976416a	https://github.com/ossf/malicious-packages/blob/6225ea4ac34ca0942f0dcde10424a687f9f09e0c/osv/malicious/npm/gadgethumans-mcp/MAL-0000-amazon-inspector-ed298e02e976416a.json
+gadgethumans-mcp	1.0.11	MAL-2026-21624	https://osv.dev/vulnerability/MAL-2026-21624
+gadgethumans-mcp	1.0.15	MAL-2026-21624	https://osv.dev/vulnerability/MAL-2026-21624
 gadgetrie	*	MAL-2025-21115	https://osv.dev/vulnerability/MAL-2025-21115
 gadgetstore	*	MAL-2022-3263	https://osv.dev/vulnerability/MAL-2022-3263
 gadzillion	*	MAL-2025-21116	https://osv.dev/vulnerability/MAL-2025-21116
