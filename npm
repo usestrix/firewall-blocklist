@@ -83476,7 +83476,7 @@ fastapi.py	*	MAL-2025-2171	https://osv.dev/vulnerability/MAL-2025-2171
 fastavro	*	MAL-2025-192411	https://osv.dev/vulnerability/MAL-2025-192411
 fastcgiqt	*	MAL-2025-20243	https://osv.dev/vulnerability/MAL-2025-20243
 fasteners	*	MAL-2025-3186	https://osv.dev/vulnerability/MAL-2025-3186
-faster-axios	*	MAL-0000-faster-axios	https://github.com/ossf/malicious-packages/blob/61d17cf9a4e32942a6b9c16315d88d086914713d/osv/malicious/npm/faster-axios/MAL-0000-faster-axios.json
+faster-axios	*	MAL-2026-21597	https://osv.dev/vulnerability/MAL-2026-21597
 fasterhttp	1.0.0	MAL-2025-6417	https://osv.dev/vulnerability/MAL-2025-6417
 fasterhttp	1.0.1	MAL-2025-6417	https://osv.dev/vulnerability/MAL-2025-6417
 fasterhttp	1.0.2	MAL-2025-6417	https://osv.dev/vulnerability/MAL-2025-6417
