@@ -113208,7 +113208,7 @@ jewel_z0tl4_70rlp_zephyr	*	MAL-2025-23776	https://osv.dev/vulnerability/MAL-2025
 jewishapi	*	MAL-2024-936	https://osv.dev/vulnerability/MAL-2024-936
 jewwei-devapptea	*	MAL-2025-104546	https://osv.dev/vulnerability/MAL-2025-104546
 jexkcode	*	MAL-2026-16220	https://osv.dev/vulnerability/MAL-2026-16220
-jexkcode-baileys	1.3.8	MAL-0000-jexkcode-baileys	https://github.com/ossf/malicious-packages/pull/1894
+jexkcode-baileys	1.3.8	MAL-0000-jexkcode-baileys	https://github.com/ossf/malicious-packages/blob/a80d9b506f198b4b01167a33ed364e9642aa609e/osv/malicious/npm/jexkcode-baileys/MAL-0000-jexkcode-baileys.json
 jexnpm	*	MAL-2025-23777	https://osv.dev/vulnerability/MAL-2025-23777
 jextic-eclib	*	MAL-2026-5712	https://osv.dev/vulnerability/MAL-2026-5712
 jfchat	*	MAL-2025-23778	https://osv.dev/vulnerability/MAL-2025-23778
