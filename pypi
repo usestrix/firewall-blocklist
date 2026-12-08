@@ -17411,9 +17411,7 @@ weebsockets	*	MAL-2023-2414	https://osv.dev/vulnerability/MAL-2023-2414
 weecoder	1.1.0	MAL-2024-6207	https://osv.dev/vulnerability/MAL-2024-6207
 weedycoder	1.1.0	MAL-2024-6208	https://osv.dev/vulnerability/MAL-2024-6208
 weedydev	1.1.0	MAL-2024-6209	https://osv.dev/vulnerability/MAL-2024-6209
-weex-mcp	0.1.0	MAL-0000-amazon-inspector-960da51127565e80	https://github.com/ossf/malicious-packages/blob/56ba7f59d60877eab7425af3ebcfc03b377c3a96/osv/malicious/pypi/weex-mcp/MAL-0000-amazon-inspector-960da51127565e80.json
 weex-mcp	0.1.0	MAL-2026-21600	https://osv.dev/vulnerability/MAL-2026-21600
-weex-mcp	0.1.1	MAL-0000-amazon-inspector-41ae8a9bb935e9e3	https://github.com/ossf/malicious-packages/blob/56ba7f59d60877eab7425af3ebcfc03b377c3a96/osv/malicious/pypi/weex-mcp/MAL-0000-amazon-inspector-41ae8a9bb935e9e3.json
 weex-mcp	0.1.1	MAL-2026-21600	https://osv.dev/vulnerability/MAL-2026-21600
 wehaveatogether	0.1.0	MAL-2024-12369	https://osv.dev/vulnerability/MAL-2024-12369
 wehaveatogether	0.1.1	MAL-2024-12369	https://osv.dev/vulnerability/MAL-2024-12369
