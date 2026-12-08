@@ -90424,7 +90424,7 @@ gate-local-mcp	1.19.2	MAL-2026-21078	https://osv.dev/vulnerability/MAL-2026-2107
 gate-main	*	MAL-2025-1307	https://osv.dev/vulnerability/MAL-2025-1307
 gate-production	*	MAL-2025-1308	https://osv.dev/vulnerability/MAL-2025-1308
 gate-test	*	MAL-2025-1309	https://osv.dev/vulnerability/MAL-2025-1309
-gatecrash	1.0.0	MAL-0000-invisirisk-gatecrash	https://github.com/ossf/malicious-packages/pull/1919
+gatecrash	1.0.0	MAL-0000-invisirisk-gatecrash	https://github.com/ossf/malicious-packages/blob/6d32f72dee44ab3346c852717ecb323a7794b703/osv/malicious/npm/gatecrash/MAL-0000-invisirisk-gatecrash.json
 gatecrash	10.999.0	MAL-2023-8216	https://osv.dev/vulnerability/MAL-2023-8216
 gatecrash	3.999.0	MAL-2023-8216	https://osv.dev/vulnerability/MAL-2023-8216
 gatecrash	7.999.0	MAL-2023-8216	https://osv.dev/vulnerability/MAL-2023-8216
@@ -163334,7 +163334,7 @@ player-button	100.0.0	MAL-2026-1818	https://osv.dev/vulnerability/MAL-2026-1818
 player-common-composites	100.0.0	MAL-2026-1819	https://osv.dev/vulnerability/MAL-2026-1819
 player-common-controls	100.0.0	MAL-2026-1820	https://osv.dev/vulnerability/MAL-2026-1820
 player-component	>=2.7.12	MAL-2025-6300	https://osv.dev/vulnerability/MAL-2025-6300
-player-core-base	1.0.0	MAL-0000-invisirisk-player-core-base	https://github.com/ossf/malicious-packages/pull/1919
+player-core-base	1.0.0	MAL-0000-invisirisk-player-core-base	https://github.com/ossf/malicious-packages/blob/6d32f72dee44ab3346c852717ecb323a7794b703/osv/malicious/npm/player-core-base/MAL-0000-invisirisk-player-core-base.json
 player-core-base	1.0.0	MAL-2026-21418	https://osv.dev/vulnerability/MAL-2026-21418
 player-core-ui	*	MAL-2026-6667	https://osv.dev/vulnerability/MAL-2026-6667
 player-support-tools-ui	0.0.1-security	MAL-2025-49234	https://osv.dev/vulnerability/MAL-2025-49234
