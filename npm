@@ -71010,6 +71010,7 @@ dsh-blue-team-mode	3.0.0-beta.18	MAL-2026-20315	https://osv.dev/vulnerability/MA
 dsh-blue-team-mode	3.0.0-beta.19	MAL-2026-20315	https://osv.dev/vulnerability/MAL-2026-20315
 dsh-blue-team-mode	3.0.0-beta.20	MAL-2026-20315	https://osv.dev/vulnerability/MAL-2026-20315
 dsh-blue-team-mode	3.0.0-beta.21	MAL-2026-20315	https://osv.dev/vulnerability/MAL-2026-20315
+dsh-completion-traffic-light	1.0.5	MAL-0000-ghsa-malware-793c402ec8f0bd2c	https://github.com/ossf/malicious-packages/blob/a9bc4594cc87ff385ca97848367664c79b9fae61/osv/malicious/npm/dsh-completion-traffic-light/MAL-0000-ghsa-malware-793c402ec8f0bd2c.json
 dsh-locator	0.21.1	MAL-2026-20626	https://osv.dev/vulnerability/MAL-2026-20626
 dsh-moss-console	3.3.0	MAL-2026-18522	https://osv.dev/vulnerability/MAL-2026-18522
 dsh-moss-wallpaper	3.4.0	MAL-2026-18523	https://osv.dev/vulnerability/MAL-2026-18523
