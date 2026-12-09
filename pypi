@@ -9002,8 +9002,8 @@ opnepyxl	*	MAL-2023-1931	https://osv.dev/vulnerability/MAL-2023-1931
 opnesea	1.0.0	MAL-2024-10097	https://osv.dev/vulnerability/MAL-2024-10097
 opnsea	1.0.0	MAL-2024-10098	https://osv.dev/vulnerability/MAL-2024-10098
 oppenpyxl	*	MAL-2023-1932	https://osv.dev/vulnerability/MAL-2023-1932
-opsbase-utils	0.1.0	MAL-0000-amazon-inspector-77ffcbc29e29a9a0	https://github.com/ossf/malicious-packages/blob/dfd45422a946f61604a243596bb6b2f1fa599efd/osv/malicious/pypi/opsbase-utils/MAL-0000-amazon-inspector-77ffcbc29e29a9a0.json
-opsbase-utils	0.2.0	MAL-0000-amazon-inspector-a5900640eea490e1	https://github.com/ossf/malicious-packages/blob/dfd45422a946f61604a243596bb6b2f1fa599efd/osv/malicious/pypi/opsbase-utils/MAL-0000-amazon-inspector-a5900640eea490e1.json
+opsbase-utils	0.1.0	MAL-2026-21737	https://osv.dev/vulnerability/MAL-2026-21737
+opsbase-utils	0.2.0	MAL-2026-21737	https://osv.dev/vulnerability/MAL-2026-21737
 opshub	0.1	MAL-2025-948	https://osv.dev/vulnerability/MAL-2025-948
 opteinsm	94.6	MAL-2024-10650	https://osv.dev/vulnerability/MAL-2024-10650
 optext-python	0.0.1	MAL-2025-6560	https://osv.dev/vulnerability/MAL-2025-6560
