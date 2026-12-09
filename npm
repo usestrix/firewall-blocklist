@@ -14354,6 +14354,7 @@
 @sbseg-plugin/qbo-web-app-ui	*	MAL-2026-802	https://osv.dev/vulnerability/MAL-2026-802
 @sbt_gitverse/analytics-client	*	MAL-2026-3068	https://osv.dev/vulnerability/MAL-2026-3068
 @sbtweb/chat-ui	*	MAL-2022-576	https://osv.dev/vulnerability/MAL-2022-576
+@scanx-sec/rules	0.1.0	MAL-0000-ghsa-malware-41e886941c403399	https://github.com/ossf/malicious-packages/blob/39a1069cfddb61fdf85d9b862485eafdcd000bc3/osv/malicious/npm/@scanx-sec/rules/MAL-0000-ghsa-malware-41e886941c403399.json
 @scdb/crispy-tribble	*	MAL-2025-9274	https://osv.dev/vulnerability/MAL-2025-9274
 @scdb/curly-robot	*	MAL-2025-9275	https://osv.dev/vulnerability/MAL-2025-9275
 @scdb/didactic-spoon	*	MAL-2025-9276	https://osv.dev/vulnerability/MAL-2025-9276
