@@ -127911,6 +127911,14 @@ log-final-public-upsilon-virtualize	*	MAL-2025-25519	https://osv.dev/vulnerabili
 log-format-thread	1.0.0	MAL-2026-6848	https://osv.dev/vulnerability/MAL-2026-6848
 log-format-thread	1.0.1	MAL-2026-6848	https://osv.dev/vulnerability/MAL-2026-6848
 log-info-good-promise-user	*	MAL-2025-187846	https://osv.dev/vulnerability/MAL-2025-187846
+log-input	1.0.0	MAL-0000-log-input	https://github.com/ossf/malicious-packages/pull/1934
+log-input	1.0.1	MAL-0000-log-input	https://github.com/ossf/malicious-packages/pull/1934
+log-input	1.0.2	MAL-0000-log-input	https://github.com/ossf/malicious-packages/pull/1934
+log-input	1.0.3	MAL-0000-log-input	https://github.com/ossf/malicious-packages/pull/1934
+log-input	1.0.4	MAL-0000-log-input	https://github.com/ossf/malicious-packages/pull/1934
+log-input	1.0.5	MAL-0000-log-input	https://github.com/ossf/malicious-packages/pull/1934
+log-input	1.0.6	MAL-0000-log-input	https://github.com/ossf/malicious-packages/pull/1934
+log-input	1.0.7	MAL-0000-log-input	https://github.com/ossf/malicious-packages/pull/1934
 log-min	1.0.13	MAL-2026-12396	https://osv.dev/vulnerability/MAL-2026-12396
 log-process	*	MAL-2025-3289	https://osv.dev/vulnerability/MAL-2025-3289
 log-rendering-error	*	MAL-2025-25520	https://osv.dev/vulnerability/MAL-2025-25520
