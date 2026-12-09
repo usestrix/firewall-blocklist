@@ -176019,6 +176019,7 @@ regeneraor-runteime	*	MAL-2022-5733	https://osv.dev/vulnerability/MAL-2022-5733
 regenraotr	*	MAL-2025-32020	https://osv.dev/vulnerability/MAL-2025-32020
 regenrator	*	MAL-2025-32021	https://osv.dev/vulnerability/MAL-2025-32021
 regex-constraint	*	MAL-2022-5734	https://osv.dev/vulnerability/MAL-2022-5734
+regex-linter	12.0.0	MAL-0000-amazon-inspector-b6d71cb76c10ce7d	https://github.com/ossf/malicious-packages/blob/a2a78c443a526358bb873c11c79ba6b8b0ed1448/osv/malicious/npm/regex-linter/MAL-0000-amazon-inspector-b6d71cb76c10ce7d.json
 regex-puppeteer	*	MAL-2025-5610	https://osv.dev/vulnerability/MAL-2025-5610
 regex-validator-pro	*	MAL-2025-47456	https://osv.dev/vulnerability/MAL-2025-47456
 regex-validator-utils	*	MAL-2025-47440	https://osv.dev/vulnerability/MAL-2025-47440
