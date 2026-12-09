@@ -4453,7 +4453,7 @@
 @crbrc/xbt	1.2.1	MAL-2026-11122	https://osv.dev/vulnerability/MAL-2026-11122
 @create-project-container/legacy	*	MAL-2025-7733	https://osv.dev/vulnerability/MAL-2025-7733
 @crepo/crepo-url-query-mapper	11.11.12	MAL-2026-56	https://osv.dev/vulnerability/MAL-2026-56
-@crewx/doc	0.9.1-dev.9	MAL-0000-ghsa-malware-3d3c888daef174e9	https://github.com/ossf/malicious-packages/blob/47aae6c5cf542baa5e07c88f086256d81afc2405/osv/malicious/npm/@crewx/doc/MAL-0000-ghsa-malware-3d3c888daef174e9.json
+@crewx/doc	0.9.1-dev.9	MAL-2026-21735	https://osv.dev/vulnerability/MAL-2026-21735
 @crowdstrike/commitlint	8.1.1	MAL-2025-47233	https://osv.dev/vulnerability/MAL-2025-47233
 @crowdstrike/commitlint	8.1.2	MAL-2025-47233	https://osv.dev/vulnerability/MAL-2025-47233
 @crowdstrike/falcon-shoelace	0.4.1	MAL-2025-47215	https://osv.dev/vulnerability/MAL-2025-47215
@@ -164189,7 +164189,7 @@ pogo-build	*	MAL-2025-29458	https://osv.dev/vulnerability/MAL-2025-29458
 pogobot	*	MAL-2025-29459	https://osv.dev/vulnerability/MAL-2025-29459
 pogolib	*	MAL-2025-29460	https://osv.dev/vulnerability/MAL-2025-29460
 pogomap	*	MAL-2025-5717	https://osv.dev/vulnerability/MAL-2025-5717
-poi-plugin-onekey-assistant	1.0.0-beta.10	MAL-0000-ghsa-malware-21f250a9a9d6a8c7	https://github.com/ossf/malicious-packages/blob/47aae6c5cf542baa5e07c88f086256d81afc2405/osv/malicious/npm/poi-plugin-onekey-assistant/MAL-0000-ghsa-malware-21f250a9a9d6a8c7.json
+poi-plugin-onekey-assistant	1.0.0-beta.10	MAL-2026-21736	https://osv.dev/vulnerability/MAL-2026-21736
 poised-beige-iguana	*	MAL-2025-69912	https://osv.dev/vulnerability/MAL-2025-69912
 poised-black-quelea	*	MAL-2025-69913	https://osv.dev/vulnerability/MAL-2025-69913
 poised-blue-kingfisher	*	MAL-2025-69914	https://osv.dev/vulnerability/MAL-2025-69914
