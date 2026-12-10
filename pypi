@@ -5405,6 +5405,7 @@ graponater	1.0.0	MAL-2026-236	https://osv.dev/vulnerability/MAL-2026-236
 greater-than	10.0.5	MAL-2025-41681	https://osv.dev/vulnerability/MAL-2025-41681
 greensadway	0.1	MAL-2025-6519	https://osv.dev/vulnerability/MAL-2025-6519
 greeter-pro-test	1.0.0	MAL-2026-766	https://osv.dev/vulnerability/MAL-2026-766
+greeting-color	1.8	MAL-0000-kam193-a171b449aa177877	https://github.com/ossf/malicious-packages/blob/9018933ec203d1dd9835047925828252b7588085/osv/malicious/pypi/greeting-color/MAL-0000-kam193-a171b449aa177877.json
 gridifies	1.0.2	MAL-2025-193012	https://osv.dev/vulnerability/MAL-2025-193012
 gridifys	1.0.2	MAL-2026-732	https://osv.dev/vulnerability/MAL-2026-732
 grokwrapper	0.1.0	MAL-2026-811	https://osv.dev/vulnerability/MAL-2026-811
