@@ -59421,6 +59421,7 @@ create-temp-dir	*	MAL-2025-17666	https://osv.dev/vulnerability/MAL-2025-17666
 create-vercel-integration	1.0.0	MAL-2026-5894	https://osv.dev/vulnerability/MAL-2026-5894
 create-wrangler-deploy	0.1.1	MAL-2026-5241	https://osv.dev/vulnerability/MAL-2026-5241
 create-y	*	MAL-2025-17667	https://osv.dev/vulnerability/MAL-2025-17667
+create-zero101	0.9.0	MAL-0000-ghsa-malware-d082054d64c3c03b	https://github.com/ossf/malicious-packages/blob/542bbbf02e5758c80a620ec16612f28e18b9a457/osv/malicious/npm/create-zero101/MAL-0000-ghsa-malware-d082054d64c3c03b.json
 create-zplayer-plugin	*	MAL-2023-213	https://osv.dev/vulnerability/MAL-2023-213
 create_meme_pumpfun	*	MAL-2026-20614	https://osv.dev/vulnerability/MAL-2026-20614
 createarrayfrommixed	1.9.1	MAL-2024-1155	https://osv.dev/vulnerability/MAL-2024-1155
@@ -238346,6 +238347,7 @@ zero-slot-utility	*	MAL-2025-48018	https://osv.dev/vulnerability/MAL-2025-48018
 zero-static-scale-minify-encode	*	MAL-2025-46879	https://osv.dev/vulnerability/MAL-2025-46879
 zero-timeout-message	*	MAL-2025-2437	https://osv.dev/vulnerability/MAL-2025-2437
 zero-warn-char-class-visualize	*	MAL-2025-190476	https://osv.dev/vulnerability/MAL-2025-190476
+zero101	0.9.0	MAL-0000-ghsa-malware-0cc812d889edfdde	https://github.com/ossf/malicious-packages/blob/542bbbf02e5758c80a620ec16612f28e18b9a457/osv/malicious/npm/zero101/MAL-0000-ghsa-malware-0cc812d889edfdde.json
 zero2-baileys	*	MAL-2026-18731	https://osv.dev/vulnerability/MAL-2026-18731
 zeroclickinfo-goodies	*	MAL-2022-7385	https://osv.dev/vulnerability/MAL-2022-7385
 zeromqold	1.0.0	MAL-2023-1350	https://osv.dev/vulnerability/MAL-2023-1350
