@@ -28950,8 +28950,8 @@ ai-metrics-advisor	*	MAL-2022-904	https://osv.dev/vulnerability/MAL-2022-904
 ai-node-agent	*	MAL-2026-6517	https://osv.dev/vulnerability/MAL-2026-6517
 ai-node-relay	*	MAL-2026-6518	https://osv.dev/vulnerability/MAL-2026-6518
 ai-p2p	*	MAL-2026-10695	https://osv.dev/vulnerability/MAL-2026-10695
-ai-persona-sdk	1.0.0	MAL-0000-amazon-inspector-dd6da6c501a7a5c7	https://github.com/ossf/malicious-packages/blob/8f93f42c41970f8e1ca4f039885c6ae4b62e8827/osv/malicious/npm/ai-persona-sdk/MAL-0000-amazon-inspector-dd6da6c501a7a5c7.json
 ai-persona-sdk	1.0.0	MAL-0000-chainguard-ai-persona-sdk	https://github.com/ossf/malicious-packages/pull/1848
+ai-persona-sdk	1.0.0	MAL-2026-21751	https://osv.dev/vulnerability/MAL-2026-21751
 ai-playground	*	MAL-2025-156	https://osv.dev/vulnerability/MAL-2025-156
 ai-plugin-template	*	MAL-2025-329	https://osv.dev/vulnerability/MAL-2025-329
 ai-pro-sdk	2.0.1	MAL-2026-10629	https://osv.dev/vulnerability/MAL-2026-10629
@@ -164590,7 +164590,7 @@ poly-utils	*	MAL-2026-6287	https://osv.dev/vulnerability/MAL-2026-6287
 polycard	*	MAL-2025-53642	https://osv.dev/vulnerability/MAL-2025-53642
 polyclip	*	MAL-2025-29494	https://osv.dev/vulnerability/MAL-2025-29494
 polyclob-api	*	MAL-2026-13382	https://osv.dev/vulnerability/MAL-2026-13382
-polyfill-babel-plugin-corejs2	1.0.0	MAL-0000-amazon-inspector-1f75e7cdb1cf11be	https://github.com/ossf/malicious-packages/blob/8f93f42c41970f8e1ca4f039885c6ae4b62e8827/osv/malicious/npm/polyfill-babel-plugin-corejs2/MAL-0000-amazon-inspector-1f75e7cdb1cf11be.json
+polyfill-babel-plugin-corejs2	1.0.0	MAL-2026-21752	https://osv.dev/vulnerability/MAL-2026-21752
 polyfill-browser	*	MAL-2025-29495	https://osv.dev/vulnerability/MAL-2025-29495
 polyfill-corejs2	8.9.0	MAL-2025-192852	https://osv.dev/vulnerability/MAL-2025-192852
 polyfill-corejs2	8.9.1	MAL-2025-192852	https://osv.dev/vulnerability/MAL-2025-192852
