@@ -61600,7 +61600,7 @@ dataarc	*	MAL-2025-17994	https://osv.dev/vulnerability/MAL-2025-17994
 database-dolphin	*	MAL-2022-2340	https://osv.dev/vulnerability/MAL-2022-2340
 database-mongoose-kit	*	MAL-2025-192398	https://osv.dev/vulnerability/MAL-2025-192398
 database-update-send-email	*	MAL-2025-17996	https://osv.dev/vulnerability/MAL-2025-17996
-databse-json	2.1.2	MAL-0000-amazon-inspector-3d251b06bd253439	https://github.com/ossf/malicious-packages/blob/2c2865c4828ecd0bf4810b990288b3e9d2147efe/osv/malicious/npm/databse-json/MAL-0000-amazon-inspector-3d251b06bd253439.json
+databse-json	2.1.2	MAL-2026-21756	https://osv.dev/vulnerability/MAL-2026-21756
 datacamp-light	*	MAL-2026-6091	https://osv.dev/vulnerability/MAL-2026-6091
 datachain	*	MAL-2025-17997	https://osv.dev/vulnerability/MAL-2025-17997
 datacoral	*	MAL-2022-2341	https://osv.dev/vulnerability/MAL-2022-2341
