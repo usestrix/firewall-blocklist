@@ -5416,7 +5416,7 @@ groq-mcp	0.0.1	MAL-2025-6007	https://osv.dev/vulnerability/MAL-2025-6007
 groq-mcp	9.9.9	MAL-2025-6007	https://osv.dev/vulnerability/MAL-2025-6007
 groq-ppe-pkg	1.0.0	MAL-2026-913	https://osv.dev/vulnerability/MAL-2026-913
 grpc-google-bigtable-v2	0.11.99	MAL-2025-4665	https://osv.dev/vulnerability/MAL-2025-4665
-gs-quant-auth	4.8.0	MAL-0000-amazon-inspector-1c0953069f7c8e50	https://github.com/ossf/malicious-packages/blob/3c6f274420796b5cc10528d6f61986cdeb93c744/osv/malicious/pypi/gs-quant-auth/MAL-0000-amazon-inspector-1c0953069f7c8e50.json
+gs-quant-auth	4.8.0	MAL-2026-21770	https://osv.dev/vulnerability/MAL-2026-21770
 gt-tester-exp-profiler-exp-00000015	1.0.0	MAL-2026-4752	https://osv.dev/vulnerability/MAL-2026-4752
 gt-tester-exp-profiler-exp-00000017	1.0.0	MAL-2026-4753	https://osv.dev/vulnerability/MAL-2026-4753
 gtipython	*	MAL-2023-1875	https://osv.dev/vulnerability/MAL-2023-1875
