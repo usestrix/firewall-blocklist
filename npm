@@ -4567,6 +4567,8 @@
 @dailyapy-rn/rn-push-provisioning	101.101.101	MAL-2025-4150	https://osv.dev/vulnerability/MAL-2025-4150
 @daimler-rcms/api-client	1.0.99	MAL-2024-9463	https://osv.dev/vulnerability/MAL-2024-9463
 @dancihuy/baileys	*	MAL-2026-20679	https://osv.dev/vulnerability/MAL-2026-20679
+@danielparker04051997/glow-tele	0.1.0	MAL-0000-danielparker04051997-glow-tele	https://github.com/ossf/malicious-packages/pull/1935
+@danielparker04051997/glow-tele	0.1.1	MAL-0000-danielparker04051997-glow-tele	https://github.com/ossf/malicious-packages/pull/1935
 @dany47/csec-crypto-utils	4.2.1	MAL-2026-7063	https://osv.dev/vulnerability/MAL-2026-7063
 @dany47/csec-form-helpers	1.0.0	MAL-2026-7064	https://osv.dev/vulnerability/MAL-2026-7064
 @danzxcode/danzx-bail	9.0.5	MAL-2026-18816	https://osv.dev/vulnerability/MAL-2026-18816
@@ -93890,6 +93892,7 @@ glow-m7ob1-tgmj0-raven-project	*	MAL-2025-21595	https://osv.dev/vulnerability/MA
 glow-os232-pbc9r-yellow-project	*	MAL-2025-21596	https://osv.dev/vulnerability/MAL-2025-21596
 glow-p3wmn-2cmta-bison-project	*	MAL-2025-21597	https://osv.dev/vulnerability/MAL-2025-21597
 glow-v3nsf-o1w38-yellow-project	*	MAL-2025-21598	https://osv.dev/vulnerability/MAL-2025-21598
+glow-vaults-sdk	0.1.0	MAL-0000-glow-vaults-sdk	https://github.com/ossf/malicious-packages/pull/1935
 glow-wds16-y23uq-alchemy-project	*	MAL-2025-21599	https://osv.dev/vulnerability/MAL-2025-21599
 glow-y1z1a-yv7rc-jungle-project	*	MAL-2025-21600	https://osv.dev/vulnerability/MAL-2025-21600
 glow-zfvhq-3vj5l-jade-project	*	MAL-2025-21601	https://osv.dev/vulnerability/MAL-2025-21601
