@@ -14154,6 +14154,9 @@
 @roku-web-ui/pills	*	MAL-2025-1474	https://osv.dev/vulnerability/MAL-2025-1474
 @roku-web-ui/standard-footer	*	MAL-2025-1475	https://osv.dev/vulnerability/MAL-2025-1475
 @roosterbank/shared-utils	*	MAL-2025-9269	https://osv.dev/vulnerability/MAL-2025-9269
+@rootenterprise/rootrename	1.0.4	MAL-0000-amazon-inspector-b58fb34919ca4c6d	https://github.com/ossf/malicious-packages/blob/dc5b6f34f394a5c34461c3dbdd744b90569cf85e/osv/malicious/npm/@rootenterprise/rootrename/MAL-0000-amazon-inspector-b58fb34919ca4c6d.json
+@rootenterprise/rootrename	1.0.9	MAL-0000-amazon-inspector-7d7af500fd4a4dcf	https://github.com/ossf/malicious-packages/blob/dc5b6f34f394a5c34461c3dbdd744b90569cf85e/osv/malicious/npm/@rootenterprise/rootrename/MAL-0000-amazon-inspector-7d7af500fd4a4dcf.json
+@rootenterprise/rootrework	1.0.1	MAL-0000-amazon-inspector-ba48d269320c82c9	https://github.com/ossf/malicious-packages/blob/dc5b6f34f394a5c34461c3dbdd744b90569cf85e/osv/malicious/npm/@rootenterprise/rootrework/MAL-0000-amazon-inspector-ba48d269320c82c9.json
 @rothaus/falcologgerinternalstate	*	MAL-2026-1303	https://osv.dev/vulnerability/MAL-2026-1303
 @row-components/pricing-embedded-sui	*	MAL-2026-526	https://osv.dev/vulnerability/MAL-2026-526
 @roxylabss/baileys	2.0.12	MAL-2026-21613	https://osv.dev/vulnerability/MAL-2026-21613
@@ -48004,6 +48007,7 @@ calculator-preinstall-chain-demo	*	MAL-2026-18453	https://osv.dev/vulnerability/
 calculator-preinstall-hook-demo	*	MAL-2026-18454	https://osv.dev/vulnerability/MAL-2026-18454
 calculator-sse	*	MAL-2025-5025	https://osv.dev/vulnerability/MAL-2025-5025
 calculator_artificialinteligence	*	MAL-2022-1812	https://osv.dev/vulnerability/MAL-2022-1812
+calculatorscool346	1.0.1	MAL-0000-amazon-inspector-2e6749e0a75c1236	https://github.com/ossf/malicious-packages/blob/dc5b6f34f394a5c34461c3dbdd744b90569cf85e/osv/malicious/npm/calculatorscool346/MAL-0000-amazon-inspector-2e6749e0a75c1236.json
 calcultimatetest	1.0.0	MAL-2026-20192	https://osv.dev/vulnerability/MAL-2026-20192
 calcultor	*	MAL-2025-16447	https://osv.dev/vulnerability/MAL-2025-16447
 calcurender	1.0.0	MAL-2026-20193	https://osv.dev/vulnerability/MAL-2026-20193
@@ -94291,6 +94295,7 @@ godswar	*	MAL-2025-21629	https://osv.dev/vulnerability/MAL-2025-21629
 godxxx	1.0.0	MAL-2026-16461	https://osv.dev/vulnerability/MAL-2026-16461
 godzz	1.0.0	MAL-2026-16462	https://osv.dev/vulnerability/MAL-2026-16462
 godzzz	1.0.0	MAL-2026-16463	https://osv.dev/vulnerability/MAL-2026-16463
+godzzz	4.8.9	MAL-0000-amazon-inspector-00efae7ba63fa7ab	https://github.com/ossf/malicious-packages/blob/dc5b6f34f394a5c34461c3dbdd744b90569cf85e/osv/malicious/npm/godzzz/MAL-0000-amazon-inspector-00efae7ba63fa7ab.json
 goede.cl	*	MAL-2022-3404	https://osv.dev/vulnerability/MAL-2022-3404
 gofinity	*	MAL-2025-21630	https://osv.dev/vulnerability/MAL-2025-21630
 goforums	*	MAL-2025-21631	https://osv.dev/vulnerability/MAL-2025-21631
@@ -152557,6 +152562,7 @@ null_hash_grab_decode	8.2.1	MAL-2024-2775	https://osv.dev/vulnerability/MAL-2024
 nulla-voluptates-voluptates	213.21.24	MAL-2024-9736	https://osv.dev/vulnerability/MAL-2024-9736
 nullrift	1.0.0	MAL-2026-10206	https://osv.dev/vulnerability/MAL-2026-10206
 nullsaferaw	*	MAL-2025-42048	https://osv.dev/vulnerability/MAL-2025-42048
+nullsub	1.11.15	MAL-0000-amazon-inspector-0e8fbbbb0845cd4e	https://github.com/ossf/malicious-packages/blob/dc5b6f34f394a5c34461c3dbdd744b90569cf85e/osv/malicious/npm/nullsub/MAL-0000-amazon-inspector-0e8fbbbb0845cd4e.json
 num-format-helper	1.0.0	MAL-2026-11107	https://osv.dev/vulnerability/MAL-2026-11107
 numba-doc-zh	*	MAL-2025-45378	https://osv.dev/vulnerability/MAL-2025-45378
 number_of_input_data_dependencies	*	MAL-2023-644	https://osv.dev/vulnerability/MAL-2023-644
@@ -160450,6 +160456,7 @@ passport-openpass-example	*	MAL-2024-11756	https://osv.dev/vulnerability/MAL-202
 passport-pino-library-schema	*	MAL-2025-188579	https://osv.dev/vulnerability/MAL-2025-188579
 passport-pino-pretty-prettier-stylelint-planetology	*	MAL-2025-28902	https://osv.dev/vulnerability/MAL-2025-28902
 passport-pino-public-telesto	*	MAL-2025-45509	https://osv.dev/vulnerability/MAL-2025-45509
+passport-platform	0.1.0	MAL-0000-amazon-inspector-e4ed147d241bdae4	https://github.com/ossf/malicious-packages/blob/dc5b6f34f394a5c34461c3dbdd744b90569cf85e/osv/malicious/npm/passport-platform/MAL-0000-amazon-inspector-e4ed147d241bdae4.json
 passport-pulsar-virgo-apollo	*	MAL-2025-145985	https://osv.dev/vulnerability/MAL-2025-145985
 passport-rate-limiter-cypress-rimraf	*	MAL-2025-145986	https://osv.dev/vulnerability/MAL-2025-145986
 passport-scripts-blitz-antd	*	MAL-2025-188580	https://osv.dev/vulnerability/MAL-2025-188580
@@ -177200,6 +177207,7 @@ research	*	MAL-2025-32128	https://osv.dev/vulnerability/MAL-2025-32128
 research-bot	1.1.1	MAL-2025-47724	https://osv.dev/vulnerability/MAL-2025-47724
 research-bot	99.3.9	MAL-2025-47724	https://osv.dev/vulnerability/MAL-2025-47724
 research-gently-able	*	MAL-2025-45816	https://osv.dev/vulnerability/MAL-2025-45816
+research-service-setup	1.0.1	MAL-0000-amazon-inspector-0272b1a9b0e53c02	https://github.com/ossf/malicious-packages/blob/dc5b6f34f394a5c34461c3dbdd744b90569cf85e/osv/malicious/npm/research-service-setup/MAL-0000-amazon-inspector-0272b1a9b0e53c02.json
 research.cloudflare.com	*	MAL-2022-5762	https://osv.dev/vulnerability/MAL-2022-5762
 researcher-frontend-synack	*	MAL-2025-32129	https://osv.dev/vulnerability/MAL-2025-32129
 researchgate	*	MAL-2022-5763	https://osv.dev/vulnerability/MAL-2022-5763
@@ -181492,6 +181500,9 @@ root_lib	*	MAL-2025-32437	https://osv.dev/vulnerability/MAL-2025-32437
 rootaccessxvv-bbmarker	*	MAL-2026-18108	https://osv.dev/vulnerability/MAL-2026-18108
 rootkidsholonote	1.0.0	MAL-2024-2969	https://osv.dev/vulnerability/MAL-2024-2969
 rootkitfix	*	MAL-2024-10942	https://osv.dev/vulnerability/MAL-2024-10942
+rootrename	1.0.3	MAL-0000-amazon-inspector-1430d5ac3802c0d7	https://github.com/ossf/malicious-packages/blob/dc5b6f34f394a5c34461c3dbdd744b90569cf85e/osv/malicious/npm/rootrename/MAL-0000-amazon-inspector-1430d5ac3802c0d7.json
+rootrename	1.0.5	MAL-0000-amazon-inspector-d25d1eb00b7f1f7b	https://github.com/ossf/malicious-packages/blob/dc5b6f34f394a5c34461c3dbdd744b90569cf85e/osv/malicious/npm/rootrename/MAL-0000-amazon-inspector-d25d1eb00b7f1f7b.json
+rootrename	1.0.7	MAL-0000-amazon-inspector-672594c9cd7fb433	https://github.com/ossf/malicious-packages/blob/dc5b6f34f394a5c34461c3dbdd744b90569cf85e/osv/malicious/npm/rootrename/MAL-0000-amazon-inspector-672594c9cd7fb433.json
 roots-cms-client	*	MAL-2026-617	https://osv.dev/vulnerability/MAL-2026-617
 rootsid	>=1000.99.999	MAL-2025-48504	https://osv.dev/vulnerability/MAL-2025-48504
 rorclass	*	MAL-2025-32438	https://osv.dev/vulnerability/MAL-2025-32438
