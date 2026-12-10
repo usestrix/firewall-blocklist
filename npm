@@ -39107,7 +39107,7 @@ b39zz	*	MAL-2024-8742	https://osv.dev/vulnerability/MAL-2024-8742
 b3dtiles-sample	*	MAL-2025-191507	https://osv.dev/vulnerability/MAL-2025-191507
 b3rnt7	*	MAL-2024-9127	https://osv.dev/vulnerability/MAL-2024-9127
 b4lesised	*	MAL-2022-1401	https://osv.dev/vulnerability/MAL-2022-1401
-b4n1-audit	0.3.3	MAL-0000-ghsa-malware-62452378ee594b38	https://github.com/ossf/malicious-packages/blob/dbe7ffc77194821aeb2a276fe81ab7fa2fec1dc6/osv/malicious/npm/b4n1-audit/MAL-0000-ghsa-malware-62452378ee594b38.json
+b4n1-audit	0.3.3	MAL-2026-21748	https://osv.dev/vulnerability/MAL-2026-21748
 b5ffer-xor	*	MAL-2025-15277	https://osv.dev/vulnerability/MAL-2025-15277
 b64-svn	*	MAL-2023-119	https://osv.dev/vulnerability/MAL-2023-119
 ba-graphics	*	MAL-2024-11206	https://osv.dev/vulnerability/MAL-2024-11206
