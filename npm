@@ -190863,6 +190863,8 @@ skilled_octopus_z3n	*	MAL-2025-130256	https://osv.dev/vulnerability/MAL-2025-130
 skilled_roadrunner_z3n	*	MAL-2025-61292	https://osv.dev/vulnerability/MAL-2025-61292
 skilled_swordtail_z3n	*	MAL-2025-90682	https://osv.dev/vulnerability/MAL-2025-90682
 skilled_wildebeest_beige-32	*	MAL-2025-112312	https://osv.dev/vulnerability/MAL-2025-112312
+skillguard-scan	0.1.0	MAL-0000-ghsa-malware-e53f638599207cce	https://github.com/ossf/malicious-packages/blob/74302cd37e2d0853a5f50783bef98649fc201a09/osv/malicious/npm/skillguard-scan/MAL-0000-ghsa-malware-e53f638599207cce.json
+skillguard-scan	0.1.1	MAL-0000-ghsa-malware-e53f638599207cce	https://github.com/ossf/malicious-packages/blob/74302cd37e2d0853a5f50783bef98649fc201a09/osv/malicious/npm/skillguard-scan/MAL-0000-ghsa-malware-e53f638599207cce.json
 skills-detector	*	MAL-2026-4670	https://osv.dev/vulnerability/MAL-2026-4670
 skills-strategy-client	*	MAL-2023-1482	https://osv.dev/vulnerability/MAL-2023-1482
 skills-use	0.1.1	MAL-2025-190783	https://osv.dev/vulnerability/MAL-2025-190783
