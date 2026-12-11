@@ -35430,6 +35430,13 @@ arsgit	*	MAL-2025-14869	https://osv.dev/vulnerability/MAL-2025-14869
 arshadabdul	*	MAL-2025-170912	https://osv.dev/vulnerability/MAL-2025-170912
 arshadahmed	*	MAL-2025-170913	https://osv.dev/vulnerability/MAL-2025-170913
 arshadameen	*	MAL-2025-170914	https://osv.dev/vulnerability/MAL-2025-170914
+arslanmd-baileys	1.0.1	MAL-0000-arslanmd-baileys	https://github.com/ossf/malicious-packages/pull/1941
+arslanmd-baileys	1.0.2	MAL-0000-arslanmd-baileys	https://github.com/ossf/malicious-packages/pull/1941
+arslanmd-baileys	1.0.3	MAL-0000-arslanmd-baileys	https://github.com/ossf/malicious-packages/pull/1941
+arslanmd-baileys	1.0.4	MAL-0000-arslanmd-baileys	https://github.com/ossf/malicious-packages/pull/1941
+arslanmd-baileys	1.0.5	MAL-0000-arslanmd-baileys	https://github.com/ossf/malicious-packages/pull/1941
+arslanmd-baileys	1.0.6	MAL-0000-arslanmd-baileys	https://github.com/ossf/malicious-packages/pull/1941
+arslanmd-baileys	1.0.7	MAL-0000-arslanmd-baileys	https://github.com/ossf/malicious-packages/pull/1941
 arsya-baileys	*	MAL-2026-17387	https://osv.dev/vulnerability/MAL-2026-17387
 art19-web-player	*	MAL-2025-5221	https://osv.dev/vulnerability/MAL-2025-5221
 artbit	*	MAL-2025-14870	https://osv.dev/vulnerability/MAL-2025-14870
