@@ -159763,7 +159763,6 @@ pannnini-notthedevs	*	MAL-2025-106897	https://osv.dev/vulnerability/MAL-2025-106
 panobot	*	MAL-2025-28705	https://osv.dev/vulnerability/MAL-2025-28705
 panrouter	5.0.0	MAL-2026-6133	https://osv.dev/vulnerability/MAL-2026-6133
 panrouter	5.0.1	MAL-2026-6133	https://osv.dev/vulnerability/MAL-2026-6133
-panrouter-admin	5.0.0	MAL-0000-ghsa-malware-cdf5037ff34b85e6	https://github.com/ossf/malicious-packages/blob/7c768eb1ff1385d35d7bf02f3bcae77a09349a90/osv/malicious/npm/panrouter-admin/MAL-0000-ghsa-malware-cdf5037ff34b85e6.json
 panrouter-admin	5.0.0	MAL-2026-6134	https://osv.dev/vulnerability/MAL-2026-6134
 panspermia-atlas-vortex-chakra-ui	*	MAL-2025-188545	https://osv.dev/vulnerability/MAL-2025-188545
 panspermia-chalk-prosthetics-scorpius	*	MAL-2025-28706	https://osv.dev/vulnerability/MAL-2025-28706
