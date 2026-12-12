@@ -19140,6 +19140,7 @@
 @yaqiguo/dnstest	1.0.2	MAL-2025-6879	https://osv.dev/vulnerability/MAL-2025-6879
 @yaqiguo/dnstest	1.0.4	MAL-2025-6879	https://osv.dev/vulnerability/MAL-2025-6879
 @yashorg/frontend-logger	*	MAL-2024-1604	https://osv.dev/vulnerability/MAL-2024-1604
+@yassinsan/fca	1.3.5	MAL-0000-metaforensics-yassinsan-fca	https://github.com/ossf/malicious-packages/pull/1947
 @yaszz/bail	1.0.0	MAL-2026-20813	https://osv.dev/vulnerability/MAL-2026-20813
 @yazxz-pedia/baileys	6.0.13	MAL-2026-18917	https://osv.dev/vulnerability/MAL-2026-18917
 @yazxz-pedia/baileys	6.0.15	MAL-2026-18917	https://osv.dev/vulnerability/MAL-2026-18917
@@ -84670,6 +84671,7 @@ fca-manhdz2004	*	MAL-2023-8235	https://osv.dev/vulnerability/MAL-2023-8235
 fca-mdong-remake	*	MAL-2023-7911	https://osv.dev/vulnerability/MAL-2023-7911
 fca-meta	0.0.1	MAL-2026-20344	https://osv.dev/vulnerability/MAL-2026-20344
 fca-milo-mod	*	MAL-2023-413	https://osv.dev/vulnerability/MAL-2023-413
+fca-mmtat	1.0.0	MAL-0000-metaforensics-fca-mmtat	https://github.com/ossf/malicious-packages/pull/1947
 fca-mod-hrz	*	MAL-2023-414	https://osv.dev/vulnerability/MAL-2023-414
 fca-nayan-api	4.5.5	MAL-2024-2366	https://osv.dev/vulnerability/MAL-2024-2366
 fca-nayan-remake	*	MAL-2023-1519	https://osv.dev/vulnerability/MAL-2023-1519
