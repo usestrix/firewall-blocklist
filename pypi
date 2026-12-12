@@ -493,6 +493,8 @@ ansiicolor	1.2.5	MAL-2024-4767	https://osv.dev/vulnerability/MAL-2024-4767
 ansishade	0.1.0	MAL-2024-12190	https://osv.dev/vulnerability/MAL-2024-12190
 ant-mcp-proxy-for-test	0.10.0	MAL-2026-2669	https://osv.dev/vulnerability/MAL-2026-2669
 anthropic-sdk	0.1.0	MAL-2026-17472	https://osv.dev/vulnerability/MAL-2026-17472
+anthropic-utils	0.28.1	MAL-0000-kam193-2854526f1d5d31ef	https://github.com/ossf/malicious-packages/blob/7e341466656f9e3b6fb3ee586a2353b07880d2e4/osv/malicious/pypi/anthropic-utils/MAL-0000-kam193-2854526f1d5d31ef.json
+anthropic-utils	0.28.2	MAL-0000-kam193-2854526f1d5d31ef	https://github.com/ossf/malicious-packages/blob/7e341466656f9e3b6fb3ee586a2353b07880d2e4/osv/malicious/pypi/anthropic-utils/MAL-0000-kam193-2854526f1d5d31ef.json
 anthropickit	999.9.9	MAL-2026-5755	https://osv.dev/vulnerability/MAL-2026-5755
 anthropy	0.0.1	MAL-2026-5273	https://osv.dev/vulnerability/MAL-2026-5273
 anthropy	0.0.2	MAL-2026-5273	https://osv.dev/vulnerability/MAL-2026-5273
@@ -1944,6 +1946,9 @@ ckr	0.1	MAL-2025-4211	https://osv.dev/vulnerability/MAL-2025-4211
 ckr	0.2	MAL-2025-4211	https://osv.dev/vulnerability/MAL-2025-4211
 class-py	1.0.0	MAL-2024-9961	https://osv.dev/vulnerability/MAL-2024-9961
 claude-lite	2.33.0	MAL-2026-2269	https://osv.dev/vulnerability/MAL-2026-2269
+claude-utils	1.0.0	MAL-0000-kam193-c6401736bd3796d4	https://github.com/ossf/malicious-packages/blob/7e341466656f9e3b6fb3ee586a2353b07880d2e4/osv/malicious/pypi/claude-utils/MAL-0000-kam193-c6401736bd3796d4.json
+claude-utils	1.0.2	MAL-0000-kam193-c6401736bd3796d4	https://github.com/ossf/malicious-packages/blob/7e341466656f9e3b6fb3ee586a2353b07880d2e4/osv/malicious/pypi/claude-utils/MAL-0000-kam193-c6401736bd3796d4.json
+claude-utils	1.0.3	MAL-0000-kam193-c6401736bd3796d4	https://github.com/ossf/malicious-packages/blob/7e341466656f9e3b6fb3ee586a2353b07880d2e4/osv/malicious/pypi/claude-utils/MAL-0000-kam193-c6401736bd3796d4.json
 claudedashbord	0.1.0	MAL-2026-17195	https://osv.dev/vulnerability/MAL-2026-17195
 claudedashbord	0.1.1	MAL-2026-17195	https://osv.dev/vulnerability/MAL-2026-17195
 claudedashbord	0.1.2	MAL-2026-17195	https://osv.dev/vulnerability/MAL-2026-17195
