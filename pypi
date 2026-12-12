@@ -1946,8 +1946,11 @@ ckr	0.1	MAL-2025-4211	https://osv.dev/vulnerability/MAL-2025-4211
 ckr	0.2	MAL-2025-4211	https://osv.dev/vulnerability/MAL-2025-4211
 class-py	1.0.0	MAL-2024-9961	https://osv.dev/vulnerability/MAL-2024-9961
 claude-lite	2.33.0	MAL-2026-2269	https://osv.dev/vulnerability/MAL-2026-2269
+claude-utils	1.0.0	MAL-0000-kam193-ee9aa37e88f1c148	https://github.com/ossf/malicious-packages/blob/9574613e4bb081a8f3d3e4d6e7a9cabef230d5a3/osv/malicious/pypi/claude-utils/MAL-0000-kam193-ee9aa37e88f1c148.json
 claude-utils	1.0.0	MAL-2026-21798	https://osv.dev/vulnerability/MAL-2026-21798
+claude-utils	1.0.2	MAL-0000-kam193-ee9aa37e88f1c148	https://github.com/ossf/malicious-packages/blob/9574613e4bb081a8f3d3e4d6e7a9cabef230d5a3/osv/malicious/pypi/claude-utils/MAL-0000-kam193-ee9aa37e88f1c148.json
 claude-utils	1.0.2	MAL-2026-21798	https://osv.dev/vulnerability/MAL-2026-21798
+claude-utils	1.0.3	MAL-0000-kam193-ee9aa37e88f1c148	https://github.com/ossf/malicious-packages/blob/9574613e4bb081a8f3d3e4d6e7a9cabef230d5a3/osv/malicious/pypi/claude-utils/MAL-0000-kam193-ee9aa37e88f1c148.json
 claude-utils	1.0.3	MAL-2026-21798	https://osv.dev/vulnerability/MAL-2026-21798
 claudedashbord	0.1.0	MAL-2026-17195	https://osv.dev/vulnerability/MAL-2026-17195
 claudedashbord	0.1.1	MAL-2026-17195	https://osv.dev/vulnerability/MAL-2026-17195
