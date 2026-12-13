@@ -13207,6 +13207,7 @@
 @picsart/fetlife-assets	*	MAL-2022-501	https://osv.dev/vulnerability/MAL-2022-501
 @picsart/gen-ai	2.55.11	MAL-2026-11782	https://osv.dev/vulnerability/MAL-2026-11782
 @piewasm/pie-web-npm-package	*	MAL-2026-4172	https://osv.dev/vulnerability/MAL-2026-4172
+@piezas/mock-win32-x64	0.1.0	MAL-0000-ghsa-malware-14496b0f7b45df2c	https://github.com/ossf/malicious-packages/blob/9758f0f010a0b10d10dca3722a3153ef00f8e3a6/osv/malicious/npm/@piezas/mock-win32-x64/MAL-0000-ghsa-malware-14496b0f7b45df2c.json
 @pilllesss/yorn	*	MAL-2026-15963	https://osv.dev/vulnerability/MAL-2026-15963
 @pimy-b2cweb/apiclient-b2cweb-r2	99.99.99	MAL-2026-10655	https://osv.dev/vulnerability/MAL-2026-10655
 @pimy-b2cweb/apiclient-common	99.99.99	MAL-2026-15683	https://osv.dev/vulnerability/MAL-2026-15683
