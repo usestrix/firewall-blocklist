@@ -6573,6 +6573,7 @@ lgtbvm	*	MAL-2023-3855	https://osv.dev/vulnerability/MAL-2023-3855
 lib-1779997093-yjeeqn	1.0.0	MAL-2026-4861	https://osv.dev/vulnerability/MAL-2026-4861
 lib-defender	0.5.0	MAL-2024-11625	https://osv.dev/vulnerability/MAL-2024-11625
 lib-defender	0.9.0	MAL-2024-11625	https://osv.dev/vulnerability/MAL-2024-11625
+lib-python-v1-1	1.1.0	MAL-0000-kam193-c8242c5accca4598	https://github.com/ossf/malicious-packages/blob/aaeb0aa2d44754bc5e030a60be0cc53617ff2a33/osv/malicious/pypi/lib-python-v1-1/MAL-0000-kam193-c8242c5accca4598.json
 libad	*	MAL-2023-3856	https://osv.dev/vulnerability/MAL-2023-3856
 libadcandy	*	MAL-2023-3857	https://osv.dev/vulnerability/MAL-2023-3857
 libadcvcpu	*	MAL-2023-3858	https://osv.dev/vulnerability/MAL-2023-3858
