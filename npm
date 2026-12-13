@@ -4609,6 +4609,7 @@
 @dcloude/baileys	0.1.4	MAL-2026-20951	https://osv.dev/vulnerability/MAL-2026-20951
 @ddh-libraries/analytics	99.0.0	MAL-2026-10686	https://osv.dev/vulnerability/MAL-2026-10686
 @ddh-libs/analytics	*	MAL-2026-6612	https://osv.dev/vulnerability/MAL-2026-6612
+@dead.internet.company/hal-assistant	1.0.0	MAL-0000-dead-internet-company-hal-assistant	https://github.com/ossf/malicious-packages/pull/1942
 @deadcode09284814/axios-util	1.0.0	MAL-2026-4379	https://osv.dev/vulnerability/MAL-2026-4379
 @deadcode09284814/axios-util	1.0.1	MAL-2026-4379	https://osv.dev/vulnerability/MAL-2026-4379
 @dealfront/df-dictionaries	*	MAL-2025-2022	https://osv.dev/vulnerability/MAL-2025-2022
