@@ -17215,6 +17215,7 @@
 @thone33/analytics-injector	*	MAL-2026-6563	https://osv.dev/vulnerability/MAL-2026-6563
 @thone33/core-utils	*	MAL-2026-6564	https://osv.dev/vulnerability/MAL-2026-6564
 @thone33/react-helpers	*	MAL-2026-11078	https://osv.dev/vulnerability/MAL-2026-11078
+@threadedstack/wmd-darwin-arm64	0.1.135	MAL-0000-ghsa-malware-3795793774407a61	https://github.com/ossf/malicious-packages/blob/19c5d32edaee6c8ea237680456a35f895ec7a881/osv/malicious/npm/@threadedstack/wmd-darwin-arm64/MAL-0000-ghsa-malware-3795793774407a61.json
 @thrift-api/drivertrade-web	*	MAL-2022-639	https://osv.dev/vulnerability/MAL-2022-639
 @thrift-api/request	*	MAL-2022-640	https://osv.dev/vulnerability/MAL-2022-640
 @thunderx/baileys	2.0.0	MAL-2026-18904	https://osv.dev/vulnerability/MAL-2026-18904
@@ -102376,6 +102377,7 @@ hscday	*	MAL-2025-22745	https://osv.dev/vulnerability/MAL-2025-22745
 hsdjhfjsdhfhtest009	*	MAL-2023-507	https://osv.dev/vulnerability/MAL-2023-507
 hsf-clients	*	MAL-2025-22746	https://osv.dev/vulnerability/MAL-2025-22746
 hsf-server	*	MAL-2025-22747	https://osv.dev/vulnerability/MAL-2025-22747
+hsight	0.1.1	MAL-0000-ghsa-malware-bfd81fa636b1e0c9	https://github.com/ossf/malicious-packages/blob/19c5d32edaee6c8ea237680456a35f895ec7a881/osv/malicious/npm/hsight/MAL-0000-ghsa-malware-bfd81fa636b1e0c9.json
 hsisu	*	MAL-2023-1037	https://osv.dev/vulnerability/MAL-2023-1037
 hsqwe	*	MAL-2023-1447	https://osv.dev/vulnerability/MAL-2023-1447
 hsqyyds	*	MAL-2022-3690	https://osv.dev/vulnerability/MAL-2022-3690
@@ -159581,6 +159583,7 @@ painful_wildebeest_0xrequest	*	MAL-2025-106881	https://osv.dev/vulnerability/MAL
 paint-imax-mx4d-netfix-hbo-dbox	*	MAL-2026-21352	https://osv.dev/vulnerability/MAL-2026-21352
 painta	*	MAL-2025-28653	https://osv.dev/vulnerability/MAL-2025-28653
 paintfill	*	MAL-2025-28654	https://osv.dev/vulnerability/MAL-2025-28654
+pairtty-darwin-arm64	0.2.1	MAL-0000-ghsa-malware-1ed4c0ed6b4183a6	https://github.com/ossf/malicious-packages/blob/19c5d32edaee6c8ea237680456a35f895ec7a881/osv/malicious/npm/pairtty-darwin-arm64/MAL-0000-ghsa-malware-1ed4c0ed6b4183a6.json
 pajero-cir1	*	MAL-2025-163937	https://osv.dev/vulnerability/MAL-2025-163937
 pajero-cir10	*	MAL-2025-163938	https://osv.dev/vulnerability/MAL-2025-163938
 pajero-cir11	*	MAL-2025-163939	https://osv.dev/vulnerability/MAL-2025-163939
