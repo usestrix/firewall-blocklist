@@ -8392,6 +8392,7 @@
 @l4sagna/hal-assistant	1.0.0	MAL-0000-l4sagna-hal-assistant	https://github.com/ossf/malicious-packages/pull/1942
 @l4sagna/hal-assistant	1.0.1	MAL-0000-l4sagna-hal-assistant	https://github.com/ossf/malicious-packages/pull/1942
 @l4sagna/hal-assistant	1.0.2	MAL-0000-l4sagna-hal-assistant	https://github.com/ossf/malicious-packages/pull/1942
+@l4sagna/hal-assistant	1.0.3	MAL-0000-l4sagna-hal-assistant	https://github.com/ossf/malicious-packages/pull/1942
 @lain-test-org/test-package	*	MAL-2025-6140	https://osv.dev/vulnerability/MAL-2025-6140
 @lain-test-org/test-package2	*	MAL-2025-6141	https://osv.dev/vulnerability/MAL-2025-6141
 @lambda-platform/lambda-vue	3.3.24	MAL-2026-13668	https://osv.dev/vulnerability/MAL-2026-13668
