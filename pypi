@@ -493,9 +493,7 @@ ansiicolor	1.2.5	MAL-2024-4767	https://osv.dev/vulnerability/MAL-2024-4767
 ansishade	0.1.0	MAL-2024-12190	https://osv.dev/vulnerability/MAL-2024-12190
 ant-mcp-proxy-for-test	0.10.0	MAL-2026-2669	https://osv.dev/vulnerability/MAL-2026-2669
 anthropic-sdk	0.1.0	MAL-2026-17472	https://osv.dev/vulnerability/MAL-2026-17472
-anthropic-utils	0.28.1	MAL-0000-amazon-inspector-c792494918fc54b7	https://github.com/ossf/malicious-packages/blob/1064a85693aab2cad8a7c7bd4eb243ccd530360d/osv/malicious/pypi/anthropic-utils/MAL-0000-amazon-inspector-c792494918fc54b7.json
 anthropic-utils	0.28.1	MAL-2026-21797	https://osv.dev/vulnerability/MAL-2026-21797
-anthropic-utils	0.28.2	MAL-0000-amazon-inspector-5c65614c9283545c	https://github.com/ossf/malicious-packages/blob/1064a85693aab2cad8a7c7bd4eb243ccd530360d/osv/malicious/pypi/anthropic-utils/MAL-0000-amazon-inspector-5c65614c9283545c.json
 anthropic-utils	0.28.2	MAL-2026-21797	https://osv.dev/vulnerability/MAL-2026-21797
 anthropickit	999.9.9	MAL-2026-5755	https://osv.dev/vulnerability/MAL-2026-5755
 anthropy	0.0.1	MAL-2026-5273	https://osv.dev/vulnerability/MAL-2026-5273
@@ -1948,11 +1946,8 @@ ckr	0.1	MAL-2025-4211	https://osv.dev/vulnerability/MAL-2025-4211
 ckr	0.2	MAL-2025-4211	https://osv.dev/vulnerability/MAL-2025-4211
 class-py	1.0.0	MAL-2024-9961	https://osv.dev/vulnerability/MAL-2024-9961
 claude-lite	2.33.0	MAL-2026-2269	https://osv.dev/vulnerability/MAL-2026-2269
-claude-utils	1.0.0	MAL-0000-amazon-inspector-a9d4133fb27851ef	https://github.com/ossf/malicious-packages/blob/1064a85693aab2cad8a7c7bd4eb243ccd530360d/osv/malicious/pypi/claude-utils/MAL-0000-amazon-inspector-a9d4133fb27851ef.json
 claude-utils	1.0.0	MAL-2026-21798	https://osv.dev/vulnerability/MAL-2026-21798
-claude-utils	1.0.2	MAL-0000-amazon-inspector-90d75f4a39953655	https://github.com/ossf/malicious-packages/blob/1064a85693aab2cad8a7c7bd4eb243ccd530360d/osv/malicious/pypi/claude-utils/MAL-0000-amazon-inspector-90d75f4a39953655.json
 claude-utils	1.0.2	MAL-2026-21798	https://osv.dev/vulnerability/MAL-2026-21798
-claude-utils	1.0.3	MAL-0000-amazon-inspector-123b513398011252	https://github.com/ossf/malicious-packages/blob/1064a85693aab2cad8a7c7bd4eb243ccd530360d/osv/malicious/pypi/claude-utils/MAL-0000-amazon-inspector-123b513398011252.json
 claude-utils	1.0.3	MAL-2026-21798	https://osv.dev/vulnerability/MAL-2026-21798
 claudedashbord	0.1.0	MAL-2026-17195	https://osv.dev/vulnerability/MAL-2026-17195
 claudedashbord	0.1.1	MAL-2026-17195	https://osv.dev/vulnerability/MAL-2026-17195
