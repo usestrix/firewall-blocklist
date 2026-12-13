@@ -6574,6 +6574,7 @@ lib-1779997093-yjeeqn	1.0.0	MAL-2026-4861	https://osv.dev/vulnerability/MAL-2026
 lib-defender	0.5.0	MAL-2024-11625	https://osv.dev/vulnerability/MAL-2024-11625
 lib-defender	0.9.0	MAL-2024-11625	https://osv.dev/vulnerability/MAL-2024-11625
 lib-python-v1-1	1.1.0	MAL-2026-21801	https://osv.dev/vulnerability/MAL-2026-21801
+lib-python-v1-7	1.7.1	MAL-0000-kam193-8b2d0f749d431fc6	https://github.com/ossf/malicious-packages/blob/413e9f45d39c47cf90eb21ebcd777d58f4253313/osv/malicious/pypi/lib-python-v1-7/MAL-0000-kam193-8b2d0f749d431fc6.json
 lib-python-v1-7	1.7.1	MAL-2026-21815	https://osv.dev/vulnerability/MAL-2026-21815
 libad	*	MAL-2023-3856	https://osv.dev/vulnerability/MAL-2023-3856
 libadcandy	*	MAL-2023-3857	https://osv.dev/vulnerability/MAL-2023-3857
@@ -8059,6 +8060,7 @@ midi-melady-extraction	94.6	MAL-2024-11632	https://osv.dev/vulnerability/MAL-202
 midi-melody-extraction	94.6	MAL-2024-11633	https://osv.dev/vulnerability/MAL-2024-11633
 midi-melody-extractions	94.6	MAL-2024-11634	https://osv.dev/vulnerability/MAL-2024-11634
 milleday	1	MAL-2024-5366	https://osv.dev/vulnerability/MAL-2024-5366
+miloco	99.0.0	MAL-0000-kam193-19000f5b3d4bafad	https://github.com/ossf/malicious-packages/blob/413e9f45d39c47cf90eb21ebcd777d58f4253313/osv/malicious/pypi/miloco/MAL-0000-kam193-19000f5b3d4bafad.json
 minead	*	MAL-2023-4754	https://osv.dev/vulnerability/MAL-2023-4754
 minecandy	*	MAL-2023-4755	https://osv.dev/vulnerability/MAL-2023-4755
 minecc	*	MAL-2023-4756	https://osv.dev/vulnerability/MAL-2023-4756
