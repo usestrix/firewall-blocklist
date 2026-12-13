@@ -6574,7 +6574,7 @@ lib-1779997093-yjeeqn	1.0.0	MAL-2026-4861	https://osv.dev/vulnerability/MAL-2026
 lib-defender	0.5.0	MAL-2024-11625	https://osv.dev/vulnerability/MAL-2024-11625
 lib-defender	0.9.0	MAL-2024-11625	https://osv.dev/vulnerability/MAL-2024-11625
 lib-python-v1-1	1.1.0	MAL-2026-21801	https://osv.dev/vulnerability/MAL-2026-21801
-lib-python-v1-7	1.7.1	MAL-0000-kam193-d4fcad35c1bb6a12	https://github.com/ossf/malicious-packages/blob/91cf6fab71bd9790312577f4fd9ebfe232ddb863/osv/malicious/pypi/lib-python-v1-7/MAL-0000-kam193-d4fcad35c1bb6a12.json
+lib-python-v1-7	1.7.1	MAL-2026-21815	https://osv.dev/vulnerability/MAL-2026-21815
 libad	*	MAL-2023-3856	https://osv.dev/vulnerability/MAL-2023-3856
 libadcandy	*	MAL-2023-3857	https://osv.dev/vulnerability/MAL-2023-3857
 libadcvcpu	*	MAL-2023-3858	https://osv.dev/vulnerability/MAL-2023-3858
