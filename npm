@@ -71030,7 +71030,9 @@ dsgs-trds-trud	*	MAL-2025-174117	https://osv.dev/vulnerability/MAL-2025-174117
 dsgs-trus-pix	*	MAL-2025-174118	https://osv.dev/vulnerability/MAL-2025-174118
 dsgs-trus-psix	*	MAL-2025-174119	https://osv.dev/vulnerability/MAL-2025-174119
 dsgs-txcui-pix	*	MAL-2025-174120	https://osv.dev/vulnerability/MAL-2025-174120
+dsh-blender-hud	0.1.0	MAL-0000-ghsa-malware-d16cacc59bd8a7b5	https://github.com/ossf/malicious-packages/blob/1ee0e1f364f70ccbc4c65eb7c3f71004c61a5cf6/osv/malicious/npm/dsh-blender-hud/MAL-0000-ghsa-malware-d16cacc59bd8a7b5.json
 dsh-blender-hud	0.1.0	MAL-2026-21800	https://osv.dev/vulnerability/MAL-2026-21800
+dsh-blender-hud	0.1.1	MAL-0000-ghsa-malware-d16cacc59bd8a7b5	https://github.com/ossf/malicious-packages/blob/1ee0e1f364f70ccbc4c65eb7c3f71004c61a5cf6/osv/malicious/npm/dsh-blender-hud/MAL-0000-ghsa-malware-d16cacc59bd8a7b5.json
 dsh-blue-team-mode	3.0.0-beta.17	MAL-2026-20315	https://osv.dev/vulnerability/MAL-2026-20315
 dsh-blue-team-mode	3.0.0-beta.18	MAL-2026-20315	https://osv.dev/vulnerability/MAL-2026-20315
 dsh-blue-team-mode	3.0.0-beta.19	MAL-2026-20315	https://osv.dev/vulnerability/MAL-2026-20315
