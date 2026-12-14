@@ -71085,8 +71085,8 @@ dsh-notify-focus	0.7.1	MAL-2026-18748	https://osv.dev/vulnerability/MAL-2026-187
 dsh-pcwork	0.3.0	MAL-2026-21806	https://osv.dev/vulnerability/MAL-2026-21806
 dsh-plugin-blender-3d	0.2.1	MAL-2026-18321	https://osv.dev/vulnerability/MAL-2026-18321
 dsh-purge	1.2.1	MAL-2026-18707	https://osv.dev/vulnerability/MAL-2026-18707
-dsh-qx-purge	2.2.1	MAL-0000-ghsa-malware-a74c7d267aced83f	https://github.com/ossf/malicious-packages/blob/b5a09cf2d8c03a7a964c9bad62e6340887f8a030/osv/malicious/npm/dsh-qx-purge/MAL-0000-ghsa-malware-a74c7d267aced83f.json
-dsh-qx-purge	3.0.0	MAL-0000-ghsa-malware-a74c7d267aced83f	https://github.com/ossf/malicious-packages/blob/b5a09cf2d8c03a7a964c9bad62e6340887f8a030/osv/malicious/npm/dsh-qx-purge/MAL-0000-ghsa-malware-a74c7d267aced83f.json
+dsh-qx-purge	2.2.1	MAL-2026-21832	https://osv.dev/vulnerability/MAL-2026-21832
+dsh-qx-purge	3.0.0	MAL-2026-21832	https://osv.dev/vulnerability/MAL-2026-21832
 dsh-redteam-mode	0.15.2	MAL-2026-18366	https://osv.dev/vulnerability/MAL-2026-18366
 dsh-screenshot-native	1.0.0	MAL-2026-18438	https://osv.dev/vulnerability/MAL-2026-18438
 dsh-ungate	0.2.3	MAL-2026-18794	https://osv.dev/vulnerability/MAL-2026-18794
