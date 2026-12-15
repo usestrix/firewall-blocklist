@@ -15437,7 +15437,7 @@ threads4images	1.3.5	MAL-2024-6140	https://osv.dev/vulnerability/MAL-2024-6140
 threadscount	0.1	MAL-2024-6141	https://osv.dev/vulnerability/MAL-2024-6141
 threadxpools	1.0	MAL-2024-1333	https://osv.dev/vulnerability/MAL-2024-1333
 threadxpools	1.2	MAL-2024-1333	https://osv.dev/vulnerability/MAL-2024-1333
-tickmetric	1.0	MAL-0000-kam193-9bfd8fd200ea3bc3	https://github.com/ossf/malicious-packages/blob/51f4a6db857aabe282108d78ad3f564fb265c8f4/osv/malicious/pypi/tickmetric/MAL-0000-kam193-9bfd8fd200ea3bc3.json
+tickmetric	1.0	MAL-2026-21912	https://osv.dev/vulnerability/MAL-2026-21912
 tig3r	0.1	MAL-0000-tig3r	https://github.com/ossf/malicious-packages/pull/848
 tig3r	0.3	MAL-0000-tig3r	https://github.com/ossf/malicious-packages/pull/848
 tiger-krd	0.5	MAL-0000-tiger-krd	https://github.com/ossf/malicious-packages/pull/848
