@@ -76061,8 +76061,6 @@ encouraging_thrush_z3n	*	MAL-2025-85054	https://osv.dev/vulnerability/MAL-2025-8
 encouraging_tortoise_z3n	*	MAL-2025-94251	https://osv.dev/vulnerability/MAL-2025-94251
 encouraging_worm_requirement	*	MAL-2025-94252	https://osv.dev/vulnerability/MAL-2025-94252
 encphrujdkvxobmg	*	MAL-2025-19642	https://osv.dev/vulnerability/MAL-2025-19642
-encrata-cli	0.1.0	MAL-2026-4551	https://osv.dev/vulnerability/MAL-2026-4551
-encrata-cli	0.2.0	MAL-2026-4551	https://osv.dev/vulnerability/MAL-2026-4551
 encrypt-bundle-test-deploy-scale	*	MAL-2025-186742	https://osv.dev/vulnerability/MAL-2025-186742
 encrypt-cloud-boolean-double-mock	*	MAL-2025-186743	https://osv.dev/vulnerability/MAL-2025-186743
 encrypt-compile-signal-visualize-root	*	MAL-2025-19643	https://osv.dev/vulnerability/MAL-2025-19643
