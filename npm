@@ -195215,7 +195215,7 @@ stillm4ddpocs-rtest-alpha	999.9.10	MAL-2026-14377	https://osv.dev/vulnerability/
 stillm4ddpocs-rtest-alpha	999.9.9	MAL-2026-14377	https://osv.dev/vulnerability/MAL-2026-14377
 stillm4ddpocs-rtest-bravo	999.9.10	MAL-2026-14378	https://osv.dev/vulnerability/MAL-2026-14378
 stillm4ddpocs-rtest-bravo	999.9.9	MAL-2026-14378	https://osv.dev/vulnerability/MAL-2026-14378
-stillwatch	0.1.0-alpha.3	MAL-0000-ghsa-malware-604eeda746b4d4d8	https://github.com/ossf/malicious-packages/blob/9b86f47e5435d77c368f2434936ca9e01b3b3795/osv/malicious/npm/stillwatch/MAL-0000-ghsa-malware-604eeda746b4d4d8.json
+stillwatch	0.1.0-alpha.3	MAL-2026-21904	https://osv.dev/vulnerability/MAL-2026-21904
 stimmapp	*	MAL-2025-33990	https://osv.dev/vulnerability/MAL-2025-33990
 stingy-bronze-chameleon	*	MAL-2025-70852	https://osv.dev/vulnerability/MAL-2025-70852
 stingy-brown-gerbil	*	MAL-2025-70853	https://osv.dev/vulnerability/MAL-2025-70853
