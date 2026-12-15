@@ -11832,6 +11832,7 @@
 @one-site/europcar	2.93.1	MAL-2026-2137	https://osv.dev/vulnerability/MAL-2026-2137
 @oneaudi/current-carline-service	*	MAL-2025-47042	https://osv.dev/vulnerability/MAL-2025-47042
 @oneaudi/unified-web-common	*	MAL-2025-47043	https://osv.dev/vulnerability/MAL-2025-47043
+@onecrew/lite-win32-x64	0.9.23	MAL-0000-ghsa-malware-88f0b247d41430db	https://github.com/ossf/malicious-packages/blob/916abd4022c803ff6971c83c95e035406984b5d3/osv/malicious/npm/@onecrew/lite-win32-x64/MAL-0000-ghsa-malware-88f0b247d41430db.json
 @onehaufe-platform/amplify-auth	*	MAL-2022-481	https://osv.dev/vulnerability/MAL-2022-481
 @oneprolabs/hyperbdr-workflow	0.1.0	MAL-2026-21040	https://osv.dev/vulnerability/MAL-2026-21040
 @onereach/authorizer-helper	0.0.11	MAL-2026-11587	https://osv.dev/vulnerability/MAL-2026-11587
