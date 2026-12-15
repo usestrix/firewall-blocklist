@@ -75584,11 +75584,11 @@ email-pattern	*	MAL-2025-19551	https://osv.dev/vulnerability/MAL-2025-19551
 email-regexed	*	MAL-2025-192291	https://osv.dev/vulnerability/MAL-2025-192291
 email-report	*	MAL-2022-2709	https://osv.dev/vulnerability/MAL-2022-2709
 email-service-wrapper	*	MAL-2025-19552	https://osv.dev/vulnerability/MAL-2025-19552
-email-template-generator	1.1.0	MAL-0000-email-template-generator	https://github.com/ossf/malicious-packages/blob/b950672e8cf916d71f0a8e0411c008e9bfe42f84/osv/malicious/npm/email-template-generator/MAL-0000-email-template-generator.json
-email-template-generator	1.1.1	MAL-0000-email-template-generator	https://github.com/ossf/malicious-packages/blob/b950672e8cf916d71f0a8e0411c008e9bfe42f84/osv/malicious/npm/email-template-generator/MAL-0000-email-template-generator.json
-email-template-generator	1.1.2	MAL-0000-email-template-generator	https://github.com/ossf/malicious-packages/blob/b950672e8cf916d71f0a8e0411c008e9bfe42f84/osv/malicious/npm/email-template-generator/MAL-0000-email-template-generator.json
-email-template-generator	1.1.3	MAL-0000-email-template-generator	https://github.com/ossf/malicious-packages/blob/b950672e8cf916d71f0a8e0411c008e9bfe42f84/osv/malicious/npm/email-template-generator/MAL-0000-email-template-generator.json
-email-template-generator	1.1.4	MAL-0000-email-template-generator	https://github.com/ossf/malicious-packages/blob/b950672e8cf916d71f0a8e0411c008e9bfe42f84/osv/malicious/npm/email-template-generator/MAL-0000-email-template-generator.json
+email-template-generator	1.1.0	MAL-0000-email-template-generator	https://github.com/ossf/malicious-packages/blob/15f56f2410ecac756e72550522c1cafe7fadc6bb/osv/malicious/npm/email-template-generator/MAL-0000-email-template-generator.json
+email-template-generator	1.1.1	MAL-0000-email-template-generator	https://github.com/ossf/malicious-packages/blob/15f56f2410ecac756e72550522c1cafe7fadc6bb/osv/malicious/npm/email-template-generator/MAL-0000-email-template-generator.json
+email-template-generator	1.1.2	MAL-0000-email-template-generator	https://github.com/ossf/malicious-packages/blob/15f56f2410ecac756e72550522c1cafe7fadc6bb/osv/malicious/npm/email-template-generator/MAL-0000-email-template-generator.json
+email-template-generator	1.1.3	MAL-0000-email-template-generator	https://github.com/ossf/malicious-packages/blob/15f56f2410ecac756e72550522c1cafe7fadc6bb/osv/malicious/npm/email-template-generator/MAL-0000-email-template-generator.json
+email-template-generator	1.1.4	MAL-0000-email-template-generator	https://github.com/ossf/malicious-packages/blob/15f56f2410ecac756e72550522c1cafe7fadc6bb/osv/malicious/npm/email-template-generator/MAL-0000-email-template-generator.json
 email-validated	*	MAL-2025-192292	https://osv.dev/vulnerability/MAL-2025-192292
 email-wizard	*	MAL-2022-2710	https://osv.dev/vulnerability/MAL-2022-2710
 emailconfirmationserv	*	MAL-2025-1581	https://osv.dev/vulnerability/MAL-2025-1581
