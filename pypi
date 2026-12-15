@@ -754,7 +754,7 @@ astrono2mio	0.6	MAL-2025-1962	https://osv.dev/vulnerability/MAL-2025-1962
 astronomio	0.5	MAL-2025-1963	https://osv.dev/vulnerability/MAL-2025-1963
 astronomios	0.6	MAL-2025-1964	https://osv.dev/vulnerability/MAL-2025-1964
 asurion	99.0.0	MAL-2026-18045	https://osv.dev/vulnerability/MAL-2026-18045
-asyn-scan	*	MAL-0000-asyn-scan	https://github.com/ossf/malicious-packages/pull/1959
+asyn-scan	*	MAL-0000-asyn-scan	https://github.com/ossf/malicious-packages/blob/962318d3ad34f301ee581ee2975bb7839ba5b75e/osv/malicious/pypi/asyn-scan/MAL-0000-asyn-scan.json
 asyn-scan	1.4.0	MAL-2026-21911	https://osv.dev/vulnerability/MAL-2026-21911
 asyn-scan	1.4.1	MAL-2026-21911	https://osv.dev/vulnerability/MAL-2026-21911
 asyn-scan	1.4.2	MAL-2026-21911	https://osv.dev/vulnerability/MAL-2026-21911
