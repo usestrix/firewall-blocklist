@@ -11346,6 +11346,7 @@ pyheul	1.0.2	MAL-2024-5719	https://osv.dev/vulnerability/MAL-2024-5719
 pyhjdddo	*	MAL-2023-8572	https://osv.dev/vulnerability/MAL-2023-8572
 pyhon-binance	*	MAL-2023-2066	https://osv.dev/vulnerability/MAL-2023-2066
 pyhoul	1.0.2	MAL-2024-5720	https://osv.dev/vulnerability/MAL-2024-5720
+pyhrev99	0.0.1	MAL-0000-first-seen-pyhrev99	https://github.com/ossf/malicious-packages/pull/1968
 pyhthon	1.0.0	MAL-2024-10117	https://osv.dev/vulnerability/MAL-2024-10117
 pyhton	1.0.0	MAL-2024-10118	https://osv.dev/vulnerability/MAL-2024-10118
 pyhton-binance	*	MAL-2023-2067	https://osv.dev/vulnerability/MAL-2023-2067
