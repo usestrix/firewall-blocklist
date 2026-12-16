@@ -96271,7 +96271,6 @@ gs-uitk-function-utils	5.999.999	MAL-2026-21923	https://osv.dev/vulnerability/MA
 gs-uitk-function-utils	6.999.999	MAL-2026-21923	https://osv.dev/vulnerability/MAL-2026-21923
 gs-uitk-function-utils	7.999.999	MAL-2026-21923	https://osv.dev/vulnerability/MAL-2026-21923
 gs-uitk-function-utils	8.999.999	MAL-2026-21923	https://osv.dev/vulnerability/MAL-2026-21923
-gs-uitk-function-utils	9.999.999	MAL-0000-ossf-package-analysis-4e017cd408e1603f	https://github.com/ossf/malicious-packages/blob/cae9387a3ef47fb01b2fbf7918b289d685a332c5/osv/malicious/npm/gs-uitk-function-utils/MAL-0000-ossf-package-analysis-4e017cd408e1603f.json
 gs-uitk-function-utils	9.999.999	MAL-2026-21923	https://osv.dev/vulnerability/MAL-2026-21923
 gs-uitk-function-utils	999.0.1	MAL-2026-21923	https://osv.dev/vulnerability/MAL-2026-21923
 gs-uitk-function-utils	999.0.2	MAL-2026-21923	https://osv.dev/vulnerability/MAL-2026-21923
@@ -96287,7 +96286,7 @@ gs-uitk-set-utils	*	MAL-2025-4180	https://osv.dev/vulnerability/MAL-2025-4180
 gs-uitk-string-utils	1.999.999	MAL-2026-21924	https://osv.dev/vulnerability/MAL-2026-21924
 gs-uitk-string-utils	10.999.999	MAL-2026-21924	https://osv.dev/vulnerability/MAL-2026-21924
 gs-uitk-string-utils	11.999.999	MAL-2026-21924	https://osv.dev/vulnerability/MAL-2026-21924
-gs-uitk-string-utils	12.999.999	MAL-0000-ossf-package-analysis-991676c5812f6c36	https://github.com/ossf/malicious-packages/blob/cae9387a3ef47fb01b2fbf7918b289d685a332c5/osv/malicious/npm/gs-uitk-string-utils/MAL-0000-ossf-package-analysis-991676c5812f6c36.json
+gs-uitk-string-utils	12.999.999	MAL-2026-21924	https://osv.dev/vulnerability/MAL-2026-21924
 gs-uitk-string-utils	13.999.999	MAL-2026-21924	https://osv.dev/vulnerability/MAL-2026-21924
 gs-uitk-string-utils	14.999.999	MAL-2026-21924	https://osv.dev/vulnerability/MAL-2026-21924
 gs-uitk-string-utils	15.999.999	MAL-2026-21924	https://osv.dev/vulnerability/MAL-2026-21924
