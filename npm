@@ -40462,7 +40462,7 @@ bankrate-iconographyasda	*	MAL-2024-7933	https://osv.dev/vulnerability/MAL-2024-
 bankrate-iconographynope	*	MAL-2024-7934	https://osv.dev/vulnerability/MAL-2024-7934
 bankrate-iconographyz	*	MAL-2024-7935	https://osv.dev/vulnerability/MAL-2024-7935
 bankrate-stuff	*	MAL-2024-7936	https://osv.dev/vulnerability/MAL-2024-7936
-banner-debounce-utils	1.0.0	MAL-0000-amazon-inspector-05aa631e28fb7ada	https://github.com/ossf/malicious-packages/blob/0953f9556c145e71419ba54e07fa917802517434/osv/malicious/npm/banner-debounce-utils/MAL-0000-amazon-inspector-05aa631e28fb7ada.json
+banner-debounce-utils	1.0.0	MAL-2026-21926	https://osv.dev/vulnerability/MAL-2026-21926
 banquet-runtime-modules	*	MAL-2026-607	https://osv.dev/vulnerability/MAL-2026-607
 bantlr	*	MAL-2025-15454	https://osv.dev/vulnerability/MAL-2025-15454
 bantumi	*	MAL-2025-15455	https://osv.dev/vulnerability/MAL-2025-15455
@@ -76438,7 +76438,7 @@ env-express	2.5.5	MAL-2026-2361	https://osv.dev/vulnerability/MAL-2026-2361
 env-express-cli	2.5.5	MAL-2026-2362	https://osv.dev/vulnerability/MAL-2026-2362
 env-extend	2.5.5	MAL-2026-2363	https://osv.dev/vulnerability/MAL-2026-2363
 env-fast	1.0.0	MAL-2026-10434	https://osv.dev/vulnerability/MAL-2026-10434
-env-flag-fetch-helper	1.0.0	MAL-0000-amazon-inspector-f3a1d8f0c99d777d	https://github.com/ossf/malicious-packages/blob/0953f9556c145e71419ba54e07fa917802517434/osv/malicious/npm/env-flag-fetch-helper/MAL-0000-amazon-inspector-f3a1d8f0c99d777d.json
+env-flag-fetch-helper	1.0.0	MAL-2026-21927	https://osv.dev/vulnerability/MAL-2026-21927
 env-helper-friend	*	MAL-2026-20420	https://osv.dev/vulnerability/MAL-2026-20420
 env-info-checker-kyy3w4fiurevd8uy43wfre	*	MAL-2025-5552	https://osv.dev/vulnerability/MAL-2025-5552
 env-local	18.4.2	MAL-2026-13694	https://osv.dev/vulnerability/MAL-2026-13694
@@ -96288,7 +96288,6 @@ gs-uitk-set-utils	*	MAL-2025-4180	https://osv.dev/vulnerability/MAL-2025-4180
 gs-uitk-string-utils	1.999.999	MAL-2026-21924	https://osv.dev/vulnerability/MAL-2026-21924
 gs-uitk-string-utils	10.999.999	MAL-2026-21924	https://osv.dev/vulnerability/MAL-2026-21924
 gs-uitk-string-utils	11.999.999	MAL-2026-21924	https://osv.dev/vulnerability/MAL-2026-21924
-gs-uitk-string-utils	12.999.999	MAL-0000-amazon-inspector-0ee9068037d1fb4a	https://github.com/ossf/malicious-packages/blob/0953f9556c145e71419ba54e07fa917802517434/osv/malicious/npm/gs-uitk-string-utils/MAL-0000-amazon-inspector-0ee9068037d1fb4a.json
 gs-uitk-string-utils	12.999.999	MAL-2026-21924	https://osv.dev/vulnerability/MAL-2026-21924
 gs-uitk-string-utils	13.999.999	MAL-2026-21924	https://osv.dev/vulnerability/MAL-2026-21924
 gs-uitk-string-utils	14.999.999	MAL-2026-21924	https://osv.dev/vulnerability/MAL-2026-21924
@@ -209732,11 +209731,10 @@ tiny-dom-focus-trap	1.0.0	MAL-2026-17526	https://osv.dev/vulnerability/MAL-2026-
 tiny-focusgroup-helper	1.0.0	MAL-2026-17527	https://osv.dev/vulnerability/MAL-2026-17527
 tiny-folder-tree	0.1.0	MAL-2026-15907	https://osv.dev/vulnerability/MAL-2026-15907
 tiny-jpg	*	MAL-2025-36952	https://osv.dev/vulnerability/MAL-2025-36952
-tiny-metrics-helper	1.0.0	MAL-0000-amazon-inspector-f6f99ea00e636888	https://github.com/ossf/malicious-packages/blob/0953f9556c145e71419ba54e07fa917802517434/osv/malicious/npm/tiny-metrics-helper/MAL-0000-amazon-inspector-f6f99ea00e636888.json
 tiny-metrics-helper	1.0.0	MAL-2026-21925	https://osv.dev/vulnerability/MAL-2026-21925
 tiny-model-update	*	MAL-2026-47	https://osv.dev/vulnerability/MAL-2026-47
 tiny-naturalsort	*	MAL-2026-5030	https://osv.dev/vulnerability/MAL-2026-5030
-tiny-pixel-beacon-helper	1.0.0	MAL-0000-amazon-inspector-c81e771e6a21f3a7	https://github.com/ossf/malicious-packages/blob/0953f9556c145e71419ba54e07fa917802517434/osv/malicious/npm/tiny-pixel-beacon-helper/MAL-0000-amazon-inspector-c81e771e6a21f3a7.json
+tiny-pixel-beacon-helper	1.0.0	MAL-2026-21928	https://osv.dev/vulnerability/MAL-2026-21928
 tiny-png	*	MAL-2025-36953	https://osv.dev/vulnerability/MAL-2025-36953
 tiny-range-binarysearch	*	MAL-2022-6583	https://osv.dev/vulnerability/MAL-2022-6583
 tiny-red-chimpanzee	*	MAL-2025-71144	https://osv.dev/vulnerability/MAL-2025-71144
