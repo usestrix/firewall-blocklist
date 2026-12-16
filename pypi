@@ -727,6 +727,10 @@ astronomio	0.5	MAL-2025-1963	https://osv.dev/vulnerability/MAL-2025-1963
 astronomios	0.6	MAL-2025-1964	https://osv.dev/vulnerability/MAL-2025-1964
 asurion	99.0.0	MAL-2026-18045	https://osv.dev/vulnerability/MAL-2026-18045
 asyn-scan	*	MAL-2026-21911	https://osv.dev/vulnerability/MAL-2026-21911
+asyn-scan	1.4.0	MAL-0000-kam193-c8b0056c83834f2b	https://github.com/ossf/malicious-packages/blob/227cb7316bf638ca1012082df83ed81fe30d1de6/osv/malicious/pypi/asyn-scan/MAL-0000-kam193-c8b0056c83834f2b.json
+asyn-scan	1.4.1	MAL-0000-kam193-c8b0056c83834f2b	https://github.com/ossf/malicious-packages/blob/227cb7316bf638ca1012082df83ed81fe30d1de6/osv/malicious/pypi/asyn-scan/MAL-0000-kam193-c8b0056c83834f2b.json
+asyn-scan	1.4.2	MAL-0000-kam193-c8b0056c83834f2b	https://github.com/ossf/malicious-packages/blob/227cb7316bf638ca1012082df83ed81fe30d1de6/osv/malicious/pypi/asyn-scan/MAL-0000-kam193-c8b0056c83834f2b.json
+asyn-scan	1.4.3	MAL-0000-kam193-c8b0056c83834f2b	https://github.com/ossf/malicious-packages/blob/227cb7316bf638ca1012082df83ed81fe30d1de6/osv/malicious/pypi/asyn-scan/MAL-0000-kam193-c8b0056c83834f2b.json
 async-dispatcher	1.2.1	MAL-2024-4783	https://osv.dev/vulnerability/MAL-2024-4783
 async-dispatcher	1.2.2	MAL-2024-4783	https://osv.dev/vulnerability/MAL-2024-4783
 async-dispatcher	1.2.4	MAL-2024-4783	https://osv.dev/vulnerability/MAL-2024-4783
@@ -9666,7 +9670,9 @@ popeye-xyz	1.0.4	MAL-2024-10106	https://osv.dev/vulnerability/MAL-2024-10106
 popyquests	0.0.1	MAL-2024-5560	https://osv.dev/vulnerability/MAL-2024-5560
 porgressbar2	*	MAL-2023-1954	https://osv.dev/vulnerability/MAL-2023-1954
 pormpt-toolkit	*	MAL-2023-1955	https://osv.dev/vulnerability/MAL-2023-1955
+port-thread	1.0	MAL-0000-kam193-c147693907a12093	https://github.com/ossf/malicious-packages/blob/227cb7316bf638ca1012082df83ed81fe30d1de6/osv/malicious/pypi/port-thread/MAL-0000-kam193-c147693907a12093.json
 port-thread	1.1	MAL-0000-ciphero-port-thread	https://github.com/ossf/malicious-packages/pull/1966
+port-thread	1.1	MAL-0000-kam193-c147693907a12093	https://github.com/ossf/malicious-packages/blob/227cb7316bf638ca1012082df83ed81fe30d1de6/osv/malicious/pypi/port-thread/MAL-0000-kam193-c147693907a12093.json
 portrait-mode-video	99.6	MAL-2024-10837	https://osv.dev/vulnerability/MAL-2024-10837
 posi	7.0.6	MAL-2024-9269	https://osv.dev/vulnerability/MAL-2024-9269
 postad	*	MAL-2023-4897	https://osv.dev/vulnerability/MAL-2023-4897
