@@ -755,6 +755,7 @@
 789bet-vip-login	*	MAL-2026-18387	https://osv.dev/vulnerability/MAL-2026-18387
 789bet-vip-online-login	*	MAL-2026-18388	https://osv.dev/vulnerability/MAL-2026-18388
 79a3ed	*	MAL-2025-7027	https://osv.dev/vulnerability/MAL-2025-7027
+7bitsoft	9.9.9	MAL-0000-amazon-inspector-13527cb65b0458eb	https://github.com/ossf/malicious-packages/blob/2e608d2b20971c40b7e54d0ff7657a2c3b4a3a62/osv/malicious/npm/7bitsoft/MAL-0000-amazon-inspector-13527cb65b0458eb.json
 7bitsoft	9.9.9	MAL-2026-21916	https://osv.dev/vulnerability/MAL-2026-21916
 7h3n00b2	*	MAL-2022-42	https://osv.dev/vulnerability/MAL-2022-42
 7kuwgb	*	MAL-2025-7028	https://osv.dev/vulnerability/MAL-2025-7028
@@ -42585,6 +42586,7 @@ betelgeuse-xanadu-deimos-loopback	*	MAL-2025-140016	https://osv.dev/vulnerabilit
 betlab-common	*	MAL-2025-15622	https://osv.dev/vulnerability/MAL-2025-15622
 betlab-common-auth	*	MAL-2025-15623	https://osv.dev/vulnerability/MAL-2025-15623
 betsense-frontend	*	MAL-2025-15624	https://osv.dev/vulnerability/MAL-2025-15624
+betspace-core-ui	9.9.9	MAL-0000-amazon-inspector-b4b64fb8bc85094e	https://github.com/ossf/malicious-packages/blob/2e608d2b20971c40b7e54d0ff7657a2c3b4a3a62/osv/malicious/npm/betspace-core-ui/MAL-0000-amazon-inspector-b4b64fb8bc85094e.json
 betspace-core-ui	9.9.9	MAL-2026-21917	https://osv.dev/vulnerability/MAL-2026-21917
 betsson	*	MAL-2025-5366	https://osv.dev/vulnerability/MAL-2025-5366
 better-amaranth-alpaca	*	MAL-2025-66947	https://osv.dev/vulnerability/MAL-2025-66947
@@ -192281,8 +192283,11 @@ soft_snail_z3n	*	MAL-2025-96660	https://osv.dev/vulnerability/MAL-2025-96660
 soft_warbler_z3n	*	MAL-2025-90705	https://osv.dev/vulnerability/MAL-2025-90705
 softer_delete	*	MAL-2025-33605	https://osv.dev/vulnerability/MAL-2025-33605
 softomate-caa-module	*	MAL-2022-6202	https://osv.dev/vulnerability/MAL-2022-6202
+softswiss	9.9.10	MAL-0000-amazon-inspector-589212ac9d06a97a	https://github.com/ossf/malicious-packages/blob/2e608d2b20971c40b7e54d0ff7657a2c3b4a3a62/osv/malicious/npm/softswiss/MAL-0000-amazon-inspector-589212ac9d06a97a.json
 softswiss	9.9.10	MAL-2026-21918	https://osv.dev/vulnerability/MAL-2026-21918
+softswiss	9.9.9	MAL-0000-amazon-inspector-5e3c12173f4e58e3	https://github.com/ossf/malicious-packages/blob/2e608d2b20971c40b7e54d0ff7657a2c3b4a3a62/osv/malicious/npm/softswiss/MAL-0000-amazon-inspector-5e3c12173f4e58e3.json
 softswiss	9.9.9	MAL-2026-21918	https://osv.dev/vulnerability/MAL-2026-21918
+softswiss-core-ui	9.9.9	MAL-0000-amazon-inspector-629dea5b13850e32	https://github.com/ossf/malicious-packages/blob/2e608d2b20971c40b7e54d0ff7657a2c3b4a3a62/osv/malicious/npm/softswiss-core-ui/MAL-0000-amazon-inspector-629dea5b13850e32.json
 softswiss-core-ui	9.9.9	MAL-2026-21919	https://osv.dev/vulnerability/MAL-2026-21919
 softzip	*	MAL-2025-33606	https://osv.dev/vulnerability/MAL-2025-33606
 soham-tushou-nengliang-liaoyu	*	MAL-2025-46108	https://osv.dev/vulnerability/MAL-2025-46108

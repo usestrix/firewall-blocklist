@@ -2705,7 +2705,9 @@ cubaflixdownload	5.0.0	MAL-2026-900	https://osv.dev/vulnerability/MAL-2026-900
 cubaflixdownload	6.0.0	MAL-2026-900	https://osv.dev/vulnerability/MAL-2026-900
 cubepath	0.0.1	MAL-2026-20648	https://osv.dev/vulnerability/MAL-2026-20648
 cubepath	0.1.0	MAL-2026-20648	https://osv.dev/vulnerability/MAL-2026-20648
+cubepath	99.0.1	MAL-0000-amazon-inspector-8a922934fdb921b3	https://github.com/ossf/malicious-packages/blob/2e608d2b20971c40b7e54d0ff7657a2c3b4a3a62/osv/malicious/pypi/cubepath/MAL-0000-amazon-inspector-8a922934fdb921b3.json
 cubepath	99.0.1	MAL-2026-20648	https://osv.dev/vulnerability/MAL-2026-20648
+cubepath	99.0.2	MAL-0000-amazon-inspector-0a0f323f67d94eaa	https://github.com/ossf/malicious-packages/blob/2e608d2b20971c40b7e54d0ff7657a2c3b4a3a62/osv/malicious/pypi/cubepath/MAL-0000-amazon-inspector-0a0f323f67d94eaa.json
 cubepath	99.0.2	MAL-2026-20648	https://osv.dev/vulnerability/MAL-2026-20648
 cubesat-upstream-driver	1.0.1	MAL-2026-13666	https://osv.dev/vulnerability/MAL-2026-13666
 cubifyanything	1.0.0	MAL-2026-5404	https://osv.dev/vulnerability/MAL-2026-5404
