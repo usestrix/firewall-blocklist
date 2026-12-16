@@ -755,6 +755,7 @@
 789bet-vip-login	*	MAL-2026-18387	https://osv.dev/vulnerability/MAL-2026-18387
 789bet-vip-online-login	*	MAL-2026-18388	https://osv.dev/vulnerability/MAL-2026-18388
 79a3ed	*	MAL-2025-7027	https://osv.dev/vulnerability/MAL-2025-7027
+7bitsoft	9.9.9	MAL-0000-ossf-package-analysis-662b81ae4924eea8	https://github.com/ossf/malicious-packages/blob/3e9344c42f766e544b928db334ef7ba6afb50c21/osv/malicious/npm/7bitsoft/MAL-0000-ossf-package-analysis-662b81ae4924eea8.json
 7h3n00b2	*	MAL-2022-42	https://osv.dev/vulnerability/MAL-2022-42
 7kuwgb	*	MAL-2025-7028	https://osv.dev/vulnerability/MAL-2025-7028
 7lu	*	MAL-2022-43	https://osv.dev/vulnerability/MAL-2022-43
@@ -42584,6 +42585,7 @@ betelgeuse-xanadu-deimos-loopback	*	MAL-2025-140016	https://osv.dev/vulnerabilit
 betlab-common	*	MAL-2025-15622	https://osv.dev/vulnerability/MAL-2025-15622
 betlab-common-auth	*	MAL-2025-15623	https://osv.dev/vulnerability/MAL-2025-15623
 betsense-frontend	*	MAL-2025-15624	https://osv.dev/vulnerability/MAL-2025-15624
+betspace-core-ui	9.9.9	MAL-0000-ossf-package-analysis-55d638d6372c531d	https://github.com/ossf/malicious-packages/blob/3e9344c42f766e544b928db334ef7ba6afb50c21/osv/malicious/npm/betspace-core-ui/MAL-0000-ossf-package-analysis-55d638d6372c531d.json
 betsson	*	MAL-2025-5366	https://osv.dev/vulnerability/MAL-2025-5366
 better-amaranth-alpaca	*	MAL-2025-66947	https://osv.dev/vulnerability/MAL-2025-66947
 better-amethyst-manatee	*	MAL-2025-66948	https://osv.dev/vulnerability/MAL-2025-66948
@@ -192279,6 +192281,9 @@ soft_snail_z3n	*	MAL-2025-96660	https://osv.dev/vulnerability/MAL-2025-96660
 soft_warbler_z3n	*	MAL-2025-90705	https://osv.dev/vulnerability/MAL-2025-90705
 softer_delete	*	MAL-2025-33605	https://osv.dev/vulnerability/MAL-2025-33605
 softomate-caa-module	*	MAL-2022-6202	https://osv.dev/vulnerability/MAL-2022-6202
+softswiss	9.9.10	MAL-0000-ossf-package-analysis-7c11388f1531b348	https://github.com/ossf/malicious-packages/blob/3e9344c42f766e544b928db334ef7ba6afb50c21/osv/malicious/npm/softswiss/MAL-0000-ossf-package-analysis-7c11388f1531b348.json
+softswiss	9.9.9	MAL-0000-ossf-package-analysis-7597b8935cdad7ca	https://github.com/ossf/malicious-packages/blob/3e9344c42f766e544b928db334ef7ba6afb50c21/osv/malicious/npm/softswiss/MAL-0000-ossf-package-analysis-7597b8935cdad7ca.json
+softswiss-core-ui	9.9.9	MAL-0000-ossf-package-analysis-f1b40971228586b6	https://github.com/ossf/malicious-packages/blob/3e9344c42f766e544b928db334ef7ba6afb50c21/osv/malicious/npm/softswiss-core-ui/MAL-0000-ossf-package-analysis-f1b40971228586b6.json
 softzip	*	MAL-2025-33606	https://osv.dev/vulnerability/MAL-2025-33606
 soham-tushou-nengliang-liaoyu	*	MAL-2025-46108	https://osv.dev/vulnerability/MAL-2025-46108
 soheb	*	MAL-2022-6203	https://osv.dev/vulnerability/MAL-2022-6203
