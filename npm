@@ -79268,6 +79268,7 @@ eslint-plugin-i18n-strings	*	MAL-2025-3935	https://osv.dev/vulnerability/MAL-202
 eslint-plugin-ignite-carina-hydra	*	MAL-2025-142233	https://osv.dev/vulnerability/MAL-2025-142233
 eslint-plugin-indeed	10.9.9	MAL-2023-5	https://osv.dev/vulnerability/MAL-2023-5
 eslint-plugin-indeed	99.99.9	MAL-2023-5	https://osv.dev/vulnerability/MAL-2023-5
+eslint-plugin-intelligent-network	1.0.0	MAL-0000-protet-eslint-plugin-intelligent-network	https://github.com/ossf/malicious-packages/pull/1965
 eslint-plugin-internal	*	MAL-2022-2817	https://osv.dev/vulnerability/MAL-2022-2817
 eslint-plugin-internal-playwright	*	MAL-2024-10659	https://osv.dev/vulnerability/MAL-2024-10659
 eslint-plugin-ironfish	1.0.1	MAL-2023-1437	https://osv.dev/vulnerability/MAL-2023-1437
