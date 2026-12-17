@@ -16623,6 +16623,7 @@ tronpyapi	0.0.1	MAL-2025-6610	https://osv.dev/vulnerability/MAL-2025-6610
 tronpynet	0.0.1	MAL-2025-2001	https://osv.dev/vulnerability/MAL-2025-2001
 tronpyweb	0.0.1	MAL-2025-2002	https://osv.dev/vulnerability/MAL-2025-2002
 tronsev	0.0.1	MAL-2026-7025	https://osv.dev/vulnerability/MAL-2026-7025
+tronspec	0.0.1	MAL-0000-kam193-c5ea1db9a4a13297	https://github.com/ossf/malicious-packages/blob/921a883453f8981d73e30e14b30cbcaf1dd3cfa3/osv/malicious/pypi/tronspec/MAL-0000-kam193-c5ea1db9a4a13297.json
 tronwalletpy	0.0.1	MAL-2025-47809	https://osv.dev/vulnerability/MAL-2025-47809
 tronwe	0.0.1	MAL-2026-10624	https://osv.dev/vulnerability/MAL-2026-10624
 tronwebpy	0.0.1	MAL-2025-2003	https://osv.dev/vulnerability/MAL-2025-2003
