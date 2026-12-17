@@ -4623,7 +4623,6 @@
 @ddh-libs/analytics	*	MAL-2026-6612	https://osv.dev/vulnerability/MAL-2026-6612
 @dead.internet.company/hal-assistant	*	MAL-2026-21828	https://osv.dev/vulnerability/MAL-2026-21828
 @dead.internet.company/llm-redteam-fuzzer	*	MAL-2026-21914	https://osv.dev/vulnerability/MAL-2026-21914
-@dead.internet/hal-ai	1.0.0	MAL-0000-amazon-inspector-1aa9cb9e6f494462	https://github.com/ossf/malicious-packages/blob/f343d2c076542f8a770e3c32cb735726278b640e/osv/malicious/npm/@dead.internet/hal-ai/MAL-0000-amazon-inspector-1aa9cb9e6f494462.json
 @dead.internet/hal-ai	1.0.0	MAL-2026-21958	https://osv.dev/vulnerability/MAL-2026-21958
 @deadcode09284814/axios-util	1.0.0	MAL-2026-4379	https://osv.dev/vulnerability/MAL-2026-4379
 @deadcode09284814/axios-util	1.0.1	MAL-2026-4379	https://osv.dev/vulnerability/MAL-2026-4379
@@ -45469,7 +45468,6 @@ brfsddd	0.0.1	MAL-2025-47115	https://osv.dev/vulnerability/MAL-2025-47115
 brfsddd	0.0.2	MAL-2025-47115	https://osv.dev/vulnerability/MAL-2025-47115
 brgzjy-devapptea	*	MAL-2025-100096	https://osv.dev/vulnerability/MAL-2025-100096
 briantreehttp	*	MAL-2026-3639	https://osv.dev/vulnerability/MAL-2026-3639
-briarford-calcite	1.0.0	MAL-0000-amazon-inspector-95f72c54db5d2695	https://github.com/ossf/malicious-packages/blob/f343d2c076542f8a770e3c32cb735726278b640e/osv/malicious/npm/briarford-calcite/MAL-0000-amazon-inspector-95f72c54db5d2695.json
 briarford-calcite	1.0.0	MAL-2026-21967	https://osv.dev/vulnerability/MAL-2026-21967
 bric-gis	*	MAL-2025-16162	https://osv.dev/vulnerability/MAL-2025-16162
 brick-browser	*	MAL-2025-16163	https://osv.dev/vulnerability/MAL-2025-16163
@@ -58853,7 +58851,6 @@ copilot-web-widgets	*	MAL-2024-8094	https://osv.dev/vulnerability/MAL-2024-8094
 copilotstudio-console	*	MAL-2025-43892	https://osv.dev/vulnerability/MAL-2025-43892
 copland	*	MAL-2025-17540	https://osv.dev/vulnerability/MAL-2025-17540
 copperflame	*	MAL-2025-47109	https://osv.dev/vulnerability/MAL-2025-47109
-copperwick-jade	1.0.0	MAL-0000-amazon-inspector-91cae1ed58c90fcb	https://github.com/ossf/malicious-packages/blob/f343d2c076542f8a770e3c32cb735726278b640e/osv/malicious/npm/copperwick-jade/MAL-0000-amazon-inspector-91cae1ed58c90fcb.json
 copperwick-jade	1.0.0	MAL-2026-21970	https://osv.dev/vulnerability/MAL-2026-21970
 copressio	*	MAL-2022-2185	https://osv.dev/vulnerability/MAL-2022-2185
 copy-package-contents	*	MAL-2025-4736	https://osv.dev/vulnerability/MAL-2025-4736
@@ -85324,7 +85321,6 @@ fern_xo47y_eym2e_quasar	*	MAL-2025-20404	https://osv.dev/vulnerability/MAL-2025-
 fernandabarros	*	MAL-2025-171218	https://osv.dev/vulnerability/MAL-2025-171218
 fernando	*	MAL-2025-20405	https://osv.dev/vulnerability/MAL-2025-20405
 fernmere-quartz	1.0.0	MAL-2026-21972	https://osv.dev/vulnerability/MAL-2026-21972
-fernwick-opal	1.0.0	MAL-0000-amazon-inspector-b21edd93941e9b63	https://github.com/ossf/malicious-packages/blob/f343d2c076542f8a770e3c32cb735726278b640e/osv/malicious/npm/fernwick-opal/MAL-0000-amazon-inspector-b21edd93941e9b63.json
 fernwick-opal	1.0.0	MAL-2026-21973	https://osv.dev/vulnerability/MAL-2026-21973
 ferris-design-tokens	*	MAL-2022-3009	https://osv.dev/vulnerability/MAL-2022-3009
 ferry-cherry-83vm	*	MAL-2025-20406	https://osv.dev/vulnerability/MAL-2025-20406
@@ -99814,7 +99810,6 @@ hawkingradiation-promise-exec-greatfilter	*	MAL-2025-22294	https://osv.dev/vulne
 hawkingradiation-sadr-buffer-heliophysics	*	MAL-2025-187297	https://osv.dev/vulnerability/MAL-2025-187297
 hawkingradiation-volcanology-npm-delphinus	*	MAL-2025-187298	https://osv.dev/vulnerability/MAL-2025-187298
 hawkingradiation-xenobiology-prettier-stylelint-buffer	*	MAL-2025-187299	https://osv.dev/vulnerability/MAL-2025-187299
-hawthornbank-beryl	1.0.0	MAL-0000-amazon-inspector-c68c350227c00b40	https://github.com/ossf/malicious-packages/blob/f343d2c076542f8a770e3c32cb735726278b640e/osv/malicious/npm/hawthornbank-beryl/MAL-0000-amazon-inspector-c68c350227c00b40.json
 hawthornbank-beryl	1.0.0	MAL-2026-21975	https://osv.dev/vulnerability/MAL-2026-21975
 haxewumbo	*	MAL-2025-22295	https://osv.dev/vulnerability/MAL-2025-22295
 hayalevi	*	MAL-2025-22296	https://osv.dev/vulnerability/MAL-2025-22296
@@ -99977,7 +99972,6 @@ heather_8n2kz_dg94m_cascade	*	MAL-2025-22334	https://osv.dev/vulnerability/MAL-2
 heather_9km8u_9mvz3_jigsaw	*	MAL-2025-22335	https://osv.dev/vulnerability/MAL-2025-22335
 heather_bq7g3_nf4xz_raven	*	MAL-2025-22336	https://osv.dev/vulnerability/MAL-2025-22336
 heather_vhnao_2gvsk_paradise	*	MAL-2025-22337	https://osv.dev/vulnerability/MAL-2025-22337
-heathford-zircon	1.0.0	MAL-0000-amazon-inspector-514f39de7b4022d7	https://github.com/ossf/malicious-packages/blob/f343d2c076542f8a770e3c32cb735726278b640e/osv/malicious/npm/heathford-zircon/MAL-0000-amazon-inspector-514f39de7b4022d7.json
 heathford-zircon	1.0.0	MAL-2026-21977	https://osv.dev/vulnerability/MAL-2026-21977
 heatwallet	10.1.1	MAL-2024-89	https://osv.dev/vulnerability/MAL-2024-89
 heaveho	*	MAL-2025-4088	https://osv.dev/vulnerability/MAL-2025-4088
@@ -136377,7 +136371,6 @@ meadow_n7um9_a6yxq_echo	*	MAL-2025-26117	https://osv.dev/vulnerability/MAL-2025-
 meadow_nd8bq_yvmd3_sanctuary	*	MAL-2025-26118	https://osv.dev/vulnerability/MAL-2025-26118
 meadow_zq3gv_gnid7_zodiac	*	MAL-2025-26119	https://osv.dev/vulnerability/MAL-2025-26119
 meadowlark_jade-51	*	MAL-2025-98136	https://osv.dev/vulnerability/MAL-2025-98136
-meadowquay-flint	1.0.0	MAL-0000-amazon-inspector-7767656cb3430383	https://github.com/ossf/malicious-packages/blob/f343d2c076542f8a770e3c32cb735726278b640e/osv/malicious/npm/meadowquay-flint/MAL-0000-amazon-inspector-7767656cb3430383.json
 meadowquay-flint	1.0.0	MAL-2026-21983	https://osv.dev/vulnerability/MAL-2026-21983
 mealingua	*	MAL-2025-26120	https://osv.dev/vulnerability/MAL-2025-26120
 mean-indigo-ocelot	*	MAL-2025-69333	https://osv.dev/vulnerability/MAL-2025-69333
@@ -195569,7 +195562,6 @@ stocatto	*	MAL-2025-33991	https://osv.dev/vulnerability/MAL-2025-33991
 stockwatcher	*	MAL-2025-33992	https://osv.dev/vulnerability/MAL-2025-33992
 stolbovsaseeminglyinnocentpackage5	>=0.30.1	MAL-2025-47411	https://osv.dev/vulnerability/MAL-2025-47411
 stolid	*	MAL-2025-33993	https://osv.dev/vulnerability/MAL-2025-33993
-stonebrook-amber	1.0.0	MAL-0000-amazon-inspector-bc1594c4d5c578fe	https://github.com/ossf/malicious-packages/blob/f343d2c076542f8a770e3c32cb735726278b640e/osv/malicious/npm/stonebrook-amber/MAL-0000-amazon-inspector-bc1594c4d5c578fe.json
 stonebrook-amber	1.0.0	MAL-2026-21992	https://osv.dev/vulnerability/MAL-2026-21992
 stoor	2.3.2	MAL-2025-191014	https://osv.dev/vulnerability/MAL-2025-191014
 stop-aldebaran-sedna-luna	*	MAL-2025-148285	https://osv.dev/vulnerability/MAL-2025-148285

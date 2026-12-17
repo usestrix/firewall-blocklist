@@ -5777,7 +5777,6 @@ httpx-advanced	0.1.0	MAL-2024-5234	https://osv.dev/vulnerability/MAL-2024-5234
 httpx-advanced2	0.1.0	MAL-2024-5235	https://osv.dev/vulnerability/MAL-2024-5235
 httpx-advanced3	0.1.0	MAL-2024-5236	https://osv.dev/vulnerability/MAL-2024-5236
 httpx-client	0.0.1	MAL-2025-3448	https://osv.dev/vulnerability/MAL-2025-3448
-httpx-retry-kit	1.6.0	MAL-0000-amazon-inspector-6a0c63aa851759a2	https://github.com/ossf/malicious-packages/blob/f343d2c076542f8a770e3c32cb735726278b640e/osv/malicious/pypi/httpx-retry-kit/MAL-0000-amazon-inspector-6a0c63aa851759a2.json
 httpx-retry-kit	1.6.0	MAL-2026-21951	https://osv.dev/vulnerability/MAL-2026-21951
 httpx-utils	1.0.2	MAL-2026-3216	https://osv.dev/vulnerability/MAL-2026-3216
 httpxboost	1.0	MAL-2024-5237	https://osv.dev/vulnerability/MAL-2024-5237
@@ -9669,7 +9668,6 @@ popyquests	0.0.1	MAL-2024-5560	https://osv.dev/vulnerability/MAL-2024-5560
 porgressbar2	*	MAL-2023-1954	https://osv.dev/vulnerability/MAL-2023-1954
 pormpt-toolkit	*	MAL-2023-1955	https://osv.dev/vulnerability/MAL-2023-1955
 port-thread	1.0	MAL-2026-21929	https://osv.dev/vulnerability/MAL-2026-21929
-port-thread	1.1	MAL-0000-amazon-inspector-b0461dfb87acfb35	https://github.com/ossf/malicious-packages/blob/f343d2c076542f8a770e3c32cb735726278b640e/osv/malicious/pypi/port-thread/MAL-0000-amazon-inspector-b0461dfb87acfb35.json
 port-thread	1.1	MAL-0000-ciphero-port-thread	https://github.com/ossf/malicious-packages/pull/1966
 port-thread	1.1	MAL-2026-21929	https://osv.dev/vulnerability/MAL-2026-21929
 portrait-mode-video	99.6	MAL-2024-10837	https://osv.dev/vulnerability/MAL-2024-10837
@@ -12548,7 +12546,6 @@ request-get	0.0.1	MAL-2024-5883	https://osv.dev/vulnerability/MAL-2024-5883
 request-http	0.0.1	MAL-2024-5884	https://osv.dev/vulnerability/MAL-2024-5884
 request-httpx-4	0.0.1	MAL-2026-1001	https://osv.dev/vulnerability/MAL-2026-1001
 request-httpx-9	0.0.1	MAL-2026-1004	https://osv.dev/vulnerability/MAL-2026-1004
-request-id-logging	1.6.0	MAL-0000-amazon-inspector-9e152ecba4b92a85	https://github.com/ossf/malicious-packages/blob/f343d2c076542f8a770e3c32cb735726278b640e/osv/malicious/pypi/request-id-logging/MAL-0000-amazon-inspector-9e152ecba4b92a85.json
 request-id-logging	1.6.0	MAL-2026-21952	https://osv.dev/vulnerability/MAL-2026-21952
 request-plus	2.31.0	MAL-2024-5885	https://osv.dev/vulnerability/MAL-2024-5885
 request-toolbelt	*	MAL-2023-2156	https://osv.dev/vulnerability/MAL-2023-2156
@@ -16681,7 +16678,6 @@ ttat-api	1.0.5	MAL-2024-12366	https://osv.dev/vulnerability/MAL-2024-12366
 ttat-api-test	0.1.0	MAL-2024-12367	https://osv.dev/vulnerability/MAL-2024-12367
 ttat-api-test	0.2.0	MAL-2024-12367	https://osv.dev/vulnerability/MAL-2024-12367
 ttkcalendar	*	MAL-2023-2339	https://osv.dev/vulnerability/MAL-2023-2339
-ttl-cache-py	1.6.0	MAL-0000-amazon-inspector-83191ed09c5df4cf	https://github.com/ossf/malicious-packages/blob/f343d2c076542f8a770e3c32cb735726278b640e/osv/malicious/pypi/ttl-cache-py/MAL-0000-amazon-inspector-83191ed09c5df4cf.json
 ttl-cache-py	1.6.0	MAL-2026-21953	https://osv.dev/vulnerability/MAL-2026-21953
 ttlo	1.0.0	MAL-2024-6172	https://osv.dev/vulnerability/MAL-2024-6172
 ttlo	1.0.1	MAL-2024-6172	https://osv.dev/vulnerability/MAL-2024-6172
