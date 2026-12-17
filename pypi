@@ -11373,7 +11373,6 @@ pyhrev101	0.0.7	MAL-0000-first-seen-pyhrev101	https://github.com/ossf/malicious-
 pyhrev101	0.0.7	MAL-2026-21933	https://osv.dev/vulnerability/MAL-2026-21933
 pyhrev101	0.0.8	MAL-0000-ciphero-pyhrev101	https://github.com/ossf/malicious-packages/pull/1972
 pyhrev101	0.0.8	MAL-2026-21933	https://osv.dev/vulnerability/MAL-2026-21933
-pyhrev102	0.0.1	MAL-0000-amazon-inspector-65c534f337cf2591	https://github.com/ossf/malicious-packages/blob/b9be2f8612106e93098041b8ab4e9b5a79bbdf42/osv/malicious/pypi/pyhrev102/MAL-0000-amazon-inspector-65c534f337cf2591.json
 pyhrev102	0.0.1	MAL-0000-ciphero-pyhrev102	https://github.com/ossf/malicious-packages/pull/1971
 pyhrev102	0.0.1	MAL-2026-21943	https://osv.dev/vulnerability/MAL-2026-21943
 pyhrev99	0.0.1	MAL-0000-first-seen-pyhrev99	https://github.com/ossf/malicious-packages/pull/1968
