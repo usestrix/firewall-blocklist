@@ -44779,7 +44779,7 @@ bootstrap4	*	MAL-2025-15992	https://osv.dev/vulnerability/MAL-2025-15992
 bootstrap_dev_scratch	*	MAL-2025-2653	https://osv.dev/vulnerability/MAL-2025-2653
 bootstrapcloud	*	MAL-2024-7701	https://osv.dev/vulnerability/MAL-2024-7701
 bootstrapper-solara	1.0.0	MAL-2025-810	https://osv.dev/vulnerability/MAL-2025-810
-bootstrapper-takata	2.55.55	MAL-0000-protet-bootstrapper-takata	https://github.com/ossf/malicious-packages/pull/1964
+bootstrapper-takata	2.55.55	MAL-0000-protet-bootstrapper-takata	https://github.com/ossf/malicious-packages/blob/71d6a541e8e071ab54ea6673f614d72b783157d1/osv/malicious/npm/bootstrapper-takata/MAL-0000-protet-bootstrapper-takata.json
 bootstrapper-takata	2.55.55	MAL-2026-21930	https://osv.dev/vulnerability/MAL-2026-21930
 borealis-dagda-impulse-pm2	*	MAL-2025-185894	https://osv.dev/vulnerability/MAL-2025-185894
 borealis-hercules-ora-lyra	*	MAL-2025-185895	https://osv.dev/vulnerability/MAL-2025-185895
