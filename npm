@@ -29951,9 +29951,9 @@ aldebaran-stratigraphy-canopus-module	*	MAL-2025-185423	https://osv.dev/vulnerab
 aldebaran-thuban-gacrux-apex	*	MAL-2025-185424	https://osv.dev/vulnerability/MAL-2025-185424
 aldebaran-zenobia-package-blaze	*	MAL-2025-139287	https://osv.dev/vulnerability/MAL-2025-139287
 alder_morrgan	*	MAL-2026-6742	https://osv.dev/vulnerability/MAL-2026-6742
-alderfen-opal	1.0.0	MAL-0000-alderfen-opal	https://github.com/ossf/malicious-packages/pull/1967
-alderfen-opal	1.0.1	MAL-0000-alderfen-opal	https://github.com/ossf/malicious-packages/pull/1967
-alderquay-mist	1.0.0	MAL-0000-alderquay-mist	https://github.com/ossf/malicious-packages/pull/1967
+alderfen-opal	1.0.0	MAL-0000-alderfen-opal	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/alderfen-opal/MAL-0000-alderfen-opal.json
+alderfen-opal	1.0.1	MAL-0000-alderfen-opal	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/alderfen-opal/MAL-0000-alderfen-opal.json
+alderquay-mist	1.0.0	MAL-0000-alderquay-mist	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/alderquay-mist/MAL-0000-alderquay-mist.json
 aldi02-baileys	*	MAL-2026-17931	https://osv.dev/vulnerability/MAL-2026-17931
 aldipratama	*	MAL-2025-170780	https://osv.dev/vulnerability/MAL-2025-170780
 aldiputra	*	MAL-2025-170781	https://osv.dev/vulnerability/MAL-2025-170781
@@ -35743,7 +35743,7 @@ ashjustmeteai	*	MAL-2025-185573	https://osv.dev/vulnerability/MAL-2025-185573
 ashok-angular2-login	*	MAL-2025-14902	https://osv.dev/vulnerability/MAL-2025-14902
 ashore	*	MAL-2025-14903	https://osv.dev/vulnerability/MAL-2025-14903
 ashrafnadir	*	MAL-2025-170923	https://osv.dev/vulnerability/MAL-2025-170923
-ashvale-garnet	1.0.0	MAL-0000-ashvale-garnet	https://github.com/ossf/malicious-packages/pull/1967
+ashvale-garnet	1.0.0	MAL-0000-ashvale-garnet	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/ashvale-garnet/MAL-0000-ashvale-garnet.json
 asianhallinta-secret	*	MAL-2025-14904	https://osv.dev/vulnerability/MAL-2025-14904
 asign-user-front-end	*	MAL-2025-14905	https://osv.dev/vulnerability/MAL-2025-14905
 asinc	*	MAL-2025-14906	https://osv.dev/vulnerability/MAL-2025-14906
@@ -37677,7 +37677,7 @@ avatar2-full-april-2023-movie-gregerz	*	MAL-2025-43551	https://osv.dev/vulnerabi
 avatar2-watch-now-online-2023-edldz	*	MAL-2025-43552	https://osv.dev/vulnerability/MAL-2025-43552
 avax-js-cli-tools	*	MAL-2022-1184	https://osv.dev/vulnerability/MAL-2022-1184
 avddeploy	*	MAL-2022-1185	https://osv.dev/vulnerability/MAL-2022-1185
-avelmori	1.0.0	MAL-0000-avelmori	https://github.com/ossf/malicious-packages/pull/1967
+avelmori	1.0.0	MAL-0000-avelmori	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/avelmori/MAL-0000-avelmori.json
 aven_shared	*	MAL-2026-11243	https://osv.dev/vulnerability/MAL-2026-11243
 aven_types	*	MAL-2026-2972	https://osv.dev/vulnerability/MAL-2026-2972
 avengers_2_age_of_ultron_in_hindi_movie_new__fd	*	MAL-2026-21205	https://osv.dev/vulnerability/MAL-2026-21205
@@ -43418,8 +43418,8 @@ birch-d7hn0-cnz4d-crescent-project	*	MAL-2025-15725	https://osv.dev/vulnerabilit
 birch-tpexd-6b3ff-zen-project	*	MAL-2025-15726	https://osv.dev/vulnerability/MAL-2025-15726
 birch-uwob1-e1x97-jungle-project	*	MAL-2025-15727	https://osv.dev/vulnerability/MAL-2025-15727
 birch-wj0fs-sfsp2-juniper-project	*	MAL-2025-15728	https://osv.dev/vulnerability/MAL-2025-15728
-birchmere-agate	1.0.0	MAL-0000-birchmere-agate	https://github.com/ossf/malicious-packages/pull/1967
-birchmere-dune	1.0.0	MAL-0000-birchmere-dune	https://github.com/ossf/malicious-packages/pull/1967
+birchmere-agate	1.0.0	MAL-0000-birchmere-agate	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/birchmere-agate/MAL-0000-birchmere-agate.json
+birchmere-dune	1.0.0	MAL-0000-birchmere-dune	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/birchmere-dune/MAL-0000-birchmere-dune.json
 bird-clean-sky-request	*	MAL-2025-48241	https://osv.dev/vulnerability/MAL-2025-48241
 bird-uuap	*	MAL-2025-15729	https://osv.dev/vulnerability/MAL-2025-15729
 birdperson	*	MAL-2025-15730	https://osv.dev/vulnerability/MAL-2025-15730
@@ -45115,7 +45115,7 @@ br2s-ui-common-utils-02	*	MAL-2025-4064	https://osv.dev/vulnerability/MAL-2025-4
 br2s-ui-componentlibrary_r2	*	MAL-2025-191481	https://osv.dev/vulnerability/MAL-2025-191481
 br45	*	MAL-2025-16063	https://osv.dev/vulnerability/MAL-2025-16063
 braccesca	*	MAL-2025-16064	https://osv.dev/vulnerability/MAL-2025-16064
-brackenford-opal	1.0.0	MAL-0000-brackenford-opal	https://github.com/ossf/malicious-packages/pull/1967
+brackenford-opal	1.0.0	MAL-0000-brackenford-opal	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/brackenford-opal/MAL-0000-brackenford-opal.json
 bradcruze	*	MAL-2025-41949	https://osv.dev/vulnerability/MAL-2025-41949
 bradp-shishang-shengjing	*	MAL-2025-43654	https://osv.dev/vulnerability/MAL-2025-43654
 braincrow	*	MAL-2025-16065	https://osv.dev/vulnerability/MAL-2025-16065
@@ -45402,7 +45402,7 @@ brfsddd	0.0.1	MAL-2025-47115	https://osv.dev/vulnerability/MAL-2025-47115
 brfsddd	0.0.2	MAL-2025-47115	https://osv.dev/vulnerability/MAL-2025-47115
 brgzjy-devapptea	*	MAL-2025-100096	https://osv.dev/vulnerability/MAL-2025-100096
 briantreehttp	*	MAL-2026-3639	https://osv.dev/vulnerability/MAL-2026-3639
-briarford-calcite	1.0.0	MAL-0000-briarford-calcite	https://github.com/ossf/malicious-packages/pull/1967
+briarford-calcite	1.0.0	MAL-0000-briarford-calcite	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/briarford-calcite/MAL-0000-briarford-calcite.json
 bric-gis	*	MAL-2025-16162	https://osv.dev/vulnerability/MAL-2025-16162
 brick-browser	*	MAL-2025-16163	https://osv.dev/vulnerability/MAL-2025-16163
 brick-browserify-plugin	*	MAL-2025-16164	https://osv.dev/vulnerability/MAL-2025-16164
@@ -50035,8 +50035,8 @@ cecscope	*	MAL-2025-16700	https://osv.dev/vulnerability/MAL-2025-16700
 cedar-lumen-web	1.0.0	MAL-2026-21936	https://osv.dev/vulnerability/MAL-2026-21936
 cedar-lumen-web	1.0.1	MAL-2026-21936	https://osv.dev/vulnerability/MAL-2026-21936
 cedar-snippet	*	MAL-2024-1394	https://osv.dev/vulnerability/MAL-2024-1394
-cedarbrook-jasper	1.0.0	MAL-0000-cedarbrook-jasper	https://github.com/ossf/malicious-packages/pull/1967
-cedarwyn-stone	1.0.0	MAL-0000-cedarwyn-stone	https://github.com/ossf/malicious-packages/pull/1967
+cedarbrook-jasper	1.0.0	MAL-0000-cedarbrook-jasper	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/cedarbrook-jasper/MAL-0000-cedarbrook-jasper.json
+cedarwyn-stone	1.0.0	MAL-0000-cedarwyn-stone	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/cedarwyn-stone/MAL-0000-cedarwyn-stone.json
 cedric-soluble-pot	*	MAL-2025-100299	https://osv.dev/vulnerability/MAL-2025-100299
 cedric-tea-archive	*	MAL-2025-100300	https://osv.dev/vulnerability/MAL-2025-100300
 cedrus-example-loader	*	MAL-2025-16701	https://osv.dev/vulnerability/MAL-2025-16701
@@ -58784,7 +58784,7 @@ copilot-web-widgets	*	MAL-2024-8094	https://osv.dev/vulnerability/MAL-2024-8094
 copilotstudio-console	*	MAL-2025-43892	https://osv.dev/vulnerability/MAL-2025-43892
 copland	*	MAL-2025-17540	https://osv.dev/vulnerability/MAL-2025-17540
 copperflame	*	MAL-2025-47109	https://osv.dev/vulnerability/MAL-2025-47109
-copperwick-jade	1.0.0	MAL-0000-copperwick-jade	https://github.com/ossf/malicious-packages/pull/1967
+copperwick-jade	1.0.0	MAL-0000-copperwick-jade	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/copperwick-jade/MAL-0000-copperwick-jade.json
 copressio	*	MAL-2022-2185	https://osv.dev/vulnerability/MAL-2022-2185
 copy-package-contents	*	MAL-2025-4736	https://osv.dev/vulnerability/MAL-2025-4736
 copyboard	*	MAL-2025-17541	https://osv.dev/vulnerability/MAL-2025-17541
@@ -75614,7 +75614,7 @@ elm-combine	*	MAL-2022-2704	https://osv.dev/vulnerability/MAL-2022-2704
 elm-lang	*	MAL-2022-2705	https://osv.dev/vulnerability/MAL-2022-2705
 elm-lang-core	*	MAL-2025-2667	https://osv.dev/vulnerability/MAL-2025-2667
 elm-lang-http	*	MAL-2025-2668	https://osv.dev/vulnerability/MAL-2025-2668
-elmstead-beryl	1.0.0	MAL-0000-elmstead-beryl	https://github.com/ossf/malicious-packages/pull/1967
+elmstead-beryl	1.0.0	MAL-0000-elmstead-beryl	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/elmstead-beryl/MAL-0000-elmstead-beryl.json
 eloectron	*	MAL-2025-19536	https://osv.dev/vulnerability/MAL-2025-19536
 elohmrowblah	*	MAL-2025-19537	https://osv.dev/vulnerability/MAL-2025-19537
 elpaso	*	MAL-2026-20230	https://osv.dev/vulnerability/MAL-2026-20230
@@ -85253,8 +85253,8 @@ fern_scbyx_dxdqu_echo	*	MAL-2025-20403	https://osv.dev/vulnerability/MAL-2025-20
 fern_xo47y_eym2e_quasar	*	MAL-2025-20404	https://osv.dev/vulnerability/MAL-2025-20404
 fernandabarros	*	MAL-2025-171218	https://osv.dev/vulnerability/MAL-2025-171218
 fernando	*	MAL-2025-20405	https://osv.dev/vulnerability/MAL-2025-20405
-fernmere-quartz	1.0.0	MAL-0000-fernmere-quartz	https://github.com/ossf/malicious-packages/pull/1967
-fernwick-opal	1.0.0	MAL-0000-fernwick-opal	https://github.com/ossf/malicious-packages/pull/1967
+fernmere-quartz	1.0.0	MAL-0000-fernmere-quartz	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/fernmere-quartz/MAL-0000-fernmere-quartz.json
+fernwick-opal	1.0.0	MAL-0000-fernwick-opal	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/fernwick-opal/MAL-0000-fernwick-opal.json
 ferris-design-tokens	*	MAL-2022-3009	https://osv.dev/vulnerability/MAL-2022-3009
 ferry-cherry-83vm	*	MAL-2025-20406	https://osv.dev/vulnerability/MAL-2025-20406
 ferry-hotel-qo0e	*	MAL-2025-20407	https://osv.dev/vulnerability/MAL-2025-20407
@@ -88371,7 +88371,7 @@ fox-yucca-xkc015-project	*	MAL-2025-20843	https://osv.dev/vulnerability/MAL-2025
 fox-zebra-lqc707-project	*	MAL-2025-20844	https://osv.dev/vulnerability/MAL-2025-20844
 fox_scarlet-66	*	MAL-2025-97830	https://osv.dev/vulnerability/MAL-2025-97830
 foxgame	*	MAL-2025-20845	https://osv.dev/vulnerability/MAL-2025-20845
-foxmere-alabaster	1.0.0	MAL-0000-foxmere-alabaster	https://github.com/ossf/malicious-packages/pull/1967
+foxmere-alabaster	1.0.0	MAL-0000-foxmere-alabaster	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/foxmere-alabaster/MAL-0000-foxmere-alabaster.json
 foxnest	*	MAL-2025-20846	https://osv.dev/vulnerability/MAL-2025-20846
 foxtrot-0kn-project	*	MAL-2025-20847	https://osv.dev/vulnerability/MAL-2025-20847
 foxtrot-2iz-project	*	MAL-2025-20848	https://osv.dev/vulnerability/MAL-2025-20848
@@ -99743,7 +99743,7 @@ hawkingradiation-promise-exec-greatfilter	*	MAL-2025-22294	https://osv.dev/vulne
 hawkingradiation-sadr-buffer-heliophysics	*	MAL-2025-187297	https://osv.dev/vulnerability/MAL-2025-187297
 hawkingradiation-volcanology-npm-delphinus	*	MAL-2025-187298	https://osv.dev/vulnerability/MAL-2025-187298
 hawkingradiation-xenobiology-prettier-stylelint-buffer	*	MAL-2025-187299	https://osv.dev/vulnerability/MAL-2025-187299
-hawthornbank-beryl	1.0.0	MAL-0000-hawthornbank-beryl	https://github.com/ossf/malicious-packages/pull/1967
+hawthornbank-beryl	1.0.0	MAL-0000-hawthornbank-beryl	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/hawthornbank-beryl/MAL-0000-hawthornbank-beryl.json
 haxewumbo	*	MAL-2025-22295	https://osv.dev/vulnerability/MAL-2025-22295
 hayalevi	*	MAL-2025-22296	https://osv.dev/vulnerability/MAL-2025-22296
 haydraxbaileys	1.0.0	MAL-2026-21128	https://osv.dev/vulnerability/MAL-2026-21128
@@ -99757,7 +99757,7 @@ hazel-redshift-60dx	*	MAL-2025-22302	https://osv.dev/vulnerability/MAL-2025-2230
 hazel-vinegar-mx3y	*	MAL-2025-22303	https://osv.dev/vulnerability/MAL-2025-22303
 hazel-whiskey-l2ig	*	MAL-2025-22304	https://osv.dev/vulnerability/MAL-2025-22304
 hazel-windmill-tyeg	*	MAL-2025-22305	https://osv.dev/vulnerability/MAL-2025-22305
-hazelreach-slate	1.0.0	MAL-0000-hazelreach-slate	https://github.com/ossf/malicious-packages/pull/1967
+hazelreach-slate	1.0.0	MAL-0000-hazelreach-slate	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/hazelreach-slate/MAL-0000-hazelreach-slate.json
 hazmat-cfr	1.0.0	MAL-2026-11465	https://osv.dev/vulnerability/MAL-2026-11465
 hb-analytics-js-sdk	*	MAL-2022-3570	https://osv.dev/vulnerability/MAL-2022-3570
 hb-otc	*	MAL-2025-44548	https://osv.dev/vulnerability/MAL-2025-44548
@@ -99905,7 +99905,7 @@ heather_8n2kz_dg94m_cascade	*	MAL-2025-22334	https://osv.dev/vulnerability/MAL-2
 heather_9km8u_9mvz3_jigsaw	*	MAL-2025-22335	https://osv.dev/vulnerability/MAL-2025-22335
 heather_bq7g3_nf4xz_raven	*	MAL-2025-22336	https://osv.dev/vulnerability/MAL-2025-22336
 heather_vhnao_2gvsk_paradise	*	MAL-2025-22337	https://osv.dev/vulnerability/MAL-2025-22337
-heathford-zircon	1.0.0	MAL-0000-heathford-zircon	https://github.com/ossf/malicious-packages/pull/1967
+heathford-zircon	1.0.0	MAL-0000-heathford-zircon	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/heathford-zircon/MAL-0000-heathford-zircon.json
 heatwallet	10.1.1	MAL-2024-89	https://osv.dev/vulnerability/MAL-2024-89
 heaveho	*	MAL-2025-4088	https://osv.dev/vulnerability/MAL-2025-4088
 heavy-amaranth-vicuna	*	MAL-2025-68655	https://osv.dev/vulnerability/MAL-2025-68655
@@ -111446,7 +111446,7 @@ ivy_mrbx5_tv2ls_yarn	*	MAL-2025-44725	https://osv.dev/vulnerability/MAL-2025-447
 ivy_msxbq_uy1fu_willow	*	MAL-2025-23503	https://osv.dev/vulnerability/MAL-2025-23503
 ivy_ogoro_8cq5s_glacier	*	MAL-2025-23504	https://osv.dev/vulnerability/MAL-2025-23504
 ivycrm	*	MAL-2025-23505	https://osv.dev/vulnerability/MAL-2025-23505
-ivydale-citrine	1.0.0	MAL-0000-ivydale-citrine	https://github.com/ossf/malicious-packages/pull/1967
+ivydale-citrine	1.0.0	MAL-0000-ivydale-citrine	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/ivydale-citrine/MAL-0000-ivydale-citrine.json
 ivyedge	*	MAL-2025-23506	https://osv.dev/vulnerability/MAL-2025-23506
 ivyplug	*	MAL-2025-23507	https://osv.dev/vulnerability/MAL-2025-23507
 ivzlid	*	MAL-2026-18017	https://osv.dev/vulnerability/MAL-2026-18017
@@ -123892,7 +123892,7 @@ larch-kapok-ty92	*	MAL-2025-24956	https://osv.dev/vulnerability/MAL-2025-24956
 larch-lettuce-er6h	*	MAL-2025-24957	https://osv.dev/vulnerability/MAL-2025-24957
 larch-lettuce-pgsj	*	MAL-2025-24958	https://osv.dev/vulnerability/MAL-2025-24958
 larch-yew-oj7m	*	MAL-2025-24959	https://osv.dev/vulnerability/MAL-2025-24959
-larchwick-jasper	1.0.0	MAL-0000-larchwick-jasper	https://github.com/ossf/malicious-packages/pull/1967
+larchwick-jasper	1.0.0	MAL-0000-larchwick-jasper	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/larchwick-jasper/MAL-0000-larchwick-jasper.json
 lard-o-matic	*	MAL-2025-5305	https://osv.dev/vulnerability/MAL-2025-5305
 laredoute	>=0.1.55	MAL-2025-5815	https://osv.dev/vulnerability/MAL-2025-5815
 large-azure-badger	*	MAL-2025-69060	https://osv.dev/vulnerability/MAL-2025-69060
@@ -130032,7 +130032,7 @@ lululemon-b2b-utils	*	MAL-2025-190580	https://osv.dev/vulnerability/MAL-2025-190
 luma-glow-db	*	MAL-2025-47487	https://osv.dev/vulnerability/MAL-2025-47487
 lumen-pages-community	9.9.9	MAL-2026-14356	https://osv.dev/vulnerability/MAL-2026-14356
 lumener	11.63.70	MAL-2024-9697	https://osv.dev/vulnerability/MAL-2024-9697
-lumeravi	1.0.0	MAL-0000-lumeravi	https://github.com/ossf/malicious-packages/pull/1967
+lumeravi	1.0.0	MAL-0000-lumeravi	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/lumeravi/MAL-0000-lumeravi.json
 lumialda	*	MAL-2025-25656	https://osv.dev/vulnerability/MAL-2025-25656
 luminescence-accretion-thuban-public	*	MAL-2025-25657	https://osv.dev/vulnerability/MAL-2025-25657
 luminescence-achernar-promise-nuxtjs	*	MAL-2025-187872	https://osv.dev/vulnerability/MAL-2025-187872
@@ -134493,7 +134493,7 @@ maple_lh1uo_v3mem_utopia	*	MAL-2025-25923	https://osv.dev/vulnerability/MAL-2025
 maple_nm44l_w6j8t_keystone	*	MAL-2025-25924	https://osv.dev/vulnerability/MAL-2025-25924
 maple_tj2ef_oh6ln_illusion	*	MAL-2025-25925	https://osv.dev/vulnerability/MAL-2025-25925
 maple_zf3vh_qhayi_ivy	*	MAL-2025-25926	https://osv.dev/vulnerability/MAL-2025-25926
-mapleford-onyx	1.0.0	MAL-0000-mapleford-onyx	https://github.com/ossf/malicious-packages/pull/1967
+mapleford-onyx	1.0.0	MAL-0000-mapleford-onyx	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/mapleford-onyx/MAL-0000-mapleford-onyx.json
 maplesle16	19.1.2	MAL-2025-47687	https://osv.dev/vulnerability/MAL-2025-47687
 maplibre	*	MAL-2024-12000	https://osv.dev/vulnerability/MAL-2024-12000
 maplibre-gl-vue3	*	MAL-2026-6592	https://osv.dev/vulnerability/MAL-2026-6592
@@ -134773,7 +134773,7 @@ married_urial_z3n	*	MAL-2025-88315	https://osv.dev/vulnerability/MAL-2025-88315
 married_weasel-gooddev	*	MAL-2025-105628	https://osv.dev/vulnerability/MAL-2025-105628
 married_wolverine-toolteadev	*	MAL-2025-105629	https://osv.dev/vulnerability/MAL-2025-105629
 married_worm_z3n	*	MAL-2025-121768	https://osv.dev/vulnerability/MAL-2025-121768
-marshvale-lichen	1.0.0	MAL-0000-marshvale-lichen	https://github.com/ossf/malicious-packages/pull/1967
+marshvale-lichen	1.0.0	MAL-0000-marshvale-lichen	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/marshvale-lichen/MAL-0000-marshvale-lichen.json
 marstons	*	MAL-2025-25971	https://osv.dev/vulnerability/MAL-2025-25971
 martaio	*	MAL-2025-25972	https://osv.dev/vulnerability/MAL-2025-25972
 marten_orange-42	*	MAL-2025-98115	https://osv.dev/vulnerability/MAL-2025-98115
@@ -136288,7 +136288,7 @@ meadow_n7um9_a6yxq_echo	*	MAL-2025-26117	https://osv.dev/vulnerability/MAL-2025-
 meadow_nd8bq_yvmd3_sanctuary	*	MAL-2025-26118	https://osv.dev/vulnerability/MAL-2025-26118
 meadow_zq3gv_gnid7_zodiac	*	MAL-2025-26119	https://osv.dev/vulnerability/MAL-2025-26119
 meadowlark_jade-51	*	MAL-2025-98136	https://osv.dev/vulnerability/MAL-2025-98136
-meadowquay-flint	1.0.0	MAL-0000-meadowquay-flint	https://github.com/ossf/malicious-packages/pull/1967
+meadowquay-flint	1.0.0	MAL-0000-meadowquay-flint	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/meadowquay-flint/MAL-0000-meadowquay-flint.json
 mealingua	*	MAL-2025-26120	https://osv.dev/vulnerability/MAL-2025-26120
 mean-indigo-ocelot	*	MAL-2025-69333	https://osv.dev/vulnerability/MAL-2025-69333
 mean-lavender-louse	*	MAL-2025-69334	https://osv.dev/vulnerability/MAL-2025-69334
@@ -136874,7 +136874,7 @@ mephisto-worker-experience	*	MAL-2022-4557	https://osv.dev/vulnerability/MAL-202
 mepjow	*	MAL-2022-4558	https://osv.dev/vulnerability/MAL-2022-4558
 meraki-react-router	*	MAL-2024-9004	https://osv.dev/vulnerability/MAL-2024-9004
 merakigo	*	MAL-2022-4559	https://osv.dev/vulnerability/MAL-2022-4559
-meravilo	1.0.0	MAL-0000-meravilo	https://github.com/ossf/malicious-packages/pull/1967
+meravilo	1.0.0	MAL-0000-meravilo	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/meravilo/MAL-0000-meravilo.json
 meraz-project-tracker	*	MAL-2026-16161	https://osv.dev/vulnerability/MAL-2026-16161
 mercadolibre-prueba-front	55.3.11	MAL-2025-5292	https://osv.dev/vulnerability/MAL-2025-5292
 mercadolibre-prueba-front	55.3.56	MAL-2025-5292	https://osv.dev/vulnerability/MAL-2025-5292
@@ -146697,7 +146697,7 @@ nequi-aws-kms	0.1.6	MAL-2023-8227	https://osv.dev/vulnerability/MAL-2023-8227
 nequi-aws-sqs	0.3.0	MAL-2023-7957	https://osv.dev/vulnerability/MAL-2023-7957
 nequi-ci-utils	0.2.4	MAL-2023-1246	https://osv.dev/vulnerability/MAL-2023-1246
 nequi-utils	4.1.0	MAL-2024-2695	https://osv.dev/vulnerability/MAL-2024-2695
-neravelo	1.0.0	MAL-0000-neravelo	https://github.com/ossf/malicious-packages/pull/1967
+neravelo	1.0.0	MAL-0000-neravelo	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/neravelo/MAL-0000-neravelo.json
 nercomp	*	MAL-2025-27298	https://osv.dev/vulnerability/MAL-2025-27298
 nerd4node	*	MAL-2024-12008	https://osv.dev/vulnerability/MAL-2024-12008
 nerdzapi	*	MAL-2025-27299	https://osv.dev/vulnerability/MAL-2025-27299
@@ -151423,7 +151423,7 @@ nooble	*	MAL-2025-27721	https://osv.dev/vulnerability/MAL-2025-27721
 noon-contracts	*	MAL-2026-3420	https://osv.dev/vulnerability/MAL-2026-3420
 noopenpaint	*	MAL-2022-4917	https://osv.dev/vulnerability/MAL-2022-4917
 noor_ul_iman_tarjuma_quran_pdf_free_free__kv	*	MAL-2023-639	https://osv.dev/vulnerability/MAL-2023-639
-noraveli	1.0.0	MAL-0000-noraveli	https://github.com/ossf/malicious-packages/pull/1967
+noraveli	1.0.0	MAL-0000-noraveli	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/noraveli/MAL-0000-noraveli.json
 norbert_malik_circuitos_electronicos_pdf_2d	*	MAL-2023-640	https://osv.dev/vulnerability/MAL-2023-640
 nord-security-task	*	MAL-2025-606	https://osv.dev/vulnerability/MAL-2025-606
 nordic-dev	*	MAL-2024-10543	https://osv.dev/vulnerability/MAL-2024-10543
@@ -151535,7 +151535,7 @@ northern_tortoise_z3n	*	MAL-2025-128940	https://osv.dev/vulnerability/MAL-2025-1
 northern_weasel_z3n	*	MAL-2025-57858	https://osv.dev/vulnerability/MAL-2025-57858
 northpole	*	MAL-2025-27727	https://osv.dev/vulnerability/MAL-2025-27727
 northstar-sprite	*	MAL-2025-27728	https://osv.dev/vulnerability/MAL-2025-27728
-norvella-cove	1.0.0	MAL-0000-norvella-cove	https://github.com/ossf/malicious-packages/pull/1967
+norvella-cove	1.0.0	MAL-0000-norvella-cove	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/norvella-cove/MAL-0000-norvella-cove.json
 noseaixer	*	MAL-2022-4921	https://osv.dev/vulnerability/MAL-2022-4921
 noshellatall	*	MAL-2022-4922	https://osv.dev/vulnerability/MAL-2022-4922
 noshellatall2	*	MAL-2022-4923	https://osv.dev/vulnerability/MAL-2022-4923
@@ -182052,7 +182052,7 @@ routesmap	69.69.69	MAL-2024-9806	https://osv.dev/vulnerability/MAL-2024-9806
 routing-config	*	MAL-2025-4396	https://osv.dev/vulnerability/MAL-2025-4396
 routing-controls	*	MAL-2026-5635	https://osv.dev/vulnerability/MAL-2026-5635
 row5it	*	MAL-2025-32478	https://osv.dev/vulnerability/MAL-2025-32478
-rowanvale-mica	1.0.0	MAL-0000-rowanvale-mica	https://github.com/ossf/malicious-packages/pull/1967
+rowanvale-mica	1.0.0	MAL-0000-rowanvale-mica	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/rowanvale-mica/MAL-0000-rowanvale-mica.json
 rowling	*	MAL-2025-32479	https://osv.dev/vulnerability/MAL-2025-32479
 rowshow	*	MAL-2025-32480	https://osv.dev/vulnerability/MAL-2025-32480
 rox-browser-test	*	MAL-2025-32481	https://osv.dev/vulnerability/MAL-2025-32481
@@ -187259,7 +187259,7 @@ sellsy-kering-app	1.0.0	MAL-2024-3000	https://osv.dev/vulnerability/MAL-2024-300
 sellyourvault	*	MAL-2025-4402	https://osv.dev/vulnerability/MAL-2025-4402
 selparsecss-selector	*	MAL-2026-10687	https://osv.dev/vulnerability/MAL-2026-10687
 selper	*	MAL-2025-32926	https://osv.dev/vulnerability/MAL-2025-32926
-selvoro	1.0.0	MAL-0000-selvoro	https://github.com/ossf/malicious-packages/pull/1967
+selvoro	1.0.0	MAL-0000-selvoro	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/selvoro/MAL-0000-selvoro.json
 sema-ui-components	*	MAL-2025-32927	https://osv.dev/vulnerability/MAL-2025-32927
 semanaibm	*	MAL-2025-32928	https://osv.dev/vulnerability/MAL-2025-32928
 semanitco-i-react	*	MAL-2022-6007	https://osv.dev/vulnerability/MAL-2022-6007
@@ -192631,7 +192631,7 @@ solarscribe	*	MAL-2025-171887	https://osv.dev/vulnerability/MAL-2025-171887
 solarseer	*	MAL-2025-171888	https://osv.dev/vulnerability/MAL-2025-171888
 solarsentinel	*	MAL-2025-171889	https://osv.dev/vulnerability/MAL-2025-171889
 solarwatcher	*	MAL-2025-171890	https://osv.dev/vulnerability/MAL-2025-171890
-solaveni	1.0.0	MAL-0000-solaveni	https://github.com/ossf/malicious-packages/pull/1967
+solaveni	1.0.0	MAL-0000-solaveni	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/solaveni/MAL-0000-solaveni.json
 solc-0.4.13	*	MAL-2022-6206	https://osv.dev/vulnerability/MAL-2022-6206
 solc-0.6.8	*	MAL-2025-364	https://osv.dev/vulnerability/MAL-2025-364
 solc-0.7.6	*	MAL-2022-6207	https://osv.dev/vulnerability/MAL-2022-6207
@@ -193320,7 +193320,7 @@ sore_unicorn_z3n	*	MAL-2025-123336	https://osv.dev/vulnerability/MAL-2025-123336
 sore_zebra_z3n	*	MAL-2025-61319	https://osv.dev/vulnerability/MAL-2025-61319
 sorenson-webfonts	*	MAL-2026-5028	https://osv.dev/vulnerability/MAL-2026-5028
 sorrawit-dev-helper	1.0.0	MAL-2026-16344	https://osv.dev/vulnerability/MAL-2026-16344
-sorrelbank-quartz	1.0.0	MAL-0000-sorrelbank-quartz	https://github.com/ossf/malicious-packages/pull/1967
+sorrelbank-quartz	1.0.0	MAL-0000-sorrelbank-quartz	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/sorrelbank-quartz/MAL-0000-sorrelbank-quartz.json
 sorry-amethyst-chinchilla	*	MAL-2025-70725	https://osv.dev/vulnerability/MAL-2025-70725
 sorry-aquamarine-leopon	*	MAL-2025-70726	https://osv.dev/vulnerability/MAL-2025-70726
 sorry_buzzard_blue-38	*	MAL-2025-112331	https://osv.dev/vulnerability/MAL-2025-112331
@@ -195479,7 +195479,7 @@ stocatto	*	MAL-2025-33991	https://osv.dev/vulnerability/MAL-2025-33991
 stockwatcher	*	MAL-2025-33992	https://osv.dev/vulnerability/MAL-2025-33992
 stolbovsaseeminglyinnocentpackage5	>=0.30.1	MAL-2025-47411	https://osv.dev/vulnerability/MAL-2025-47411
 stolid	*	MAL-2025-33993	https://osv.dev/vulnerability/MAL-2025-33993
-stonebrook-amber	1.0.0	MAL-0000-stonebrook-amber	https://github.com/ossf/malicious-packages/pull/1967
+stonebrook-amber	1.0.0	MAL-0000-stonebrook-amber	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/stonebrook-amber/MAL-0000-stonebrook-amber.json
 stoor	2.3.2	MAL-2025-191014	https://osv.dev/vulnerability/MAL-2025-191014
 stop-aldebaran-sedna-luna	*	MAL-2025-148285	https://osv.dev/vulnerability/MAL-2025-148285
 stop-apex-singularity-nightmare	*	MAL-2025-189668	https://osv.dev/vulnerability/MAL-2025-189668
@@ -200864,7 +200864,7 @@ tautoak4-hello-world	1.0.0	MAL-2024-10818	https://osv.dev/vulnerability/MAL-2024
 tautoake4-hello-world	1.0.0	MAL-2024-10819	https://osv.dev/vulnerability/MAL-2024-10819
 tavern-ai-sdk	1.0.0	MAL-2026-20675	https://osv.dev/vulnerability/MAL-2026-20675
 tavily-module	1.0.1	MAL-2025-191432	https://osv.dev/vulnerability/MAL-2025-191432
-taviren	1.0.0	MAL-0000-taviren	https://github.com/ossf/malicious-packages/pull/1967
+taviren	1.0.0	MAL-0000-taviren	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/taviren/MAL-0000-taviren.json
 tavserver	*	MAL-2025-34581	https://osv.dev/vulnerability/MAL-2025-34581
 tax-return-breakup	5.3.52	MAL-2025-3418	https://osv.dev/vulnerability/MAL-2025-3418
 tax-return-breakup	5.3.53	MAL-2025-3418	https://osv.dev/vulnerability/MAL-2025-3418
@@ -220692,7 +220692,7 @@ veldora	*	MAL-2026-11018	https://osv.dev/vulnerability/MAL-2026-11018
 veli5631	*	MAL-2025-71426	https://osv.dev/vulnerability/MAL-2025-71426
 vell	*	MAL-2025-38192	https://osv.dev/vulnerability/MAL-2025-38192
 vellent	*	MAL-2025-38193	https://osv.dev/vulnerability/MAL-2025-38193
-velnori	1.0.0	MAL-0000-velnori	https://github.com/ossf/malicious-packages/pull/1967
+velnori	1.0.0	MAL-0000-velnori	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/velnori/MAL-0000-velnori.json
 velnoric-schema-weaver	*	MAL-2026-21146	https://osv.dev/vulnerability/MAL-2026-21146
 velo-docs	*	MAL-2022-6902	https://osv.dev/vulnerability/MAL-2022-6902
 velo-external-database-adapter	*	MAL-2023-933	https://osv.dev/vulnerability/MAL-2023-933
@@ -229349,7 +229349,7 @@ willow_7nzcr_0acws_raven	*	MAL-2025-39291	https://osv.dev/vulnerability/MAL-2025
 willow_b3rim_m6bdx_crown	*	MAL-2025-39292	https://osv.dev/vulnerability/MAL-2025-39292
 willow_bgxsq_nqq8i_iris	*	MAL-2025-39293	https://osv.dev/vulnerability/MAL-2025-39293
 willow_tu6zw_8c8c3_night	*	MAL-2025-39294	https://osv.dev/vulnerability/MAL-2025-39294
-willowmere-flint	1.0.0	MAL-0000-willowmere-flint	https://github.com/ossf/malicious-packages/pull/1967
+willowmere-flint	1.0.0	MAL-0000-willowmere-flint	https://github.com/ossf/malicious-packages/blob/33c69f3560774dd5eaf57fabdae35323f77b0b93/osv/malicious/npm/willowmere-flint/MAL-0000-willowmere-flint.json
 willowy-peach-earthworm	*	MAL-2025-71596	https://osv.dev/vulnerability/MAL-2025-71596
 willowy-tomato-mink	*	MAL-2025-71597	https://osv.dev/vulnerability/MAL-2025-71597
 willowy_aardwolf_z3n	*	MAL-2025-61642	https://osv.dev/vulnerability/MAL-2025-61642
