@@ -55659,9 +55659,8 @@ codeevent	*	MAL-2025-17251	https://osv.dev/vulnerability/MAL-2025-17251
 codefest-internal-dependency	*	MAL-2022-1971	https://osv.dev/vulnerability/MAL-2022-1971
 codefest-internal-package	*	MAL-2022-1972	https://osv.dev/vulnerability/MAL-2022-1972
 codegennativecomponent	*	MAL-2025-17252	https://osv.dev/vulnerability/MAL-2025-17252
-codegoblin-darwin-arm64	0.4.1	MAL-0000-ghsa-malware-c875fcbb7dd43eb4	https://github.com/ossf/malicious-packages/blob/bfa374ef4ba82b6e24e4efa64bea03ef4ba9834d/osv/malicious/npm/codegoblin-darwin-arm64/MAL-0000-ghsa-malware-c875fcbb7dd43eb4.json
 codegoblin-darwin-arm64	0.4.1	MAL-2026-21948	https://osv.dev/vulnerability/MAL-2026-21948
-codegoblin-darwin-arm64	0.4.2	MAL-0000-ghsa-malware-c875fcbb7dd43eb4	https://github.com/ossf/malicious-packages/blob/bfa374ef4ba82b6e24e4efa64bea03ef4ba9834d/osv/malicious/npm/codegoblin-darwin-arm64/MAL-0000-ghsa-malware-c875fcbb7dd43eb4.json
+codegoblin-darwin-arm64	0.4.2	MAL-2026-21948	https://osv.dev/vulnerability/MAL-2026-21948
 codegrid-js	*	MAL-2025-48488	https://osv.dev/vulnerability/MAL-2025-48488
 codemedo	*	MAL-2025-17253	https://osv.dev/vulnerability/MAL-2025-17253
 codemirror-5	*	MAL-2025-191557	https://osv.dev/vulnerability/MAL-2025-191557
