@@ -5777,7 +5777,7 @@ httpx-advanced	0.1.0	MAL-2024-5234	https://osv.dev/vulnerability/MAL-2024-5234
 httpx-advanced2	0.1.0	MAL-2024-5235	https://osv.dev/vulnerability/MAL-2024-5235
 httpx-advanced3	0.1.0	MAL-2024-5236	https://osv.dev/vulnerability/MAL-2024-5236
 httpx-client	0.0.1	MAL-2025-3448	https://osv.dev/vulnerability/MAL-2025-3448
-httpx-retry-kit	1.6.0	MAL-0000-kam193-a99d1d11163a13fd	https://github.com/ossf/malicious-packages/blob/e2f05275347c351e7acee074a9af25008389a1e7/osv/malicious/pypi/httpx-retry-kit/MAL-0000-kam193-a99d1d11163a13fd.json
+httpx-retry-kit	1.6.0	MAL-2026-21951	https://osv.dev/vulnerability/MAL-2026-21951
 httpx-utils	1.0.2	MAL-2026-3216	https://osv.dev/vulnerability/MAL-2026-3216
 httpxboost	1.0	MAL-2024-5237	https://osv.dev/vulnerability/MAL-2024-5237
 httpxc	0.0.1	MAL-2024-5238	https://osv.dev/vulnerability/MAL-2024-5238
@@ -12549,7 +12549,7 @@ request-get	0.0.1	MAL-2024-5883	https://osv.dev/vulnerability/MAL-2024-5883
 request-http	0.0.1	MAL-2024-5884	https://osv.dev/vulnerability/MAL-2024-5884
 request-httpx-4	0.0.1	MAL-2026-1001	https://osv.dev/vulnerability/MAL-2026-1001
 request-httpx-9	0.0.1	MAL-2026-1004	https://osv.dev/vulnerability/MAL-2026-1004
-request-id-logging	1.6.0	MAL-0000-kam193-6310324735f23720	https://github.com/ossf/malicious-packages/blob/e2f05275347c351e7acee074a9af25008389a1e7/osv/malicious/pypi/request-id-logging/MAL-0000-kam193-6310324735f23720.json
+request-id-logging	1.6.0	MAL-2026-21952	https://osv.dev/vulnerability/MAL-2026-21952
 request-plus	2.31.0	MAL-2024-5885	https://osv.dev/vulnerability/MAL-2024-5885
 request-toolbelt	*	MAL-2023-2156	https://osv.dev/vulnerability/MAL-2023-2156
 request-unitest	0.1.0	MAL-2025-48897	https://osv.dev/vulnerability/MAL-2025-48897
@@ -16680,7 +16680,7 @@ ttat-api	1.0.5	MAL-2024-12366	https://osv.dev/vulnerability/MAL-2024-12366
 ttat-api-test	0.1.0	MAL-2024-12367	https://osv.dev/vulnerability/MAL-2024-12367
 ttat-api-test	0.2.0	MAL-2024-12367	https://osv.dev/vulnerability/MAL-2024-12367
 ttkcalendar	*	MAL-2023-2339	https://osv.dev/vulnerability/MAL-2023-2339
-ttl-cache-py	1.6.0	MAL-0000-kam193-5648a87c2803273c	https://github.com/ossf/malicious-packages/blob/e2f05275347c351e7acee074a9af25008389a1e7/osv/malicious/pypi/ttl-cache-py/MAL-0000-kam193-5648a87c2803273c.json
+ttl-cache-py	1.6.0	MAL-2026-21953	https://osv.dev/vulnerability/MAL-2026-21953
 ttlo	1.0.0	MAL-2024-6172	https://osv.dev/vulnerability/MAL-2024-6172
 ttlo	1.0.1	MAL-2024-6172	https://osv.dev/vulnerability/MAL-2024-6172
 ttsdock	0.1.0	MAL-2026-18169	https://osv.dev/vulnerability/MAL-2026-18169
