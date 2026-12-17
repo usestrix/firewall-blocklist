@@ -217071,6 +217071,7 @@ unfortunate_wildfowl_z3n	*	MAL-2025-97134	https://osv.dev/vulnerability/MAL-2025
 unfortunate_wolf_z3n	*	MAL-2025-137594	https://osv.dev/vulnerability/MAL-2025-137594
 unfortunate_wren_z3n	*	MAL-2025-65801	https://osv.dev/vulnerability/MAL-2025-65801
 ungap	*	MAL-2022-6777	https://osv.dev/vulnerability/MAL-2022-6777
+ungbails	0.0.1	MAL-0000-amazon-inspector-c9de01a1a1fa8758	https://github.com/ossf/malicious-packages/blob/9998bd0c2c50ab54a8d30da998795b6d7291d9be/osv/malicious/npm/ungbails/MAL-0000-amazon-inspector-c9de01a1a1fa8758.json
 unguess-react	1.5.0	MAL-2024-8956	https://osv.dev/vulnerability/MAL-2024-8956
 unhandledrejection1	1.0.2	MAL-2026-2082	https://osv.dev/vulnerability/MAL-2026-2082
 unhappy-blue-clam	*	MAL-2025-71286	https://osv.dev/vulnerability/MAL-2025-71286
