@@ -11348,7 +11348,6 @@ pyhjdddo	*	MAL-2023-8572	https://osv.dev/vulnerability/MAL-2023-8572
 pyhon-binance	*	MAL-2023-2066	https://osv.dev/vulnerability/MAL-2023-2066
 pyhoul	1.0.2	MAL-2024-5720	https://osv.dev/vulnerability/MAL-2024-5720
 pyhrev100	0.0.1	MAL-0000-ciphero-pyhrev100	https://github.com/ossf/malicious-packages/pull/1973
-pyhrev100	0.0.1	MAL-0000-first-seen-pyhrev100	https://github.com/ossf/malicious-packages/pull/1969
 pyhrev100	0.0.1	MAL-2026-21932	https://osv.dev/vulnerability/MAL-2026-21932
 pyhrev101	0.0.1	MAL-0000-ciphero-pyhrev101	https://github.com/ossf/malicious-packages/pull/1972
 pyhrev101	0.0.1	MAL-0000-first-seen-pyhrev101	https://github.com/ossf/malicious-packages/pull/1970
@@ -11375,7 +11374,6 @@ pyhrev101	0.0.8	MAL-0000-ciphero-pyhrev101	https://github.com/ossf/malicious-pac
 pyhrev101	0.0.8	MAL-2026-21933	https://osv.dev/vulnerability/MAL-2026-21933
 pyhrev102	0.0.1	MAL-0000-ciphero-pyhrev102	https://github.com/ossf/malicious-packages/pull/1971
 pyhrev102	0.0.1	MAL-2026-21943	https://osv.dev/vulnerability/MAL-2026-21943
-pyhrev99	0.0.1	MAL-0000-first-seen-pyhrev99	https://github.com/ossf/malicious-packages/pull/1968
 pyhrev99	0.0.1	MAL-2026-21934	https://osv.dev/vulnerability/MAL-2026-21934
 pyhthon	1.0.0	MAL-2024-10117	https://osv.dev/vulnerability/MAL-2024-10117
 pyhton	1.0.0	MAL-2024-10118	https://osv.dev/vulnerability/MAL-2024-10118
