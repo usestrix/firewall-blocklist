@@ -81819,7 +81819,7 @@ f0-abstraction-resolver	5.99.99	MAL-2026-1347	https://osv.dev/vulnerability/MAL-
 f0-abstraction-resolver	99.99.9	MAL-2026-1347	https://osv.dev/vulnerability/MAL-2026-1347
 f0-authorizer	*	MAL-2023-8319	https://osv.dev/vulnerability/MAL-2023-8319
 f0-components	*	MAL-2023-8529	https://osv.dev/vulnerability/MAL-2023-8529
-f0-content-parser	*	MAL-0000-ghsa-malware-10d9c18776bd891a	https://github.com/ossf/malicious-packages/blob/08542c08d0da2ce55a0145b52526661e6c333ca1/osv/malicious/npm/f0-content-parser/MAL-0000-ghsa-malware-10d9c18776bd891a.json
+f0-content-parser	*	MAL-2026-22036	https://osv.dev/vulnerability/MAL-2026-22036
 f0-data-collection-service-mock	*	MAL-2025-2759	https://osv.dev/vulnerability/MAL-2025-2759
 f0-data-constructor	*	MAL-2023-1491	https://osv.dev/vulnerability/MAL-2023-1491
 f0-email-verification	99.13.9	MAL-2026-2760	https://osv.dev/vulnerability/MAL-2026-2760
