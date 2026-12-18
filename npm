@@ -59617,7 +59617,7 @@ create-semi-d2c-plugin	9.3.5	MAL-2024-11336	https://osv.dev/vulnerability/MAL-20
 create-sensort-app	*	MAL-2025-2662	https://osv.dev/vulnerability/MAL-2025-2662
 create-shop-mini	*	MAL-2025-17665	https://osv.dev/vulnerability/MAL-2025-17665
 create-shopify-web-app	*	MAL-2025-9	https://osv.dev/vulnerability/MAL-2025-9
-create-shopnex-app	3.56.5	MAL-0000-ciphero-create-shopnex-app	https://github.com/ossf/malicious-packages/pull/1979
+create-shopnex-app	3.56.5	MAL-0000-ciphero-create-shopnex-app	https://github.com/ossf/malicious-packages/blob/bd1f7a1d79ece7d06af1d9d46c1b3bc4325d4606/osv/malicious/npm/create-shopnex-app/MAL-0000-ciphero-create-shopnex-app.json
 create-silgi	0.3.1	MAL-2025-191392	https://osv.dev/vulnerability/MAL-2025-191392
 create-temp-dir	*	MAL-2025-17666	https://osv.dev/vulnerability/MAL-2025-17666
 create-vercel-integration	1.0.0	MAL-2026-5894	https://osv.dev/vulnerability/MAL-2026-5894
