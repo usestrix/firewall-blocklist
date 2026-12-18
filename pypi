@@ -1958,7 +1958,7 @@ clears	3.444	MAL-2024-4894	https://osv.dev/vulnerability/MAL-2024-4894
 clears	3.4443	MAL-2024-4894	https://osv.dev/vulnerability/MAL-2024-4894
 clears	3.5	MAL-2024-4894	https://osv.dev/vulnerability/MAL-2024-4894
 clearsrc	6.5	MAL-2024-4895	https://osv.dev/vulnerability/MAL-2024-4895
-cli-anything-adguardhome	0.1.0	MAL-0000-kam193-7754f2330cda0110	https://github.com/ossf/malicious-packages/blob/36e0db9aef2046e3f4fb4b0e0f0317cd1ccc1f17/osv/malicious/pypi/cli-anything-adguardhome/MAL-0000-kam193-7754f2330cda0110.json
+cli-anything-adguardhome	0.1.0	MAL-2026-22068	https://osv.dev/vulnerability/MAL-2026-22068
 cli-anything-ai-market	1.0.17	MAL-2026-16212	https://osv.dev/vulnerability/MAL-2026-16212
 cli-anything-ai-market	1.0.18	MAL-2026-16212	https://osv.dev/vulnerability/MAL-2026-16212
 clicck	*	MAL-2023-1683	https://osv.dev/vulnerability/MAL-2023-1683
@@ -11416,8 +11416,8 @@ pyhrev206	1.0.0	MAL-2026-22060	https://osv.dev/vulnerability/MAL-2026-22060
 pyhrev207	1.0.0	MAL-2026-22061	https://osv.dev/vulnerability/MAL-2026-22061
 pyhrev208	1.0.0	MAL-2026-22062	https://osv.dev/vulnerability/MAL-2026-22062
 pyhrev209	1.0.0	MAL-2026-22063	https://osv.dev/vulnerability/MAL-2026-22063
-pyhrev210	1.0.0	MAL-0000-kam193-f2aa9562f58f2939	https://github.com/ossf/malicious-packages/blob/36e0db9aef2046e3f4fb4b0e0f0317cd1ccc1f17/osv/malicious/pypi/pyhrev210/MAL-0000-kam193-f2aa9562f58f2939.json
-pyhrev211	1.0.0	MAL-0000-kam193-963c2d3ed74ce40a	https://github.com/ossf/malicious-packages/blob/36e0db9aef2046e3f4fb4b0e0f0317cd1ccc1f17/osv/malicious/pypi/pyhrev211/MAL-0000-kam193-963c2d3ed74ce40a.json
+pyhrev210	1.0.0	MAL-2026-22069	https://osv.dev/vulnerability/MAL-2026-22069
+pyhrev211	1.0.0	MAL-2026-22070	https://osv.dev/vulnerability/MAL-2026-22070
 pyhrev99	0.0.1	MAL-2026-21934	https://osv.dev/vulnerability/MAL-2026-21934
 pyhthon	1.0.0	MAL-2024-10117	https://osv.dev/vulnerability/MAL-2024-10117
 pyhton	1.0.0	MAL-2024-10118	https://osv.dev/vulnerability/MAL-2024-10118
