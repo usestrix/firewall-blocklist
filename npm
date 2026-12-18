@@ -166021,7 +166021,7 @@ postcss-airbnb-query-start	*	MAL-2025-146378	https://osv.dev/vulnerability/MAL-2
 postcss-animate-css-vars	*	MAL-2026-12418	https://osv.dev/vulnerability/MAL-2026-12418
 postcss-animatecss	1.0.1	MAL-2026-10539	https://osv.dev/vulnerability/MAL-2026-10539
 postcss-animatecss	1.0.2	MAL-2026-10539	https://osv.dev/vulnerability/MAL-2026-10539
-postcss-animated-css-plugin	*	MAL-0000-ghsa-malware-1423b2eae9fc3465	https://github.com/ossf/malicious-packages/blob/997d0750050944d5f315a054c41553bf5422c6bb/osv/malicious/npm/postcss-animated-css-plugin/MAL-0000-ghsa-malware-1423b2eae9fc3465.json
+postcss-animated-css-plugin	*	MAL-2026-22014	https://osv.dev/vulnerability/MAL-2026-22014
 postcss-atlas-graphql-spectron-webdriver	*	MAL-2025-146379	https://osv.dev/vulnerability/MAL-2025-146379
 postcss-await-janus-triton	*	MAL-2025-146380	https://osv.dev/vulnerability/MAL-2025-146380
 postcss-babel-centauri-orbit	*	MAL-2025-188774	https://osv.dev/vulnerability/MAL-2025-188774
@@ -199424,7 +199424,7 @@ tailwind-animate-v4	*	MAL-2026-10073	https://osv.dev/vulnerability/MAL-2026-1007
 tailwind-animatecss-form	*	MAL-2026-17743	https://osv.dev/vulnerability/MAL-2026-17743
 tailwind-animatecss-kit	2.0.6	MAL-2026-18079	https://osv.dev/vulnerability/MAL-2026-18079
 tailwind-animatecss-uniform	*	MAL-2026-17667	https://osv.dev/vulnerability/MAL-2026-17667
-tailwind-animated-css-plugin	*	MAL-0000-ghsa-malware-f4a76a0ceded0d8a	https://github.com/ossf/malicious-packages/blob/997d0750050944d5f315a054c41553bf5422c6bb/osv/malicious/npm/tailwind-animated-css-plugin/MAL-0000-ghsa-malware-f4a76a0ceded0d8a.json
+tailwind-animated-css-plugin	*	MAL-2026-22015	https://osv.dev/vulnerability/MAL-2026-22015
 tailwind-animates	*	MAL-2026-6727	https://osv.dev/vulnerability/MAL-2026-6727
 tailwind-animation-founder	2.5.7	MAL-2026-12218	https://osv.dev/vulnerability/MAL-2026-12218
 tailwind-animationbased	*	MAL-2025-192640	https://osv.dev/vulnerability/MAL-2025-192640
