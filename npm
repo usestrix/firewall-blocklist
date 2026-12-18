@@ -2276,6 +2276,8 @@
 @arks-labs/contracts	*	MAL-2026-19978	https://osv.dev/vulnerability/MAL-2026-19978
 @arks-labs/sdk	*	MAL-2026-19979	https://osv.dev/vulnerability/MAL-2026-19979
 @arks-labs/utils	*	MAL-2026-19980	https://osv.dev/vulnerability/MAL-2026-19980
+@aronnaxlin/hop-darwin-arm64	0.1.0-preview.3	MAL-0000-ghsa-malware-b4ee6068edf8cbf1	https://github.com/ossf/malicious-packages/blob/f0cdd8a5fa74c618be7aa50ced8ae57fdb784c61/osv/malicious/npm/@aronnaxlin/hop-darwin-arm64/MAL-0000-ghsa-malware-b4ee6068edf8cbf1.json
+@aronnaxlin/hop-darwin-x64	0.1.0-preview.3	MAL-0000-ghsa-malware-214ab41f51257e30	https://github.com/ossf/malicious-packages/blob/f0cdd8a5fa74c618be7aa50ced8ae57fdb784c61/osv/malicious/npm/@aronnaxlin/hop-darwin-x64/MAL-0000-ghsa-malware-214ab41f51257e30.json
 @array-util/nodepull	*	MAL-2026-6084	https://osv.dev/vulnerability/MAL-2026-6084
 @array-util/subsearch	*	MAL-2026-11095	https://osv.dev/vulnerability/MAL-2026-11095
 @art-ws/common	2.0.22	MAL-2025-47371	https://osv.dev/vulnerability/MAL-2025-47371
@@ -140786,6 +140788,8 @@ moonstone-9j6dm-sltyx-silk-project	*	MAL-2025-26693	https://osv.dev/vulnerabilit
 moonstone-miirg-i8ajx-xanadu-project	*	MAL-2025-26694	https://osv.dev/vulnerability/MAL-2025-26694
 moonstone-shtxx-lravh-glow-project	*	MAL-2025-26695	https://osv.dev/vulnerability/MAL-2025-26695
 moonstone-tfdt7-bwqyw-iris-project	*	MAL-2025-26696	https://osv.dev/vulnerability/MAL-2025-26696
+moontasks-lite	0.1.5	MAL-0000-ghsa-malware-a9cbe4e3627174e7	https://github.com/ossf/malicious-packages/blob/f0cdd8a5fa74c618be7aa50ced8ae57fdb784c61/osv/malicious/npm/moontasks-lite/MAL-0000-ghsa-malware-a9cbe4e3627174e7.json
+moontasks-lite	0.1.6	MAL-0000-ghsa-malware-a9cbe4e3627174e7	https://github.com/ossf/malicious-packages/blob/f0cdd8a5fa74c618be7aa50ced8ae57fdb784c61/osv/malicious/npm/moontasks-lite/MAL-0000-ghsa-malware-a9cbe4e3627174e7.json
 moontasks-lite	0.1.6	MAL-2026-21950	https://osv.dev/vulnerability/MAL-2026-21950
 moontee	*	MAL-2025-26697	https://osv.dev/vulnerability/MAL-2025-26697
 moontose	*	MAL-2026-11334	https://osv.dev/vulnerability/MAL-2026-11334
