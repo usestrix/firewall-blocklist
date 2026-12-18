@@ -1189,6 +1189,7 @@ bip-uutils	1.0.0	MAL-2024-4817	https://osv.dev/vulnerability/MAL-2024-4817
 bip39-mnemonic-decrypt	1.0.0	MAL-2024-4818	https://osv.dev/vulnerability/MAL-2024-4818
 bip39-mnemonic-decrypt	1.0.1	MAL-2024-4818	https://osv.dev/vulnerability/MAL-2024-4818
 bip39-py	1.0.6	MAL-2026-12080	https://osv.dev/vulnerability/MAL-2026-12080
+bip39-utils	1.0.0	MAL-0000-amazon-inspector-89d28e09d1cd0edc	https://github.com/ossf/malicious-packages/blob/26d50213c6ddb5bcd2a10f067ceecbd90502ebcb/osv/malicious/pypi/bip39-utils/MAL-0000-amazon-inspector-89d28e09d1cd0edc.json
 bipp-utils	1.0.0	MAL-2024-4819	https://osv.dev/vulnerability/MAL-2024-4819
 bips-utils	1.0.0	MAL-2024-4820	https://osv.dev/vulnerability/MAL-2024-4820
 bitccoinlib	*	MAL-2023-1652	https://osv.dev/vulnerability/MAL-2023-1652
@@ -2949,6 +2950,7 @@ deepsolid	99.6	MAL-2024-10821	https://osv.dev/vulnerability/MAL-2024-10821
 defi-kit	2.1.1	MAL-2026-10926	https://osv.dev/vulnerability/MAL-2026-10926
 defi-risk-scanner	0.1.0	MAL-2026-4260	https://osv.dev/vulnerability/MAL-2026-4260
 defi-sdk-py	2.5.1	MAL-2026-13361	https://osv.dev/vulnerability/MAL-2026-13361
+defi-signer-utils	1.0.0	MAL-0000-amazon-inspector-e222a21b217ee9e3	https://github.com/ossf/malicious-packages/blob/26d50213c6ddb5bcd2a10f067ceecbd90502ebcb/osv/malicious/pypi/defi-signer-utils/MAL-0000-amazon-inspector-e222a21b217ee9e3.json
 defi-tools	0.8.0	MAL-2026-10192	https://osv.dev/vulnerability/MAL-2026-10192
 dekugay	1.0	MAL-2024-5035	https://osv.dev/vulnerability/MAL-2024-5035
 dell-recovery	99.99.99	MAL-2025-192305	https://osv.dev/vulnerability/MAL-2025-192305
@@ -4401,6 +4403,7 @@ eth-account-api	0.0.3	MAL-2024-9973	https://osv.dev/vulnerability/MAL-2024-9973
 eth-account-api	0.0.4	MAL-2024-9973	https://osv.dev/vulnerability/MAL-2024-9973
 eth-account-api	0.1.0	MAL-2024-9973	https://osv.dev/vulnerability/MAL-2024-9973
 eth-account-api	1.0.0	MAL-2024-9973	https://osv.dev/vulnerability/MAL-2024-9973
+eth-account-utils	1.0.0	MAL-0000-amazon-inspector-4109dcc713094350	https://github.com/ossf/malicious-packages/blob/26d50213c6ddb5bcd2a10f067ceecbd90502ebcb/osv/malicious/pypi/eth-account-utils/MAL-0000-amazon-inspector-4109dcc713094350.json
 eth-account-wallet	0.11.2	MAL-2026-13372	https://osv.dev/vulnerability/MAL-2026-13372
 eth-account-web3	0.14.0	MAL-2026-16127	https://osv.dev/vulnerability/MAL-2026-16127
 eth-agent	1.0.0	MAL-2026-10195	https://osv.dev/vulnerability/MAL-2026-10195
@@ -4408,6 +4411,7 @@ eth-agent	1.0.1	MAL-2026-10195	https://osv.dev/vulnerability/MAL-2026-10195
 eth-defi	0.28.0	MAL-2025-2958	https://osv.dev/vulnerability/MAL-2025-2958
 eth-defi	0.28.1	MAL-2025-2958	https://osv.dev/vulnerability/MAL-2025-2958
 eth-keccak	0.1	MAL-2024-5114	https://osv.dev/vulnerability/MAL-2024-5114
+eth-keychain-utils	1.0.0	MAL-0000-amazon-inspector-c0d3526fbd60eed3	https://github.com/ossf/malicious-packages/blob/26d50213c6ddb5bcd2a10f067ceecbd90502ebcb/osv/malicious/pypi/eth-keychain-utils/MAL-0000-amazon-inspector-c0d3526fbd60eed3.json
 eth-manager	0.8.0	MAL-2024-5115	https://osv.dev/vulnerability/MAL-2024-5115
 eth-manager	0.8.1	MAL-2024-5115	https://osv.dev/vulnerability/MAL-2024-5115
 eth-security-auditor	0.1.0	MAL-2026-4261	https://osv.dev/vulnerability/MAL-2026-4261
