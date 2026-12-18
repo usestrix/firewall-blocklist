@@ -727,7 +727,6 @@ astronomio	0.5	MAL-2025-1963	https://osv.dev/vulnerability/MAL-2025-1963
 astronomios	0.6	MAL-2025-1964	https://osv.dev/vulnerability/MAL-2025-1964
 asurion	99.0.0	MAL-2026-18045	https://osv.dev/vulnerability/MAL-2026-18045
 asyn-scan	*	MAL-2026-21911	https://osv.dev/vulnerability/MAL-2026-21911
-asyn-scan	1.4.2	MAL-0000-ossf-package-analysis-cfc49686580cae3b	https://github.com/ossf/malicious-packages/blob/8fbca1c058d25159e862b1f0ce31ff6ac4395b7d/osv/malicious/pypi/asyn-scan/MAL-0000-ossf-package-analysis-cfc49686580cae3b.json
 async-dispatcher	1.2.1	MAL-2024-4783	https://osv.dev/vulnerability/MAL-2024-4783
 async-dispatcher	1.2.2	MAL-2024-4783	https://osv.dev/vulnerability/MAL-2024-4783
 async-dispatcher	1.2.4	MAL-2024-4783	https://osv.dev/vulnerability/MAL-2024-4783
@@ -11373,15 +11372,11 @@ pyhrev101	0.0.7	MAL-2026-21933	https://osv.dev/vulnerability/MAL-2026-21933
 pyhrev101	0.0.8	MAL-0000-ciphero-pyhrev101	https://github.com/ossf/malicious-packages/pull/1972
 pyhrev101	0.0.8	MAL-2026-21933	https://osv.dev/vulnerability/MAL-2026-21933
 pyhrev102	0.0.1	MAL-0000-ciphero-pyhrev102	https://github.com/ossf/malicious-packages/pull/1971
-pyhrev102	0.0.1	MAL-0000-ossf-package-analysis-f39a257872836c9f	https://github.com/ossf/malicious-packages/blob/8fbca1c058d25159e862b1f0ce31ff6ac4395b7d/osv/malicious/pypi/pyhrev102/MAL-0000-ossf-package-analysis-f39a257872836c9f.json
 pyhrev102	0.0.1	MAL-2026-21943	https://osv.dev/vulnerability/MAL-2026-21943
 pyhrev200	1.0.0	MAL-0000-first-seen-pyhrev200	https://github.com/ossf/malicious-packages/pull/1976
-pyhrev200	1.0.0	MAL-0000-ossf-package-analysis-443733acf2a66451	https://github.com/ossf/malicious-packages/blob/8fbca1c058d25159e862b1f0ce31ff6ac4395b7d/osv/malicious/pypi/pyhrev200/MAL-0000-ossf-package-analysis-443733acf2a66451.json
 pyhrev200	1.0.0	MAL-2026-22004	https://osv.dev/vulnerability/MAL-2026-22004
 pyhrev201	1.0.0	MAL-0000-first-seen-pyhrev201	https://github.com/ossf/malicious-packages/pull/1977
-pyhrev201	1.0.0	MAL-0000-ossf-package-analysis-e570973edaeed733	https://github.com/ossf/malicious-packages/blob/8fbca1c058d25159e862b1f0ce31ff6ac4395b7d/osv/malicious/pypi/pyhrev201/MAL-0000-ossf-package-analysis-e570973edaeed733.json
 pyhrev201	1.0.0	MAL-2026-22005	https://osv.dev/vulnerability/MAL-2026-22005
-pyhrev99	0.0.1	MAL-0000-ossf-package-analysis-a11d717ea5793e3b	https://github.com/ossf/malicious-packages/blob/8fbca1c058d25159e862b1f0ce31ff6ac4395b7d/osv/malicious/pypi/pyhrev99/MAL-0000-ossf-package-analysis-a11d717ea5793e3b.json
 pyhrev99	0.0.1	MAL-2026-21934	https://osv.dev/vulnerability/MAL-2026-21934
 pyhthon	1.0.0	MAL-2024-10117	https://osv.dev/vulnerability/MAL-2024-10117
 pyhton	1.0.0	MAL-2024-10118	https://osv.dev/vulnerability/MAL-2024-10118
@@ -11751,7 +11746,6 @@ pystylish	2.9	MAL-2026-6076	https://osv.dev/vulnerability/MAL-2026-6076
 pysubprocess	1.0.0	MAL-2024-5783	https://osv.dev/vulnerability/MAL-2024-5783
 pyswyfter	0.3.1	MAL-2025-41722	https://osv.dev/vulnerability/MAL-2025-41722
 pysyshelper201	1.0.4	MAL-0000-first-seen-pysyshelper201	https://github.com/ossf/malicious-packages/pull/1978
-pysyshelper201	1.0.4	MAL-0000-ossf-package-analysis-4be7b46c2b89e0dd	https://github.com/ossf/malicious-packages/blob/8fbca1c058d25159e862b1f0ce31ff6ac4395b7d/osv/malicious/pypi/pysyshelper201/MAL-0000-ossf-package-analysis-4be7b46c2b89e0dd.json
 pysyshelper201	1.0.4	MAL-2026-22006	https://osv.dev/vulnerability/MAL-2026-22006
 pytablute	1.0.3	MAL-2026-13685	https://osv.dev/vulnerability/MAL-2026-13685
 pytarlooko	*	MAL-2023-8587	https://osv.dev/vulnerability/MAL-2023-8587
