@@ -11370,7 +11370,7 @@ pyhrev101	0.0.7	MAL-0000-ciphero-pyhrev101	https://github.com/ossf/malicious-pac
 pyhrev101	0.0.7	MAL-2026-21933	https://osv.dev/vulnerability/MAL-2026-21933
 pyhrev101	0.0.8	MAL-0000-ciphero-pyhrev101	https://github.com/ossf/malicious-packages/pull/1972
 pyhrev101	0.0.8	MAL-2026-21933	https://osv.dev/vulnerability/MAL-2026-21933
-pyhrev102	0.0.1	MAL-0000-ciphero-pyhrev102	https://github.com/ossf/malicious-packages/pull/1971
+pyhrev102	0.0.1	MAL-0000-ciphero-pyhrev102	https://github.com/ossf/malicious-packages/blob/dc0295d1fac3c0ea779cad0836eb69a869e8ed40/osv/malicious/pypi/pyhrev102/MAL-0000-ciphero-pyhrev102.json
 pyhrev102	0.0.1	MAL-2026-21943	https://osv.dev/vulnerability/MAL-2026-21943
 pyhrev200	1.0.0	MAL-0000-first-seen-pyhrev200	https://github.com/ossf/malicious-packages/pull/1976
 pyhrev200	1.0.0	MAL-2026-22004	https://osv.dev/vulnerability/MAL-2026-22004
