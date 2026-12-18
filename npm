@@ -87312,6 +87312,7 @@ flex-plugins	*	MAL-2025-3211	https://osv.dev/vulnerability/MAL-2025-3211
 flex-ui-animates	*	MAL-2026-20652	https://osv.dev/vulnerability/MAL-2026-20652
 flexbox-oauth-machinelearning	*	MAL-2026-6161	https://osv.dev/vulnerability/MAL-2026-6161
 flexfone-reseller	100.0.5	MAL-2024-1391	https://osv.dev/vulnerability/MAL-2024-1391
+flexi-r9x	*	MAL-0000-ghsa-malware-c7823b43605850e9	https://github.com/ossf/malicious-packages/blob/cebf829838ac4079bda677cf2da67003462ed65a/osv/malicious/npm/flexi-r9x/MAL-0000-ghsa-malware-c7823b43605850e9.json
 flexible-amaranth-haddock	*	MAL-2025-68359	https://osv.dev/vulnerability/MAL-2025-68359
 flexible-aquamarine-bedbug	*	MAL-2025-68360	https://osv.dev/vulnerability/MAL-2025-68360
 flexible-blush-coyote	*	MAL-2025-138724	https://osv.dev/vulnerability/MAL-2025-138724
