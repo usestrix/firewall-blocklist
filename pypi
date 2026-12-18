@@ -57,6 +57,7 @@ abilityrequests	0.0.5	MAL-2025-41615	https://osv.dev/vulnerability/MAL-2025-4161
 abilityrequests	0.0.6	MAL-2025-41615	https://osv.dev/vulnerability/MAL-2025-41615
 abseil-py	0.1.0	MAL-2026-10760	https://osv.dev/vulnerability/MAL-2026-10760
 acapy-agent-didx	0.0.0.1	MAL-2025-2928	https://osv.dev/vulnerability/MAL-2025-2928
+accelerateeinops	0.1.0	MAL-0000-kam193-67f181bb79cc2033	https://github.com/ossf/malicious-packages/blob/f4a5f75e95debd88b5c6a89d20b6b231deca78a9/osv/malicious/pypi/accelerateeinops/MAL-0000-kam193-67f181bb79cc2033.json
 accesspdp	2.0.1	MAL-2025-193006	https://osv.dev/vulnerability/MAL-2025-193006
 account-eth	0.7.0	MAL-2025-898	https://osv.dev/vulnerability/MAL-2025-898
 account-eth	0.7.1	MAL-2025-898	https://osv.dev/vulnerability/MAL-2025-898
@@ -394,6 +395,7 @@ alpha-booster	1.0	MAL-2025-6431	https://osv.dev/vulnerability/MAL-2025-6431
 alpha-booster	1.1	MAL-2025-6431	https://osv.dev/vulnerability/MAL-2025-6431
 alpha-booster	1.2	MAL-2025-6431	https://osv.dev/vulnerability/MAL-2025-6431
 alpha-booster	1.3	MAL-2025-6431	https://osv.dev/vulnerability/MAL-2025-6431
+alphaevo	0.1.0	MAL-0000-kam193-3b0502494f4c93ea	https://github.com/ossf/malicious-packages/blob/f4a5f75e95debd88b5c6a89d20b6b231deca78a9/osv/malicious/pypi/alphaevo/MAL-0000-kam193-3b0502494f4c93ea.json
 alphalend-abi	1.0.0	MAL-2026-13472	https://osv.dev/vulnerability/MAL-2026-13472
 alphalend-abi	1.0.1	MAL-2026-13472	https://osv.dev/vulnerability/MAL-2026-13472
 alphalend-abi	1.1.0	MAL-2026-13472	https://osv.dev/vulnerability/MAL-2026-13472
@@ -887,6 +889,7 @@ auto-backup-wsl	1.0.5	MAL-2026-926	https://osv.dev/vulnerability/MAL-2026-926
 auto-backup-wsl	1.0.6	MAL-2026-926	https://osv.dev/vulnerability/MAL-2026-926
 auto-backup-wsl	1.0.8	MAL-2026-926	https://osv.dev/vulnerability/MAL-2026-926
 auto-backup-wsl	1.0.9	MAL-2026-926	https://osv.dev/vulnerability/MAL-2026-926
+auto-edit-video	0.1.0	MAL-0000-kam193-6b02e900ce580aba	https://github.com/ossf/malicious-packages/blob/f4a5f75e95debd88b5c6a89d20b6b231deca78a9/osv/malicious/pypi/auto-edit-video/MAL-0000-kam193-6b02e900ce580aba.json
 automatic-octo-invention	0.1.0	MAL-2026-10918	https://osv.dev/vulnerability/MAL-2026-10918
 automatic-octo-invention	0.1.1	MAL-2026-10918	https://osv.dev/vulnerability/MAL-2026-10918
 automatic-octo-invention	0.1.2	MAL-2026-10918	https://osv.dev/vulnerability/MAL-2026-10918
@@ -939,6 +942,7 @@ axonify	8.5	MAL-2025-191688	https://osv.dev/vulnerability/MAL-2025-191688
 axonify	9.0	MAL-2025-191688	https://osv.dev/vulnerability/MAL-2025-191688
 azerty123	0.0.1	MAL-2024-4789	https://osv.dev/vulnerability/MAL-2024-4789
 azio-perti	1.0.0	MAL-2026-21766	https://osv.dev/vulnerability/MAL-2026-21766
+azlin	0.1.0	MAL-0000-kam193-3c5ef4d6b51d353d	https://github.com/ossf/malicious-packages/blob/f4a5f75e95debd88b5c6a89d20b6b231deca78a9/osv/malicious/pypi/azlin/MAL-0000-kam193-3c5ef4d6b51d353d.json
 azure-ai-agentserver-githubcopilot	0.0.1	MAL-2026-2831	https://osv.dev/vulnerability/MAL-2026-2831
 azure-ai-agentserver-githubcopilot	0.0.2	MAL-2026-2831	https://osv.dev/vulnerability/MAL-2026-2831
 azure-eventhub-checkpointstoretable	9.9.9	MAL-2026-1985	https://osv.dev/vulnerability/MAL-2026-1985
