@@ -214563,6 +214563,8 @@ ucs-tooltip	*	MAL-2022-6736	https://osv.dev/vulnerability/MAL-2022-6736
 ucwitlorgjqabzvn	*	MAL-2025-37488	https://osv.dev/vulnerability/MAL-2025-37488
 ud-extension	*	MAL-2025-37489	https://osv.dev/vulnerability/MAL-2025-37489
 udacxvniespwfkqz	*	MAL-2025-37490	https://osv.dev/vulnerability/MAL-2025-37490
+udclient	7.0.5	MAL-0000-amazon-inspector-59754b9f2acba693	https://github.com/ossf/malicious-packages/blob/774e68a1c536b3e2c0eaba3bcdf2b189725b5aa8/osv/malicious/npm/udclient/MAL-0000-amazon-inspector-59754b9f2acba693.json
+udclient	7.0.6	MAL-0000-amazon-inspector-6093ffa5a611b27c	https://github.com/ossf/malicious-packages/blob/774e68a1c536b3e2c0eaba3bcdf2b189725b5aa8/osv/malicious/npm/udclient/MAL-0000-amazon-inspector-6093ffa5a611b27c.json
 udemyblog	*	MAL-2025-37491	https://osv.dev/vulnerability/MAL-2025-37491
 udemytestframework	*	MAL-2025-37492	https://osv.dev/vulnerability/MAL-2025-37492
 udg-uc-sdk-pds	>=1.0.0	MAL-2025-41417	https://osv.dev/vulnerability/MAL-2025-41417
