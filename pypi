@@ -1120,12 +1120,15 @@ bibp-utils	1.0.0	MAL-2024-4799	https://osv.dev/vulnerability/MAL-2024-4799
 bicoinlib	*	MAL-2023-1649	https://osv.dev/vulnerability/MAL-2023-1649
 bictoinlib	*	MAL-2023-1650	https://osv.dev/vulnerability/MAL-2023-1650
 bigip	99.0.0	MAL-2025-192607	https://osv.dev/vulnerability/MAL-2025-192607
+bigmathex	*	MAL-0000-reversing-labs-a5908d5a750e9534	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/bigmathex/MAL-0000-reversing-labs-a5908d5a750e9534.json
 bigmathex	0.0.1	MAL-2026-1895	https://osv.dev/vulnerability/MAL-2026-1895
 bigmathex	0.0.2	MAL-2026-1895	https://osv.dev/vulnerability/MAL-2026-1895
 bigmathex	0.0.3	MAL-2026-1895	https://osv.dev/vulnerability/MAL-2026-1895
+bigmathix	*	MAL-0000-reversing-labs-5f802cbcebeb7ba2	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/bigmathix/MAL-0000-reversing-labs-5f802cbcebeb7ba2.json
 bigmathix	0.0.1	MAL-2026-1896	https://osv.dev/vulnerability/MAL-2026-1896
 bigmathix	1.0.0	MAL-2026-1896	https://osv.dev/vulnerability/MAL-2026-1896
 bigmathix	1.0.1	MAL-2026-1896	https://osv.dev/vulnerability/MAL-2026-1896
+bigmathutils	*	MAL-0000-reversing-labs-7e65537b3bec2ecf	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/bigmathutils/MAL-0000-reversing-labs-7e65537b3bec2ecf.json
 bigmathutils	0.0.1	MAL-2026-1897	https://osv.dev/vulnerability/MAL-2026-1897
 bigmathutils	0.0.2	MAL-2026-1897	https://osv.dev/vulnerability/MAL-2026-1897
 bigmathutils	0.0.3	MAL-2026-1897	https://osv.dev/vulnerability/MAL-2026-1897
@@ -5339,6 +5342,7 @@ grandver	*	MAL-2023-3668	https://osv.dev/vulnerability/MAL-2023-3668
 grandvisa	*	MAL-2023-3669	https://osv.dev/vulnerability/MAL-2023-3669
 grandvm	*	MAL-2023-3670	https://osv.dev/vulnerability/MAL-2023-3670
 granulate-utils	9.9.9	MAL-2026-2515	https://osv.dev/vulnerability/MAL-2026-2515
+graphalgo	*	MAL-0000-reversing-labs-5fae6410980e2a46	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/graphalgo/MAL-0000-reversing-labs-5fae6410980e2a46.json
 graphalgo	3.5.1rc0.dev0	MAL-2025-6514	https://osv.dev/vulnerability/MAL-2025-6514
 graphalgo	3.5.2	MAL-2025-6514	https://osv.dev/vulnerability/MAL-2025-6514
 graphalgo	3.5.3	MAL-2025-6514	https://osv.dev/vulnerability/MAL-2025-6514
@@ -5357,6 +5361,7 @@ graphdict	3.4.2	MAL-2025-6515	https://osv.dev/vulnerability/MAL-2025-6515
 graphdict	3.4.6	MAL-2025-6515	https://osv.dev/vulnerability/MAL-2025-6515
 graphdict	3.4.8	MAL-2025-6515	https://osv.dev/vulnerability/MAL-2025-6515
 graphemer	3.1.2	MAL-2025-6516	https://osv.dev/vulnerability/MAL-2025-6516
+graphex	*	MAL-0000-reversing-labs-8674cce4ee13d3cf	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/graphex/MAL-0000-reversing-labs-8674cce4ee13d3cf.json
 graphex	3.5.10	MAL-2025-6517	https://osv.dev/vulnerability/MAL-2025-6517
 graphex	3.5.7	MAL-2025-6517	https://osv.dev/vulnerability/MAL-2025-6517
 graphex	3.5.8	MAL-2025-6517	https://osv.dev/vulnerability/MAL-2025-6517
@@ -5374,6 +5379,7 @@ graphicsctxr	2.2.2	MAL-2026-3210	https://osv.dev/vulnerability/MAL-2026-3210
 graphicsctxr	2.2.3	MAL-2026-3210	https://osv.dev/vulnerability/MAL-2026-3210
 graphicsctxs	1.0.1	MAL-2026-3222	https://osv.dev/vulnerability/MAL-2026-3222
 graphicsx	0.1	MAL-2025-931	https://osv.dev/vulnerability/MAL-2025-931
+graphlibx	*	MAL-0000-reversing-labs-10e8b2f9d6ab2356	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/graphlibx/MAL-0000-reversing-labs-10e8b2f9d6ab2356.json
 graphlibx	3.5.10	MAL-2025-6518	https://osv.dev/vulnerability/MAL-2025-6518
 graphlibx	3.5.11	MAL-2025-6518	https://osv.dev/vulnerability/MAL-2025-6518
 graphlibx	3.5.12	MAL-2025-6518	https://osv.dev/vulnerability/MAL-2025-6518
@@ -5946,6 +5952,7 @@ ignore-ssl	0.0.1	MAL-2025-2968	https://osv.dev/vulnerability/MAL-2025-2968
 igtpython	*	MAL-2023-1881	https://osv.dev/vulnerability/MAL-2023-1881
 iiris-new	2.0.16	MAL-2023-1368	https://osv.dev/vulnerability/MAL-2023-1368
 iiris-new2	1.0.0	MAL-2023-1369	https://osv.dev/vulnerability/MAL-2023-1369
+il-hello-world	999.999.999	MAL-0000-reversing-labs-43cdc3b20945a6eb	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/il-hello-world/MAL-0000-reversing-labs-43cdc3b20945a6eb.json
 ilfkdygupbscneu	0.0.0	MAL-2024-5256	https://osv.dev/vulnerability/MAL-2024-5256
 ilovemadpussy9	0.1.0	MAL-2025-41689	https://osv.dev/vulnerability/MAL-2025-41689
 ilovenyxx	0.1.0	MAL-2025-48	https://osv.dev/vulnerability/MAL-2025-48
@@ -10263,6 +10270,7 @@ py-devoli-common	999.999.999	MAL-2026-15693	https://osv.dev/vulnerability/MAL-20
 py-dparsing	3.3.4	MAL-2026-21188	https://osv.dev/vulnerability/MAL-2026-21188
 py-edccload	*	MAL-2023-5081	https://osv.dev/vulnerability/MAL-2023-5081
 py-edge-telemetry	0.1.0	MAL-2026-21767	https://osv.dev/vulnerability/MAL-2026-21767
+py-edge-telemetry	0.1.1	MAL-0000-reversing-labs-f35597a6673e7171	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/py-edge-telemetry/MAL-0000-reversing-labs-f35597a6673e7171.json
 py-edge-telemetry	0.1.1	MAL-2026-21767	https://osv.dev/vulnerability/MAL-2026-21767
 py-edpip	*	MAL-2023-5082	https://osv.dev/vulnerability/MAL-2023-5082
 py-edpipcc	*	MAL-2023-5083	https://osv.dev/vulnerability/MAL-2023-5083
@@ -13151,6 +13159,9 @@ seclab-research-depconf-test-2	1.0	MAL-2025-191864	https://osv.dev/vulnerability
 secmeasure	0.1.0	MAL-2025-47452	https://osv.dev/vulnerability/MAL-2025-47452
 secmeasure	0.1.1	MAL-2025-47452	https://osv.dev/vulnerability/MAL-2025-47452
 secmeasure	0.1.2	MAL-2025-47452	https://osv.dev/vulnerability/MAL-2025-47452
+secretinspector	0.0.1	MAL-0000-reversing-labs-62f95e439d49fcd4	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/secretinspector/MAL-0000-reversing-labs-62f95e439d49fcd4.json
+secretinspector	0.0.2	MAL-0000-reversing-labs-62f95e439d49fcd4	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/secretinspector/MAL-0000-reversing-labs-62f95e439d49fcd4.json
+secretinspector	0.1.0	MAL-0000-reversing-labs-62f95e439d49fcd4	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/secretinspector/MAL-0000-reversing-labs-62f95e439d49fcd4.json
 securedrop-workstation-dom0-config	99.9.9	MAL-2026-604	https://osv.dev/vulnerability/MAL-2026-604
 security-alerts-sdk	1.0.0	MAL-2026-6327	https://osv.dev/vulnerability/MAL-2026-6327
 security-alerts-sdk	1.0.1	MAL-2026-6327	https://osv.dev/vulnerability/MAL-2026-6327
@@ -14430,6 +14441,7 @@ solanna	*	MAL-2023-2280	https://osv.dev/vulnerability/MAL-2023-2280
 solaraund	0.1	MAL-2024-11711	https://osv.dev/vulnerability/MAL-2024-11711
 solblock	0.2.2	MAL-2026-20331	https://osv.dev/vulnerability/MAL-2026-20331
 solblock	0.2.3	MAL-2026-20331	https://osv.dev/vulnerability/MAL-2026-20331
+solders-utils	*	MAL-0000-reversing-labs-c05a10c96cfdadae	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/solders-utils/MAL-0000-reversing-labs-c05a10c96cfdadae.json
 solders-utils	0.1.1	MAL-2025-3000	https://osv.dev/vulnerability/MAL-2025-3000
 solders-utils	1.98.2	MAL-2025-3000	https://osv.dev/vulnerability/MAL-2025-3000
 solgpt	0.1	MAL-2024-10166	https://osv.dev/vulnerability/MAL-2024-10166
@@ -14439,6 +14451,8 @@ solhint-plugin-hyperlane	0.1.0	MAL-2026-547	https://osv.dev/vulnerability/MAL-20
 solidity-build-guard	0.1.0	MAL-2026-4262	https://osv.dev/vulnerability/MAL-2026-4262
 solidity-coverage	2.1.1	MAL-2025-6589	https://osv.dev/vulnerability/MAL-2025-6589
 solidity-dev	1.3.0	MAL-2026-10194	https://osv.dev/vulnerability/MAL-2026-10194
+solidity-test	0.1.0	MAL-0000-reversing-labs-6484c97f9ebdf14a	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/solidity-test/MAL-0000-reversing-labs-6484c97f9ebdf14a.json
+solidity-test	0.1.1	MAL-0000-reversing-labs-6484c97f9ebdf14a	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/solidity-test/MAL-0000-reversing-labs-6484c97f9ebdf14a.json
 solivoxtts	0.1.0	MAL-2026-18147	https://osv.dev/vulnerability/MAL-2026-18147
 sollana	*	MAL-2023-2281	https://osv.dev/vulnerability/MAL-2023-2281
 solna	*	MAL-2023-2282	https://osv.dev/vulnerability/MAL-2023-2282
@@ -14660,6 +14674,12 @@ statssol	0.6.0	MAL-2026-745	https://osv.dev/vulnerability/MAL-2026-745
 statssol	0.7.0	MAL-2026-745	https://osv.dev/vulnerability/MAL-2026-745
 stdid-nyxprobe	0.0.1	MAL-2026-18406	https://osv.dev/vulnerability/MAL-2026-18406
 stdid-nyxprobe	0.0.2	MAL-2026-18406	https://osv.dev/vulnerability/MAL-2026-18406
+stealerdiscord	1.0	MAL-0000-reversing-labs-d00fc29908e916fb	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/stealerdiscord/MAL-0000-reversing-labs-d00fc29908e916fb.json
+stealerdiscord	1.1	MAL-0000-reversing-labs-d00fc29908e916fb	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/stealerdiscord/MAL-0000-reversing-labs-d00fc29908e916fb.json
+stealerdiscord	1.2	MAL-0000-reversing-labs-d00fc29908e916fb	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/stealerdiscord/MAL-0000-reversing-labs-d00fc29908e916fb.json
+stealerdiscord	1.3	MAL-0000-reversing-labs-d00fc29908e916fb	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/stealerdiscord/MAL-0000-reversing-labs-d00fc29908e916fb.json
+stealerdiscord	1.4	MAL-0000-reversing-labs-d00fc29908e916fb	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/stealerdiscord/MAL-0000-reversing-labs-d00fc29908e916fb.json
+stealerdiscord	1.5	MAL-0000-reversing-labs-d00fc29908e916fb	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/stealerdiscord/MAL-0000-reversing-labs-d00fc29908e916fb.json
 steelseriesgen-api	1.0	MAL-2024-6038	https://osv.dev/vulnerability/MAL-2024-6038
 steembase	1.5.0	MAL-2025-41769	https://osv.dev/vulnerability/MAL-2025-41769
 stillrequestsa	0.0.1	MAL-2024-6039	https://osv.dev/vulnerability/MAL-2024-6039
@@ -17492,6 +17512,7 @@ wessycord	1.6.1	MAL-2024-6210	https://osv.dev/vulnerability/MAL-2024-6210
 wev3	1.0.0	MAL-2024-10215	https://osv.dev/vulnerability/MAL-2024-10215
 wev3-py	1.0.0	MAL-2024-10216	https://osv.dev/vulnerability/MAL-2024-10216
 whalebone7-poc	0.0.4	MAL-2025-3018	https://osv.dev/vulnerability/MAL-2025-3018
+whatalovelyday	1.0.5	MAL-0000-reversing-labs-1bd650e039408b90	https://github.com/ossf/malicious-packages/blob/87fecc0ae708cdb584f7c89423f2b530f42581c2/osv/malicious/pypi/whatalovelyday/MAL-0000-reversing-labs-1bd650e039408b90.json
 whatsfly-labfox	0.2.0	MAL-2026-4776	https://osv.dev/vulnerability/MAL-2026-4776
 whatsfly-labfox	0.2.1	MAL-2026-4776	https://osv.dev/vulnerability/MAL-2026-4776
 whee11	1.0.0	MAL-2025-5143	https://osv.dev/vulnerability/MAL-2025-5143
