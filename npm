@@ -163874,7 +163874,6 @@ plans-grid	*	MAL-2025-300	https://osv.dev/vulnerability/MAL-2025-300
 plantid	*	MAL-2025-29374	https://osv.dev/vulnerability/MAL-2025-29374
 planweb-core-ui	*	MAL-2024-11817	https://osv.dev/vulnerability/MAL-2024-11817
 plasma-website	*	MAL-2022-5357	https://osv.dev/vulnerability/MAL-2022-5357
-plasmite	2.0.3	MAL-0000-ghsa-malware-ed509f585cb5a629	https://github.com/ossf/malicious-packages/blob/68cdccc6ee03c70dac720e7c94b297c6fde0651e/osv/malicious/npm/plasmite/MAL-0000-ghsa-malware-ed509f585cb5a629.json
 plasmite	2.0.3	MAL-2026-21807	https://osv.dev/vulnerability/MAL-2026-21807
 plast3y	*	MAL-2025-2523	https://osv.dev/vulnerability/MAL-2025-2523
 plastic-amethyst-wildebeest	*	MAL-2025-69903	https://osv.dev/vulnerability/MAL-2025-69903
