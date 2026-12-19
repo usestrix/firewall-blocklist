@@ -8687,6 +8687,7 @@ nhmpy	2.4.7	MAL-2026-5302	https://osv.dev/vulnerability/MAL-2026-5302
 nifty-cli	100.0.0	MAL-2025-2979	https://osv.dev/vulnerability/MAL-2025-2979
 nigpal	0.1	MAL-2024-5410	https://osv.dev/vulnerability/MAL-2024-5410
 niked	1.0	MAL-2024-5411	https://osv.dev/vulnerability/MAL-2024-5411
+nimbus-link	1.0.0	MAL-0000-kam193-8ed1506273f64314	https://github.com/ossf/malicious-packages/blob/405422a0e57c3d1670e760516bfc3a4e9a5c57d3/osv/malicious/pypi/nimbus-link/MAL-0000-kam193-8ed1506273f64314.json
 ninja-core-optimizer	1.3.3	MAL-2026-3396	https://osv.dev/vulnerability/MAL-2026-3396
 ninja-core-optimizer	1.3.4	MAL-2026-3396	https://osv.dev/vulnerability/MAL-2026-3396
 ninja-core-utils	1.2.1	MAL-2026-3372	https://osv.dev/vulnerability/MAL-2026-3372
@@ -9306,6 +9307,7 @@ perfviewer	14.2.5	MAL-2025-191814	https://osv.dev/vulnerability/MAL-2025-191814
 permsupping	1.0.0	MAL-2025-41717	https://osv.dev/vulnerability/MAL-2025-41717
 personals	1.1.1	MAL-2026-21599	https://osv.dev/vulnerability/MAL-2026-21599
 petace	0.1.1	MAL-2025-950	https://osv.dev/vulnerability/MAL-2025-950
+pexalink	1.0.0	MAL-0000-kam193-508f78589ec8df85	https://github.com/ossf/malicious-packages/blob/405422a0e57c3d1670e760516bfc3a4e9a5c57d3/osv/malicious/pypi/pexalink/MAL-0000-kam193-508f78589ec8df85.json
 pexalink	1.0.0	MAL-2026-22094	https://osv.dev/vulnerability/MAL-2026-22094
 pgame	*	MAL-2023-1940	https://osv.dev/vulnerability/MAL-2023-1940
 pgmysql	0.0.0.1	MAL-2025-2986	https://osv.dev/vulnerability/MAL-2025-2986
@@ -17063,7 +17065,9 @@ veilcord-tls	0.0.7.5	MAL-2025-47458	https://osv.dev/vulnerability/MAL-2025-47458
 veilcord-tls	0.0.7.6	MAL-2025-47458	https://osv.dev/vulnerability/MAL-2025-47458
 vellutts	0.1.0	MAL-2026-18149	https://osv.dev/vulnerability/MAL-2026-18149
 veloxml-cli	0.1.0	MAL-2026-4862	https://osv.dev/vulnerability/MAL-2026-4862
+veltra-tools	1.0.0	MAL-0000-kam193-78faa64db079a168	https://github.com/ossf/malicious-packages/blob/405422a0e57c3d1670e760516bfc3a4e9a5c57d3/osv/malicious/pypi/veltra-tools/MAL-0000-kam193-78faa64db079a168.json
 veltra-tools	1.0.0	MAL-2026-22095	https://osv.dev/vulnerability/MAL-2026-22095
+veltra-tools	1.1.0	MAL-0000-kam193-78faa64db079a168	https://github.com/ossf/malicious-packages/blob/405422a0e57c3d1670e760516bfc3a4e9a5c57d3/osv/malicious/pypi/veltra-tools/MAL-0000-kam193-78faa64db079a168.json
 venomenallib	0.1.1	MAL-2025-191920	https://osv.dev/vulnerability/MAL-2025-191920
 venomenallib	0.1.2	MAL-2025-191920	https://osv.dev/vulnerability/MAL-2025-191920
 venomenallib	0.1.3	MAL-2025-191920	https://osv.dev/vulnerability/MAL-2025-191920
