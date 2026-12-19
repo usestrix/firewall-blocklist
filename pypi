@@ -708,6 +708,7 @@ ase-jreq	0.0.3	MAL-2025-191684	https://osv.dev/vulnerability/MAL-2025-191684
 aseity	0.1.0	MAL-2026-17200	https://osv.dev/vulnerability/MAL-2026-17200
 aseitylab	0.1.0	MAL-2026-17240	https://osv.dev/vulnerability/MAL-2026-17240
 aseitylab	0.1.1	MAL-2026-17240	https://osv.dev/vulnerability/MAL-2026-17240
+ashcombe-conditions-parser	1.0.2	MAL-0000-kam193-53c8ec0c80792597	https://github.com/ossf/malicious-packages/blob/915afd1ea7028e4bcefdd6257ffcf391c79f8f5d/osv/malicious/pypi/ashcombe-conditions-parser/MAL-0000-kam193-53c8ec0c80792597.json
 aslmutetion	98.7	MAL-2024-11529	https://osv.dev/vulnerability/MAL-2024-11529
 aslmutetion	99.7	MAL-2024-11529	https://osv.dev/vulnerability/MAL-2024-11529
 asmutation	99.7	MAL-2024-10405	https://osv.dev/vulnerability/MAL-2024-10405
