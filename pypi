@@ -9058,6 +9058,7 @@ ora3	0.1.1	MAL-2025-4227	https://osv.dev/vulnerability/MAL-2025-4227
 oraceldb	1.0.0	MAL-2026-866	https://osv.dev/vulnerability/MAL-2026-866
 oracle-lag-sniper	1.2.0	MAL-2026-3223	https://osv.dev/vulnerability/MAL-2026-3223
 oracle-tools	0.20.0	MAL-2024-11650	https://osv.dev/vulnerability/MAL-2024-11650
+orbit-sync	1.0.0	MAL-0000-orbit-sync	https://github.com/ossf/malicious-packages/pull/1986
 orchestr8-platform	3.3.2	MAL-2026-5321	https://osv.dev/vulnerability/MAL-2026-5321
 orchestril	0.1.0	MAL-2026-18142	https://osv.dev/vulnerability/MAL-2026-18142
 orion-algo-extrapol	1.0.0	MAL-2024-11651	https://osv.dev/vulnerability/MAL-2024-11651
@@ -12192,6 +12193,7 @@ quant-backtest-helpers	1.0.1	MAL-2026-5152	https://osv.dev/vulnerability/MAL-202
 quantiumbase	0.7.0	MAL-2024-5846	https://osv.dev/vulnerability/MAL-2024-5846
 quantiumbase	0.8.1	MAL-2024-5846	https://osv.dev/vulnerability/MAL-2024-5846
 quantumania	0.0.3	MAL-2026-1912	https://osv.dev/vulnerability/MAL-2026-1912
+quartz-tools	1.0.0	MAL-0000-quartz-tools	https://github.com/ossf/malicious-packages/pull/1986
 quasitonnts	0.1.0	MAL-2026-17917	https://osv.dev/vulnerability/MAL-2026-17917
 quatre	3.0.0	MAL-2026-7465	https://osv.dev/vulnerability/MAL-2026-7465
 quatres	3.0.1	MAL-2026-4829	https://osv.dev/vulnerability/MAL-2026-4829
