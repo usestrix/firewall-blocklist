@@ -205360,9 +205360,9 @@ ter-sohyun-srasasav	*	MAL-2025-179022	https://osv.dev/vulnerability/MAL-2025-179
 ter-sohyun-srasasdsav	*	MAL-2025-179023	https://osv.dev/vulnerability/MAL-2025-179023
 ter-sohyun-srasav	*	MAL-2025-179024	https://osv.dev/vulnerability/MAL-2025-179024
 ter-sohyun-srassav	*	MAL-2025-179025	https://osv.dev/vulnerability/MAL-2025-179025
-terafactory	0.1.0-alpha.5	MAL-0000-ghsa-malware-b27ee04f23947be1	https://github.com/ossf/malicious-packages/blob/ac6405e040d40ea602eec96ff7e8232c01e13490/osv/malicious/npm/terafactory/MAL-0000-ghsa-malware-b27ee04f23947be1.json
-terafactory	0.1.0-alpha.6	MAL-0000-ghsa-malware-b27ee04f23947be1	https://github.com/ossf/malicious-packages/blob/ac6405e040d40ea602eec96ff7e8232c01e13490/osv/malicious/npm/terafactory/MAL-0000-ghsa-malware-b27ee04f23947be1.json
-terafactory	0.1.0-alpha.7	MAL-0000-ghsa-malware-b27ee04f23947be1	https://github.com/ossf/malicious-packages/blob/ac6405e040d40ea602eec96ff7e8232c01e13490/osv/malicious/npm/terafactory/MAL-0000-ghsa-malware-b27ee04f23947be1.json
+terafactory	0.1.0-alpha.5	MAL-2026-22104	https://osv.dev/vulnerability/MAL-2026-22104
+terafactory	0.1.0-alpha.6	MAL-2026-22104	https://osv.dev/vulnerability/MAL-2026-22104
+terafactory	0.1.0-alpha.7	MAL-2026-22104	https://osv.dev/vulnerability/MAL-2026-22104
 terakhir558	*	MAL-2025-181169	https://osv.dev/vulnerability/MAL-2025-181169
 terapeak-subman-new	*	MAL-2025-34719	https://osv.dev/vulnerability/MAL-2025-34719
 terereyes	*	MAL-2025-34720	https://osv.dev/vulnerability/MAL-2025-34720
