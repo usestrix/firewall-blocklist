@@ -4787,6 +4787,7 @@ fireeye-main	2.0.0	MAL-2025-192893	https://osv.dev/vulnerability/MAL-2025-192893
 fireeye-main	2.6	MAL-2025-192893	https://osv.dev/vulnerability/MAL-2025-192893
 fixall211	1.0.0	MAL-2026-22078	https://osv.dev/vulnerability/MAL-2026-22078
 fixlayer213	1.0.0	MAL-2026-22097	https://osv.dev/vulnerability/MAL-2026-22097
+fixlayer215	1.0.0	MAL-0000-kam193-8f5e96b3bfeadd0e	https://github.com/ossf/malicious-packages/blob/bc1fe4c3d59a227e791fe15b9da520347efc2416/osv/malicious/pypi/fixlayer215/MAL-0000-kam193-8f5e96b3bfeadd0e.json
 fkaks	0.0.1	MAL-2026-6382	https://osv.dev/vulnerability/MAL-2026-6382
 fkask	3.1.8.dev0	MAL-2025-925	https://osv.dev/vulnerability/MAL-2025-925
 flaask	0.0.1	MAL-2025-192945	https://osv.dev/vulnerability/MAL-2025-192945
@@ -17634,6 +17635,7 @@ win32str	0.0.1	MAL-2025-191935	https://osv.dev/vulnerability/MAL-2025-191935
 win32str	0.0.3	MAL-2025-191935	https://osv.dev/vulnerability/MAL-2025-191935
 windowsrequir	1.0.2	MAL-2025-191665	https://osv.dev/vulnerability/MAL-2025-191665
 winrpcexploit	*	MAL-2022-7429	https://osv.dev/vulnerability/MAL-2022-7429
+winsteal216	1.0.0	MAL-0000-kam193-cd99ec6d257c7efa	https://github.com/ossf/malicious-packages/blob/bc1fe4c3d59a227e791fe15b9da520347efc2416/osv/malicious/pypi/winsteal216/MAL-0000-kam193-cd99ec6d257c7efa.json
 wisecloudcyberark	1.4.0	MAL-2026-1142	https://osv.dev/vulnerability/MAL-2026-1142
 wisecloudsecrets	1.4.0	MAL-2026-1143	https://osv.dev/vulnerability/MAL-2026-1143
 wmi-toolbox	0.1.0	MAL-2024-6214	https://osv.dev/vulnerability/MAL-2024-6214
