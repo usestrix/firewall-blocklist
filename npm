@@ -29983,6 +29983,7 @@ alder_morrgan	*	MAL-2026-6742	https://osv.dev/vulnerability/MAL-2026-6742
 alderfen-opal	1.0.0	MAL-2026-21960	https://osv.dev/vulnerability/MAL-2026-21960
 alderfen-opal	1.0.1	MAL-2026-21960	https://osv.dev/vulnerability/MAL-2026-21960
 alderquay-mist	1.0.0	MAL-2026-21961	https://osv.dev/vulnerability/MAL-2026-21961
+aldershore-calcite	1.0.0	MAL-0000-aldershore-calcite	https://github.com/ossf/malicious-packages/pull/1988
 aldi02-baileys	*	MAL-2026-17931	https://osv.dev/vulnerability/MAL-2026-17931
 aldipratama	*	MAL-2025-170780	https://osv.dev/vulnerability/MAL-2025-170780
 aldiputra	*	MAL-2025-170781	https://osv.dev/vulnerability/MAL-2025-170781
@@ -126559,6 +126560,7 @@ linaeduca	*	MAL-2025-25384	https://osv.dev/vulnerability/MAL-2025-25384
 linamaharani	*	MAL-2025-171506	https://osv.dev/vulnerability/MAL-2025-171506
 linbot	*	MAL-2025-25385	https://osv.dev/vulnerability/MAL-2025-25385
 lindas	*	MAL-2025-25386	https://osv.dev/vulnerability/MAL-2025-25386
+lindencrest-garnet	1.0.0	MAL-0000-lindencrest-garnet	https://github.com/ossf/malicious-packages/pull/1988
 line-charts-g200172	*	MAL-2025-25387	https://osv.dev/vulnerability/MAL-2025-25387
 line-configs	1.0.0	MAL-2024-2612	https://osv.dev/vulnerability/MAL-2024-2612
 line-liff-v2-starter	*	MAL-2022-4309	https://osv.dev/vulnerability/MAL-2022-4309
