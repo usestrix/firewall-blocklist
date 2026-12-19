@@ -12,6 +12,7 @@ env-test-guard	0.3.0	MAL-2026-18776	https://osv.dev/vulnerability/MAL-2026-18776
 hesk	0.1.0	MAL-2026-19201	https://osv.dev/vulnerability/MAL-2026-19201
 hesk	0.1.1	MAL-2026-19201	https://osv.dev/vulnerability/MAL-2026-19201
 internment	0.8.7	MAL-2026-14337	https://osv.dev/vulnerability/MAL-2026-14337
+issuer-node	1.1.0	MAL-0000-amazon-inspector-ab30f85bb7205ffe	https://github.com/ossf/malicious-packages/blob/a0275127772c13fb78bcc934cd762bf864dc13e1/osv/malicious/crates.io/issuer_node/MAL-0000-amazon-inspector-ab30f85bb7205ffe.json
 littest	0.3.1	MAL-2023-8429	https://osv.dev/vulnerability/MAL-2023-8429
 logs-update	*	MAL-2026-16164	https://osv.dev/vulnerability/MAL-2026-16164
 lsh	99.0.1	MAL-2026-3126	https://osv.dev/vulnerability/MAL-2026-3126
@@ -26,6 +27,8 @@ lwd-uri-util	0.1.6	MAL-2026-19058	https://osv.dev/vulnerability/MAL-2026-19058
 lwd-uri-util	0.1.7	MAL-2026-19058	https://osv.dev/vulnerability/MAL-2026-19058
 mysten-metrics	9.0.0	MAL-2026-2958	https://osv.dev/vulnerability/MAL-2026-2958
 mysten-metrics	9.0.3	MAL-2026-2958	https://osv.dev/vulnerability/MAL-2026-2958
+numkeys-cli	1.1.0	MAL-0000-amazon-inspector-2b07e8271a97a47a	https://github.com/ossf/malicious-packages/blob/a0275127772c13fb78bcc934cd762bf864dc13e1/osv/malicious/crates.io/numkeys_cli/MAL-0000-amazon-inspector-2b07e8271a97a47a.json
+numkeys-node	1.1.0	MAL-0000-amazon-inspector-f5a82167901150ec	https://github.com/ossf/malicious-packages/blob/a0275127772c13fb78bcc934cd762bf864dc13e1/osv/malicious/crates.io/numkeys_node/MAL-0000-amazon-inspector-f5a82167901150ec.json
 proc-macro-en	*	MAL-2026-14339	https://osv.dev/vulnerability/MAL-2026-14339
 proc-macro1	*	MAL-2026-14338	https://osv.dev/vulnerability/MAL-2026-14338
 proton-pfff	99.99.5	MAL-2026-6959	https://osv.dev/vulnerability/MAL-2026-6959
