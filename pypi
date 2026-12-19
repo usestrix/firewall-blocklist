@@ -12171,6 +12171,7 @@ qimsdk-app-builder	0.0.0	MAL-2026-20120	https://osv.dev/vulnerability/MAL-2026-2
 qimsdk-app-builder	0.1.0	MAL-2026-20120	https://osv.dev/vulnerability/MAL-2026-20120
 qlinforge	0.3.2	MAL-2026-10091	https://osv.dev/vulnerability/MAL-2026-10091
 qoeoe	0.1.0	MAL-2026-15927	https://osv.dev/vulnerability/MAL-2026-15927
+qorin-widgets	1.0.0	MAL-0000-qorin-widgets	https://github.com/ossf/malicious-packages/pull/1986
 qowa	0.1.0	MAL-2026-18218	https://osv.dev/vulnerability/MAL-2026-18218
 qrbarcodegen	1.0.3	MAL-2024-5841	https://osv.dev/vulnerability/MAL-2024-5841
 qrcodegeneration	1.0.3	MAL-2024-5842	https://osv.dev/vulnerability/MAL-2024-5842
@@ -12408,11 +12409,11 @@ rctorchprivate	0.0.1	MAL-2025-6573	https://osv.dev/vulnerability/MAL-2025-6573
 rcyptocompare	*	MAL-2023-2145	https://osv.dev/vulnerability/MAL-2023-2145
 rcyptofeed	*	MAL-2023-2146	https://osv.dev/vulnerability/MAL-2023-2146
 rdependency1337	1.0.0	MAL-2024-5851	https://osv.dev/vulnerability/MAL-2024-5851
-rdxheal202	1.0.0	MAL-0000-kam193-213433617802d535	https://github.com/ossf/malicious-packages/blob/70d0f5125b6f2160d2cc59c74b751d964e920b1d/osv/malicious/pypi/rdxheal202/MAL-0000-kam193-213433617802d535.json
-rdxheal202	1.0.1	MAL-0000-kam193-213433617802d535	https://github.com/ossf/malicious-packages/blob/70d0f5125b6f2160d2cc59c74b751d964e920b1d/osv/malicious/pypi/rdxheal202/MAL-0000-kam193-213433617802d535.json
-rdxheal202	1.0.2	MAL-0000-kam193-213433617802d535	https://github.com/ossf/malicious-packages/blob/70d0f5125b6f2160d2cc59c74b751d964e920b1d/osv/malicious/pypi/rdxheal202/MAL-0000-kam193-213433617802d535.json
-rdxheal202	1.0.3	MAL-0000-kam193-213433617802d535	https://github.com/ossf/malicious-packages/blob/70d0f5125b6f2160d2cc59c74b751d964e920b1d/osv/malicious/pypi/rdxheal202/MAL-0000-kam193-213433617802d535.json
-rdxheal202	1.0.4	MAL-0000-kam193-213433617802d535	https://github.com/ossf/malicious-packages/blob/70d0f5125b6f2160d2cc59c74b751d964e920b1d/osv/malicious/pypi/rdxheal202/MAL-0000-kam193-213433617802d535.json
+rdxheal202	1.0.0	MAL-2026-22077	https://osv.dev/vulnerability/MAL-2026-22077
+rdxheal202	1.0.1	MAL-2026-22077	https://osv.dev/vulnerability/MAL-2026-22077
+rdxheal202	1.0.2	MAL-2026-22077	https://osv.dev/vulnerability/MAL-2026-22077
+rdxheal202	1.0.3	MAL-2026-22077	https://osv.dev/vulnerability/MAL-2026-22077
+rdxheal202	1.0.4	MAL-2026-22077	https://osv.dev/vulnerability/MAL-2026-22077
 reade	0.1	MAL-2025-6574	https://osv.dev/vulnerability/MAL-2025-6574
 readmecolorama	0.1.0	MAL-2025-5126	https://osv.dev/vulnerability/MAL-2025-5126
 readosso	0.1.0	MAL-2025-191852	https://osv.dev/vulnerability/MAL-2025-191852
