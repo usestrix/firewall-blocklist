@@ -4786,6 +4786,7 @@ fire-eye-bcs	2.4	MAL-2025-192892	https://osv.dev/vulnerability/MAL-2025-192892
 fireeye-main	2.0.0	MAL-2025-192893	https://osv.dev/vulnerability/MAL-2025-192893
 fireeye-main	2.6	MAL-2025-192893	https://osv.dev/vulnerability/MAL-2025-192893
 fixall211	1.0.0	MAL-2026-22078	https://osv.dev/vulnerability/MAL-2026-22078
+fixlayer213	1.0.0	MAL-0000-kam193-148950781ab37116	https://github.com/ossf/malicious-packages/blob/e98ca41975c6629148b42282a0e8e05a053e092c/osv/malicious/pypi/fixlayer213/MAL-0000-kam193-148950781ab37116.json
 fkaks	0.0.1	MAL-2026-6382	https://osv.dev/vulnerability/MAL-2026-6382
 fkask	3.1.8.dev0	MAL-2025-925	https://osv.dev/vulnerability/MAL-2025-925
 flaask	0.0.1	MAL-2025-192945	https://osv.dev/vulnerability/MAL-2025-192945
