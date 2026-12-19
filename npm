@@ -205242,9 +205242,8 @@ tenacious-fetch	2.3.3	MAL-2025-191023	https://osv.dev/vulnerability/MAL-2025-191
 tenant.web	1.0.1	MAL-2024-3097	https://osv.dev/vulnerability/MAL-2024-3097
 tenantadm	*	MAL-2025-48586	https://osv.dev/vulnerability/MAL-2025-48586
 tencent-js-sdk	*	MAL-2022-6456	https://osv.dev/vulnerability/MAL-2022-6456
-tencent-pcmgr-mcp	1.0.11	MAL-0000-ghsa-malware-7ff02fbad71b240b	https://github.com/ossf/malicious-packages/blob/67496bcdc9727965df1558138c635bcdd17cc6c8/osv/malicious/npm/tencent-pcmgr-mcp/MAL-0000-ghsa-malware-7ff02fbad71b240b.json
-tencent-pcmgr-mcp	1.0.6	MAL-0000-ghsa-malware-7ff02fbad71b240b	https://github.com/ossf/malicious-packages/blob/67496bcdc9727965df1558138c635bcdd17cc6c8/osv/malicious/npm/tencent-pcmgr-mcp/MAL-0000-ghsa-malware-7ff02fbad71b240b.json
-tencent-pcmgr-mcp	1.0.9	MAL-0000-ghsa-malware-7ff02fbad71b240b	https://github.com/ossf/malicious-packages/blob/67496bcdc9727965df1558138c635bcdd17cc6c8/osv/malicious/npm/tencent-pcmgr-mcp/MAL-0000-ghsa-malware-7ff02fbad71b240b.json
+tencent-pcmgr-mcp	1.0.11	MAL-2026-22035	https://osv.dev/vulnerability/MAL-2026-22035
+tencent-pcmgr-mcp	1.0.6	MAL-2026-22035	https://osv.dev/vulnerability/MAL-2026-22035
 tencent-pcmgr-mcp	1.0.9	MAL-2026-22035	https://osv.dev/vulnerability/MAL-2026-22035
 tencentcloud-cos-sdk-react-native	*	MAL-2025-34706	https://osv.dev/vulnerability/MAL-2025-34706
 tendable	99.0.0	MAL-2024-3098	https://osv.dev/vulnerability/MAL-2024-3098
