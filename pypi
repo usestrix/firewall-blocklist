@@ -2001,6 +2001,7 @@ cmd2func	0.2.2	MAL-2026-5290	https://osv.dev/vulnerability/MAL-2026-5290
 cmd2func	0.2.3	MAL-2026-5290	https://osv.dev/vulnerability/MAL-2026-5290
 cmdb-worker-pckg	1.0.0	MAL-2024-11558	https://osv.dev/vulnerability/MAL-2024-11558
 cnnct-eaas-corre	1322.0.0	MAL-2026-1003	https://osv.dev/vulnerability/MAL-2026-1003
+cobalt-sync	1.0.0	MAL-0000-amazon-inspector-9edc4ba41fdc93dd	https://github.com/ossf/malicious-packages/blob/45d2abf63d3decb4c561ab42ecc764424ae2ed71/osv/malicious/pypi/cobalt-sync/MAL-0000-amazon-inspector-9edc4ba41fdc93dd.json
 cobalt-sync	1.0.0	MAL-2026-22090	https://osv.dev/vulnerability/MAL-2026-22090
 cobbleload	0.1.0	MAL-2026-18225	https://osv.dev/vulnerability/MAL-2026-18225
 cobo-custdoy	0.1	MAL-2024-12237	https://osv.dev/vulnerability/MAL-2024-12237
@@ -3308,6 +3309,7 @@ dpy-bot	1.0	MAL-2024-5095	https://osv.dev/vulnerability/MAL-2024-5095
 dreamfusion	9.6	MAL-2024-11580	https://osv.dev/vulnerability/MAL-2024-11580
 dreamgen	1.8.1	MAL-2026-5313	https://osv.dev/vulnerability/MAL-2026-5313
 dremel	9.9.9	MAL-2026-2301	https://osv.dev/vulnerability/MAL-2026-2301
+driftlink	1.0.0	MAL-0000-amazon-inspector-199174053a9187a9	https://github.com/ossf/malicious-packages/blob/45d2abf63d3decb4c561ab42ecc764424ae2ed71/osv/malicious/pypi/driftlink/MAL-0000-amazon-inspector-199174053a9187a9.json
 driftlink	1.0.0	MAL-2026-22091	https://osv.dev/vulnerability/MAL-2026-22091
 driftme	1.0	MAL-2024-12259	https://osv.dev/vulnerability/MAL-2024-12259
 driftwavets	0.1.0	MAL-2026-17912	https://osv.dev/vulnerability/MAL-2026-17912
@@ -4787,7 +4789,9 @@ fire-eye-bcs	2.4	MAL-2025-192892	https://osv.dev/vulnerability/MAL-2025-192892
 fireeye-main	2.0.0	MAL-2025-192893	https://osv.dev/vulnerability/MAL-2025-192893
 fireeye-main	2.6	MAL-2025-192893	https://osv.dev/vulnerability/MAL-2025-192893
 fixall211	1.0.0	MAL-2026-22078	https://osv.dev/vulnerability/MAL-2026-22078
+fixlayer213	1.0.0	MAL-0000-amazon-inspector-70c4fd84b300b28f	https://github.com/ossf/malicious-packages/blob/45d2abf63d3decb4c561ab42ecc764424ae2ed71/osv/malicious/pypi/fixlayer213/MAL-0000-amazon-inspector-70c4fd84b300b28f.json
 fixlayer213	1.0.0	MAL-2026-22097	https://osv.dev/vulnerability/MAL-2026-22097
+fixlayer215	1.0.0	MAL-0000-amazon-inspector-7bcb90d5a354358e	https://github.com/ossf/malicious-packages/blob/45d2abf63d3decb4c561ab42ecc764424ae2ed71/osv/malicious/pypi/fixlayer215/MAL-0000-amazon-inspector-7bcb90d5a354358e.json
 fixlayer215	1.0.0	MAL-2026-22100	https://osv.dev/vulnerability/MAL-2026-22100
 fkaks	0.0.1	MAL-2026-6382	https://osv.dev/vulnerability/MAL-2026-6382
 fkask	3.1.8.dev0	MAL-2025-925	https://osv.dev/vulnerability/MAL-2025-925
@@ -7483,7 +7487,9 @@ license-utils-kit	0.1rc3	MAL-2026-2084	https://osv.dev/vulnerability/MAL-2026-20
 licensemonitor	99.6	MAL-2024-10826	https://osv.dev/vulnerability/MAL-2024-10826
 licloud	0.2.7a0	MAL-2026-16219	https://osv.dev/vulnerability/MAL-2026-16219
 licloud	0.2.8	MAL-2026-16219	https://osv.dev/vulnerability/MAL-2026-16219
+lighter-points-mcp	1.0.0	MAL-0000-kam193-abb8c55b102a8ee5	https://github.com/ossf/malicious-packages/blob/45d2abf63d3decb4c561ab42ecc764424ae2ed71/osv/malicious/pypi/lighter-points-mcp/MAL-0000-kam193-abb8c55b102a8ee5.json
 lighter-points-mcp	1.0.0	MAL-2026-22079	https://osv.dev/vulnerability/MAL-2026-22079
+lighter-points-mcp	1.0.1	MAL-0000-kam193-abb8c55b102a8ee5	https://github.com/ossf/malicious-packages/blob/45d2abf63d3decb4c561ab42ecc764424ae2ed71/osv/malicious/pypi/lighter-points-mcp/MAL-0000-kam193-abb8c55b102a8ee5.json
 lighter-points-mcp	1.0.1	MAL-2026-22079	https://osv.dev/vulnerability/MAL-2026-22079
 lightfm-ext	1.0	MAL-2025-41695	https://osv.dev/vulnerability/MAL-2025-41695
 lightgboost	1.1.1	MAL-2025-191781	https://osv.dev/vulnerability/MAL-2025-191781
@@ -8678,6 +8684,7 @@ nexo-utils	0.0.4	MAL-2026-22093	https://osv.dev/vulnerability/MAL-2026-22093
 nexo-utils	0.0.40	MAL-2026-22093	https://osv.dev/vulnerability/MAL-2026-22093
 nexo-utils	0.0.5	MAL-2026-22093	https://osv.dev/vulnerability/MAL-2026-22093
 nexo-utils	0.0.50	MAL-2026-22093	https://osv.dev/vulnerability/MAL-2026-22093
+nexo-utils	1.0.0	MAL-0000-amazon-inspector-bf56913ad37e2c4c	https://github.com/ossf/malicious-packages/blob/45d2abf63d3decb4c561ab42ecc764424ae2ed71/osv/malicious/pypi/nexo-utils/MAL-0000-amazon-inspector-bf56913ad37e2c4c.json
 nexo-utils	1.0.0	MAL-2026-22093	https://osv.dev/vulnerability/MAL-2026-22093
 next-vit	912.6	MAL-2024-11646	https://osv.dev/vulnerability/MAL-2024-11646
 nextui	0.0.1	MAL-2024-5409	https://osv.dev/vulnerability/MAL-2024-5409
@@ -17636,6 +17643,7 @@ win32str	0.0.1	MAL-2025-191935	https://osv.dev/vulnerability/MAL-2025-191935
 win32str	0.0.3	MAL-2025-191935	https://osv.dev/vulnerability/MAL-2025-191935
 windowsrequir	1.0.2	MAL-2025-191665	https://osv.dev/vulnerability/MAL-2025-191665
 winrpcexploit	*	MAL-2022-7429	https://osv.dev/vulnerability/MAL-2022-7429
+winsteal216	1.0.0	MAL-0000-amazon-inspector-8e3ceffaa01cc6aa	https://github.com/ossf/malicious-packages/blob/45d2abf63d3decb4c561ab42ecc764424ae2ed71/osv/malicious/pypi/winsteal216/MAL-0000-amazon-inspector-8e3ceffaa01cc6aa.json
 winsteal216	1.0.0	MAL-2026-22101	https://osv.dev/vulnerability/MAL-2026-22101
 wisecloudcyberark	1.4.0	MAL-2026-1142	https://osv.dev/vulnerability/MAL-2026-1142
 wisecloudsecrets	1.4.0	MAL-2026-1143	https://osv.dev/vulnerability/MAL-2026-1143
