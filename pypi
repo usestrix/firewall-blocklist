@@ -9309,6 +9309,9 @@ permsupping	1.0.0	MAL-2025-41717	https://osv.dev/vulnerability/MAL-2025-41717
 personals	1.1.1	MAL-2026-21599	https://osv.dev/vulnerability/MAL-2026-21599
 petace	0.1.1	MAL-2025-950	https://osv.dev/vulnerability/MAL-2025-950
 pexalink	1.0.0	MAL-2026-22094	https://osv.dev/vulnerability/MAL-2026-22094
+pf-install-canary	1.0.0	MAL-0000-kam193-f15a644b992e6097	https://github.com/ossf/malicious-packages/blob/e70dac3590f59aa633478f1d19589a6384773018/osv/malicious/pypi/pf-install-canary/MAL-0000-kam193-f15a644b992e6097.json
+pf-install-canary	1.0.1	MAL-0000-kam193-f15a644b992e6097	https://github.com/ossf/malicious-packages/blob/e70dac3590f59aa633478f1d19589a6384773018/osv/malicious/pypi/pf-install-canary/MAL-0000-kam193-f15a644b992e6097.json
+pf-install-canary-parent	1.0.0	MAL-0000-kam193-024560223f434ca0	https://github.com/ossf/malicious-packages/blob/e70dac3590f59aa633478f1d19589a6384773018/osv/malicious/pypi/pf-install-canary-parent/MAL-0000-kam193-024560223f434ca0.json
 pgame	*	MAL-2023-1940	https://osv.dev/vulnerability/MAL-2023-1940
 pgmysql	0.0.0.1	MAL-2025-2986	https://osv.dev/vulnerability/MAL-2025-2986
 phabricator-client	99.0.0	MAL-2026-11195	https://osv.dev/vulnerability/MAL-2026-11195
