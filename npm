@@ -87346,6 +87346,7 @@ flex-ui-animates	*	MAL-2026-20652	https://osv.dev/vulnerability/MAL-2026-20652
 flexbox-oauth-machinelearning	*	MAL-2026-6161	https://osv.dev/vulnerability/MAL-2026-6161
 flexfone-reseller	100.0.5	MAL-2024-1391	https://osv.dev/vulnerability/MAL-2024-1391
 flexi-r9x	*	MAL-2026-22016	https://osv.dev/vulnerability/MAL-2026-22016
+flexi-r9x	1.0.0	MAL-0000-amazon-inspector-58782bcbc4bba27d	https://github.com/ossf/malicious-packages/blob/7984a6a23628adec79f09412ae3fe63e60205f51/osv/malicious/npm/flexi-r9x/MAL-0000-amazon-inspector-58782bcbc4bba27d.json
 flexible-amaranth-haddock	*	MAL-2025-68359	https://osv.dev/vulnerability/MAL-2025-68359
 flexible-aquamarine-bedbug	*	MAL-2025-68360	https://osv.dev/vulnerability/MAL-2025-68360
 flexible-blush-coyote	*	MAL-2025-138724	https://osv.dev/vulnerability/MAL-2025-138724
@@ -117098,6 +117099,9 @@ kafbail	2.0.13	MAL-2026-18774	https://osv.dev/vulnerability/MAL-2026-18774
 kafbail	2.0.14	MAL-2026-18774	https://osv.dev/vulnerability/MAL-2026-18774
 kafka-client-ruby	*	MAL-2025-24158	https://osv.dev/vulnerability/MAL-2025-24158
 kafka-shopify	*	MAL-2025-24159	https://osv.dev/vulnerability/MAL-2025-24159
+kage-baileys	26.12.81	MAL-0000-amazon-inspector-b562b7ad2fd52c8e	https://github.com/ossf/malicious-packages/blob/7984a6a23628adec79f09412ae3fe63e60205f51/osv/malicious/npm/kage-baileys/MAL-0000-amazon-inspector-b562b7ad2fd52c8e.json
+kage-baileys	26.12.83	MAL-0000-amazon-inspector-16e13c976166fe6d	https://github.com/ossf/malicious-packages/blob/7984a6a23628adec79f09412ae3fe63e60205f51/osv/malicious/npm/kage-baileys/MAL-0000-amazon-inspector-16e13c976166fe6d.json
+kage-baileys	26.12.84	MAL-0000-amazon-inspector-1d4356c0f5a1c288	https://github.com/ossf/malicious-packages/blob/7984a6a23628adec79f09412ae3fe63e60205f51/osv/malicious/npm/kage-baileys/MAL-0000-amazon-inspector-1d4356c0f5a1c288.json
 kagi_browser_ext	*	MAL-2025-2682	https://osv.dev/vulnerability/MAL-2025-2682
 kahanmpi	*	MAL-2025-24160	https://osv.dev/vulnerability/MAL-2025-24160
 kahoot-wp	*	MAL-2024-8779	https://osv.dev/vulnerability/MAL-2024-8779
