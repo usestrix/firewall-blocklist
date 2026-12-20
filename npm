@@ -131471,6 +131471,7 @@ magnificent_viper_z3n	*	MAL-2025-60803	https://osv.dev/vulnerability/MAL-2025-60
 magnificent_wolverine_z3n	*	MAL-2025-95352	https://osv.dev/vulnerability/MAL-2025-95352
 magnificent_woodpecker_z3n	*	MAL-2025-95353	https://osv.dev/vulnerability/MAL-2025-95353
 magpie-monitor	*	MAL-2025-2685	https://osv.dev/vulnerability/MAL-2025-2685
+magpie-privacy-cn	0.2.2	MAL-0000-ghsa-malware-d3607f5f7e4d6911	https://github.com/ossf/malicious-packages/blob/7550b8f4ab3e3e227c99bf8794c499c533f5fae6/osv/malicious/npm/magpie-privacy-cn/MAL-0000-ghsa-malware-d3607f5f7e4d6911.json
 magpie_rose-91-tisubasah	*	MAL-2025-98091	https://osv.dev/vulnerability/MAL-2025-98091
 magsdk-core	*	MAL-2025-25780	https://osv.dev/vulnerability/MAL-2025-25780
 magshimim	*	MAL-2025-25781	https://osv.dev/vulnerability/MAL-2025-25781
