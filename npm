@@ -136894,7 +136894,7 @@ memoripy	*	MAL-2025-26184	https://osv.dev/vulnerability/MAL-2025-26184
 memory-providers	99.0.9	MAL-2025-41307	https://osv.dev/vulnerability/MAL-2025-41307
 memoryzs	*	MAL-2022-4549	https://osv.dev/vulnerability/MAL-2022-4549
 memov	*	MAL-2026-15994	https://osv.dev/vulnerability/MAL-2026-15994
-memphia	1.1.0-rc.6	MAL-0000-ghsa-malware-78c5822928383719	https://github.com/ossf/malicious-packages/blob/cc662dbf977aa97d0fb5a4bed8a1de8103c6c047/osv/malicious/npm/memphia/MAL-0000-ghsa-malware-78c5822928383719.json
+memphia	1.1.0-rc.6	MAL-2026-22123	https://osv.dev/vulnerability/MAL-2026-22123
 mempoolrouter	*	MAL-2022-4550	https://osv.dev/vulnerability/MAL-2022-4550
 memtry-cli	1.0.4	MAL-2026-10736	https://osv.dev/vulnerability/MAL-2026-10736
 memzizeone	*	MAL-2022-4551	https://osv.dev/vulnerability/MAL-2022-4551
@@ -164188,10 +164188,8 @@ pmd-github-action	7.9.9	MAL-2023-8125	https://osv.dev/vulnerability/MAL-2023-812
 pmd-github-action	9.9.9	MAL-2023-8125	https://osv.dev/vulnerability/MAL-2023-8125
 pmdapp	*	MAL-2025-29443	https://osv.dev/vulnerability/MAL-2025-29443
 pmg	*	MAL-2025-29444	https://osv.dev/vulnerability/MAL-2025-29444
-pmhq-dist-win-x64	9.0.2	MAL-0000-ghsa-malware-4459325a157b97a6	https://github.com/ossf/malicious-packages/blob/cc662dbf977aa97d0fb5a4bed8a1de8103c6c047/osv/malicious/npm/pmhq-dist-win-x64/MAL-0000-ghsa-malware-4459325a157b97a6.json
 pmhq-dist-win-x64	9.0.2	MAL-2026-19945	https://osv.dev/vulnerability/MAL-2026-19945
-pmhq-dist-win-x64	9.0.5	MAL-0000-ghsa-malware-4459325a157b97a6	https://github.com/ossf/malicious-packages/blob/cc662dbf977aa97d0fb5a4bed8a1de8103c6c047/osv/malicious/npm/pmhq-dist-win-x64/MAL-0000-ghsa-malware-4459325a157b97a6.json
-pmhq-dist-win-x64	9.0.6	MAL-0000-ghsa-malware-4459325a157b97a6	https://github.com/ossf/malicious-packages/blob/cc662dbf977aa97d0fb5a4bed8a1de8103c6c047/osv/malicious/npm/pmhq-dist-win-x64/MAL-0000-ghsa-malware-4459325a157b97a6.json
+pmhq-dist-win-x64	9.0.5	MAL-2026-19945	https://osv.dev/vulnerability/MAL-2026-19945
 pmhq-dist-win-x64	9.0.6	MAL-2026-19945	https://osv.dev/vulnerability/MAL-2026-19945
 pmintl.net	*	MAL-2026-21093	https://osv.dev/vulnerability/MAL-2026-21093
 pmintl2026	1.0.0	MAL-2026-21172	https://osv.dev/vulnerability/MAL-2026-21172
