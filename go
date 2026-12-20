@@ -15,6 +15,7 @@ github.com/adieuu-llc/adieuu-2026	v0.4.10	MAL-0000-levpachmanov-93f8e5775dcfedb8
 github.com/adieuu-llc/adieuu-2026	v0.4.11	MAL-0000-levpachmanov-93f8e5775dcfedb8	https://github.com/ossf/malicious-packages/pull/1835
 github.com/adieuu-llc/adieuu-2026	v0.4.12	MAL-0000-levpachmanov-93f8e5775dcfedb8	https://github.com/ossf/malicious-packages/pull/1835
 github.com/adieuu-llc/adieuu-2026	v0.4.9	MAL-0000-levpachmanov-93f8e5775dcfedb8	https://github.com/ossf/malicious-packages/pull/1835
+github.com/asyncapi/spec-json-schemas/v6	6.11.2	MAL-0000-atomdrift-github-com-asyncapi-spec-json-schemas-v6	https://github.com/ossf/malicious-packages/pull/1991
 github.com/belatedplanet/hypert	*	MAL-2025-2544	https://osv.dev/vulnerability/MAL-2025-2544
 github.com/boltdb-go/bolt	*	MAL-2025-2545	https://osv.dev/vulnerability/MAL-2025-2545
 github.com/dimetro-only/slv	*	MAL-2026-21954	https://osv.dev/vulnerability/MAL-2026-21954
