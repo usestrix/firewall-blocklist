@@ -6738,6 +6738,7 @@
 @gitlab-test/npm-v10	*	MAL-2025-48966	https://osv.dev/vulnerability/MAL-2025-48966
 @gitlab-test/pnpm-v9	*	MAL-2025-48967	https://osv.dev/vulnerability/MAL-2025-48967
 @gitlab-test/yarn-v4	*	MAL-2025-48968	https://osv.dev/vulnerability/MAL-2025-48968
+@glady/glady-rn-uikit-lib	999.0.0	MAL-0000-atomdrift-glady-glady-rn-uikit-lib	https://github.com/ossf/malicious-packages/pull/1990
 @gleamkit/engine.io	*	MAL-2026-10476	https://osv.dev/vulnerability/MAL-2026-10476
 @gleamkit/probe	*	MAL-2026-6306	https://osv.dev/vulnerability/MAL-2026-6306
 @gleamkit/socket.io	*	MAL-2026-10477	https://osv.dev/vulnerability/MAL-2026-10477
