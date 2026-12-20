@@ -7815,6 +7815,7 @@
 @item-shop-data/client	58.90.90	MAL-2025-49104	https://osv.dev/vulnerability/MAL-2025-49104
 @item-shop-data/client	59.0.90	MAL-2025-49104	https://osv.dev/vulnerability/MAL-2025-49104
 @itsliam/cielle	1.0.1	MAL-2026-22012	https://osv.dev/vulnerability/MAL-2026-22012
+@itsliam/ciellevip01	1.0.3	MAL-0000-amazon-inspector-b7c27e005518195d	https://github.com/ossf/malicious-packages/blob/154fad1061db3cb3de662df3274e748476572432/osv/malicious/npm/@itsliam/ciellevip01/MAL-0000-amazon-inspector-b7c27e005518195d.json
 @itsmee_aizat.id/baileys	*	MAL-2026-17669	https://osv.dev/vulnerability/MAL-2026-17669
 @itsmee_aizat.id/baileys2	*	MAL-2026-17670	https://osv.dev/vulnerability/MAL-2026-17670
 @itsreduxtm/unpkg-xss-test	1.0.5	MAL-2026-13431	https://osv.dev/vulnerability/MAL-2026-13431
