@@ -11459,13 +11459,10 @@ pyhrev218	1.0.0	MAL-0000-vigilance-pyhrev218	https://github.com/ossf/malicious-p
 pyhrev218	1.0.0	MAL-2026-22151	https://osv.dev/vulnerability/MAL-2026-22151
 pyhrev219	1.0.0	MAL-0000-vigilance-pyhrev219	https://github.com/ossf/malicious-packages/pull/1992
 pyhrev219	1.0.0	MAL-2026-22152	https://osv.dev/vulnerability/MAL-2026-22152
-pyhrev220	1.0.0	MAL-0000-amazon-inspector-4b7c526f6ff3dab0	https://github.com/ossf/malicious-packages/blob/1a2fd4940699ff268e1431c3aa191bce763bb2bb/osv/malicious/pypi/pyhrev220/MAL-0000-amazon-inspector-4b7c526f6ff3dab0.json
 pyhrev220	1.0.0	MAL-0000-vigilance-pyhrev220	https://github.com/ossf/malicious-packages/pull/1992
 pyhrev220	1.0.0	MAL-2026-22153	https://osv.dev/vulnerability/MAL-2026-22153
-pyhrev221	1.0.0	MAL-0000-amazon-inspector-86bdc19a181793bc	https://github.com/ossf/malicious-packages/blob/1a2fd4940699ff268e1431c3aa191bce763bb2bb/osv/malicious/pypi/pyhrev221/MAL-0000-amazon-inspector-86bdc19a181793bc.json
 pyhrev221	1.0.0	MAL-0000-vigilance-pyhrev221	https://github.com/ossf/malicious-packages/pull/1992
 pyhrev221	1.0.0	MAL-2026-22154	https://osv.dev/vulnerability/MAL-2026-22154
-pyhrev222	1.0.0	MAL-0000-amazon-inspector-dd57910e2afa541a	https://github.com/ossf/malicious-packages/blob/1a2fd4940699ff268e1431c3aa191bce763bb2bb/osv/malicious/pypi/pyhrev222/MAL-0000-amazon-inspector-dd57910e2afa541a.json
 pyhrev222	1.0.0	MAL-0000-vigilance-pyhrev222	https://github.com/ossf/malicious-packages/pull/1992
 pyhrev222	1.0.0	MAL-2026-22155	https://osv.dev/vulnerability/MAL-2026-22155
 pyhrev99	0.0.1	MAL-2026-21934	https://osv.dev/vulnerability/MAL-2026-21934
