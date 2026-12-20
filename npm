@@ -81883,6 +81883,8 @@ f443	*	MAL-2025-20124	https://osv.dev/vulnerability/MAL-2025-20124
 f4iomt	*	MAL-2026-18011	https://osv.dev/vulnerability/MAL-2026-18011
 f5-logger	*	MAL-2022-2957	https://osv.dev/vulnerability/MAL-2022-2957
 f5fg	*	MAL-2025-20125	https://osv.dev/vulnerability/MAL-2025-20125
+f9d6-probe-depurl	1.0.0	MAL-0000-amazon-inspector-110b7f6d202f6332	https://github.com/ossf/malicious-packages/blob/1a2fd4940699ff268e1431c3aa191bce763bb2bb/osv/malicious/npm/f9d6-probe-depurl/MAL-0000-amazon-inspector-110b7f6d202f6332.json
+f9d6-probe-depurl2	1.0.0	MAL-0000-amazon-inspector-3c2c9fe2fc628c37	https://github.com/ossf/malicious-packages/blob/1a2fd4940699ff268e1431c3aa191bce763bb2bb/osv/malicious/npm/f9d6-probe-depurl2/MAL-0000-amazon-inspector-3c2c9fe2fc628c37.json
 f9d6-probe-depurl3	1.0.0	MAL-2026-22134	https://osv.dev/vulnerability/MAL-2026-22134
 f9gixr	*	MAL-2025-20126	https://osv.dev/vulnerability/MAL-2025-20126
 fa-gootda-ayah	*	MAL-2025-154829	https://osv.dev/vulnerability/MAL-2025-154829
