@@ -14490,7 +14490,6 @@ solana-program	1.0.2	MAL-2026-252	https://osv.dev/vulnerability/MAL-2026-252
 solana-py-sdk	1.0.0	MAL-2026-3390	https://osv.dev/vulnerability/MAL-2026-3390
 solana-py-utils	1.98.2	MAL-2026-20135	https://osv.dev/vulnerability/MAL-2026-20135
 solana-py-utils	1.98.3	MAL-2026-20135	https://osv.dev/vulnerability/MAL-2026-20135
-solana-rpc-helpers	0.3.2	MAL-0000-atomdrift-solana-rpc-helpers	https://github.com/ossf/malicious-packages/pull/1993
 solana-scanner	1.0.0	MAL-2026-3381	https://osv.dev/vulnerability/MAL-2026-3381
 solana-sdkpy	1.2.2	MAL-2025-6588	https://osv.dev/vulnerability/MAL-2025-6588
 solana-sdkpy	1.2.3	MAL-2025-6588	https://osv.dev/vulnerability/MAL-2025-6588
