@@ -11447,6 +11447,9 @@ pyhrev210	1.0.0	MAL-2026-22069	https://osv.dev/vulnerability/MAL-2026-22069
 pyhrev211	1.0.0	MAL-2026-22070	https://osv.dev/vulnerability/MAL-2026-22070
 pyhrev213	1.0.0	MAL-0000-vigilance-pyhrev213	https://github.com/ossf/malicious-packages/pull/1992
 pyhrev213	1.0.0	MAL-2026-22120	https://osv.dev/vulnerability/MAL-2026-22120
+pyhrev214	1.0.0	MAL-0000-vigilance-pyhrev214	https://github.com/ossf/malicious-packages/pull/1992
+pyhrev215	1.0.0	MAL-0000-vigilance-pyhrev215	https://github.com/ossf/malicious-packages/pull/1992
+pyhrev216	1.0.0	MAL-0000-vigilance-pyhrev216	https://github.com/ossf/malicious-packages/pull/1992
 pyhrev99	0.0.1	MAL-2026-21934	https://osv.dev/vulnerability/MAL-2026-21934
 pyhthon	1.0.0	MAL-2024-10117	https://osv.dev/vulnerability/MAL-2024-10117
 pyhton	1.0.0	MAL-2024-10118	https://osv.dev/vulnerability/MAL-2024-10118
