@@ -15503,6 +15503,7 @@ textgradient	0.2	MAL-2025-3473	https://osv.dev/vulnerability/MAL-2025-3473
 textgradient	0.3	MAL-2025-3473	https://osv.dev/vulnerability/MAL-2025-3473
 textharmony	99.6	MAL-2024-10830	https://osv.dev/vulnerability/MAL-2024-10830
 textmesh	9.6	MAL-2024-11726	https://osv.dev/vulnerability/MAL-2024-11726
+textmint	1.0.0	MAL-0000-amazon-inspector-51fb4c8a46baa6bc	https://github.com/ossf/malicious-packages/blob/2ecbbd87fc3b6e1f8efe2fecfa4d58dc5c97e3e7/osv/malicious/pypi/textmint/MAL-0000-amazon-inspector-51fb4c8a46baa6bc.json
 textmint	1.0.0	MAL-2026-22109	https://osv.dev/vulnerability/MAL-2026-22109
 textwrap-ext	1.2.5	MAL-2026-3408	https://osv.dev/vulnerability/MAL-2026-3408
 textwrap-formatter	1.2.4	MAL-2026-3403	https://osv.dev/vulnerability/MAL-2026-3403
