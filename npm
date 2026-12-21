@@ -937,6 +937,7 @@
 @a91082900/test_package	0.0.5	MAL-2026-3680	https://osv.dev/vulnerability/MAL-2026-3680
 @aa-techops-ui/ping-authentication	*	MAL-2025-192745	https://osv.dev/vulnerability/MAL-2025-192745
 @aaasd/pocpoc	*	MAL-2026-21052	https://osv.dev/vulnerability/MAL-2026-21052
+@aaasd/pocpoc	99.99.9996	MAL-0000-amazon-inspector-28190791e951840d	https://github.com/ossf/malicious-packages/blob/4f6b0257f2e23187bb67a2d84c7afc902b85824d/osv/malicious/npm/@aaasd/pocpoc/MAL-0000-amazon-inspector-28190791e951840d.json
 @aadiam/ibiza-search	*	MAL-2022-56	https://osv.dev/vulnerability/MAL-2022-56
 @aalgolia/client-analytics	*	MAL-2026-21053	https://osv.dev/vulnerability/MAL-2026-21053
 @aaron205whitmore/postcss-animate-utils	*	MAL-2026-18795	https://osv.dev/vulnerability/MAL-2026-18795
