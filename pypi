@@ -11951,7 +11951,6 @@ python-ledgercommon	1.56.8	MAL-2025-47799	https://osv.dev/vulnerability/MAL-2025
 python-ledgercommon	1.56.9	MAL-2025-47799	https://osv.dev/vulnerability/MAL-2025-47799
 python-ledgercommon	2.3.1	MAL-2025-47799	https://osv.dev/vulnerability/MAL-2025-47799
 python-ledgercommon	2.3.2	MAL-2025-47799	https://osv.dev/vulnerability/MAL-2025-47799
-python-lib-tmobile-poptoken-builder	0.0.1	MAL-0000-kam193-54253f11f6cd036e	https://github.com/ossf/malicious-packages/blob/beab24b1257f18d62cd19f8c0301a5aebed39d0d/osv/malicious/pypi/python-lib-tmobile-poptoken-builder/MAL-0000-kam193-54253f11f6cd036e.json
 python-lib-tmobile-poptoken-builder	0.0.1	MAL-2026-22174	https://osv.dev/vulnerability/MAL-2026-22174
 python-module-installer	3.15.10	MAL-2026-1263	https://osv.dev/vulnerability/MAL-2026-1263
 python-module-installer	3.15.6	MAL-2026-1263	https://osv.dev/vulnerability/MAL-2026-1263
