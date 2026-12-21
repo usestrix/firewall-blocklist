@@ -13343,6 +13343,7 @@
 @plentyofcode/reef	1.1.259	MAL-2024-9024	https://osv.dev/vulnerability/MAL-2024-9024
 @plentyofcode/reef	1.1.263	MAL-2024-9024	https://osv.dev/vulnerability/MAL-2024-9024
 @plentyofcode/reef	1.1.266	MAL-2024-9024	https://osv.dev/vulnerability/MAL-2024-9024
+@plogme/cdlog	*	MAL-0000-ghsa-malware-6aeaaf8a1608d278	https://github.com/ossf/malicious-packages/blob/28c51032b1c53c561ded314f492c417fe25219f9/osv/malicious/npm/@plogme/cdlog/MAL-0000-ghsa-malware-6aeaaf8a1608d278.json
 @pluxee-connect/account-db-api-client	99.0.0	MAL-2026-3810	https://osv.dev/vulnerability/MAL-2026-3810
 @pluxee-connect/account-db-api-client	99.0.1	MAL-2026-3810	https://osv.dev/vulnerability/MAL-2026-3810
 @pluxee-connect/api-client	99.0.0	MAL-2026-4418	https://osv.dev/vulnerability/MAL-2026-4418
@@ -50112,6 +50113,7 @@ cdk-sagemaker-notebook-workflow	2.0.4	MAL-2026-4255	https://osv.dev/vulnerabilit
 cdk-sagemaker-notebook-workflow	2.0.5	MAL-2026-4255	https://osv.dev/vulnerability/MAL-2026-4255
 cdk8s-kbld	*	MAL-2025-5675	https://osv.dev/vulnerability/MAL-2025-5675
 cdlgvwzbxomurati	*	MAL-2022-1858	https://osv.dev/vulnerability/MAL-2022-1858
+cdloger	*	MAL-0000-ghsa-malware-52fe8ba6d126a6cd	https://github.com/ossf/malicious-packages/blob/28c51032b1c53c561ded314f492c417fe25219f9/osv/malicious/npm/cdloger/MAL-0000-ghsa-malware-52fe8ba6d126a6cd.json
 cdn-fe	*	MAL-2025-4065	https://osv.dev/vulnerability/MAL-2025-4065
 cdn-icon-fetch	*	MAL-2025-2654	https://osv.dev/vulnerability/MAL-2025-2654
 cdn-icon-fetcher	*	MAL-2025-2655	https://osv.dev/vulnerability/MAL-2025-2655
@@ -164073,6 +164075,7 @@ plis	*	MAL-2022-5364	https://osv.dev/vulnerability/MAL-2022-5364
 plistutil	*	MAL-2025-29405	https://osv.dev/vulnerability/MAL-2025-29405
 plne2	*	MAL-2025-29406	https://osv.dev/vulnerability/MAL-2025-29406
 plnreqzvyfbhkwxk	*	MAL-2022-5365	https://osv.dev/vulnerability/MAL-2022-5365
+plogme	*	MAL-0000-ghsa-malware-c5b25c0b43a5a78a	https://github.com/ossf/malicious-packages/blob/28c51032b1c53c561ded314f492c417fe25219f9/osv/malicious/npm/plogme/MAL-0000-ghsa-malware-c5b25c0b43a5a78a.json
 plogme	1.0.0	MAL-2026-16199	https://osv.dev/vulnerability/MAL-2026-16199
 plogme	1.0.1	MAL-2026-16199	https://osv.dev/vulnerability/MAL-2026-16199
 plogme	1.0.2	MAL-2026-16199	https://osv.dev/vulnerability/MAL-2026-16199
@@ -167439,6 +167442,7 @@ pro-dj-link-to-midi	*	MAL-2025-29674	https://osv.dev/vulnerability/MAL-2025-2967
 pro-express	1.0.0	MAL-2026-2445	https://osv.dev/vulnerability/MAL-2026-2445
 pro-rhr-container	9.0.3	MAL-2025-6119	https://osv.dev/vulnerability/MAL-2025-6119
 pro-stocks-widget	>=5.0.0	MAL-2025-6120	https://osv.dev/vulnerability/MAL-2025-6120
+pro-tg	*	MAL-0000-ghsa-malware-f8deb2aa55731597	https://github.com/ossf/malicious-packages/blob/28c51032b1c53c561ded314f492c417fe25219f9/osv/malicious/npm/pro-tg/MAL-0000-ghsa-malware-f8deb2aa55731597.json
 proactive-angular-sharepoint	*	MAL-2025-29675	https://osv.dev/vulnerability/MAL-2025-29675
 probable-amber-cougar	*	MAL-2025-70021	https://osv.dev/vulnerability/MAL-2025-70021
 probable-amber-quelea	*	MAL-2025-70022	https://osv.dev/vulnerability/MAL-2025-70022
@@ -192427,6 +192431,7 @@ soccketio	*	MAL-2026-11381	https://osv.dev/vulnerability/MAL-2026-11381
 socfetch	*	MAL-2025-33582	https://osv.dev/vulnerability/MAL-2025-33582
 sochain-adapter	*	MAL-2022-6197	https://osv.dev/vulnerability/MAL-2022-6197
 social-amaranth-swordfish	*	MAL-2025-70700	https://osv.dev/vulnerability/MAL-2025-70700
+social-dl	*	MAL-0000-ghsa-malware-d2571a0ab51bb9a2	https://github.com/ossf/malicious-packages/blob/28c51032b1c53c561ded314f492c417fe25219f9/osv/malicious/npm/social-dl/MAL-0000-ghsa-malware-d2571a0ab51bb9a2.json
 social-ivory-perch	*	MAL-2025-139017	https://osv.dev/vulnerability/MAL-2025-139017
 social-media-icons-react	*	MAL-2022-6198	https://osv.dev/vulnerability/MAL-2022-6198
 social-network-backend	*	MAL-2025-4024	https://osv.dev/vulnerability/MAL-2025-4024
@@ -208346,6 +208351,7 @@ tgi-fe	*	MAL-2025-4410	https://osv.dev/vulnerability/MAL-2025-4410
 tgnode	*	MAL-2026-11399	https://osv.dev/vulnerability/MAL-2026-11399
 tgnotify-bite	*	MAL-2026-19170	https://osv.dev/vulnerability/MAL-2026-19170
 tgp-pay	*	MAL-2025-36770	https://osv.dev/vulnerability/MAL-2025-36770
+tgplus	*	MAL-0000-ghsa-malware-32c8a330b8f41894	https://github.com/ossf/malicious-packages/blob/28c51032b1c53c561ded314f492c417fe25219f9/osv/malicious/npm/tgplus/MAL-0000-ghsa-malware-32c8a330b8f41894.json
 th-simple-keyring	*	MAL-2022-6544	https://osv.dev/vulnerability/MAL-2022-6544
 thaeros-notthedevs	*	MAL-2025-109576	https://osv.dev/vulnerability/MAL-2025-109576
 thaishop	*	MAL-2025-36771	https://osv.dev/vulnerability/MAL-2025-36771
@@ -224681,6 +224687,10 @@ vointea	*	MAL-2025-91982	https://osv.dev/vulnerability/MAL-2025-91982
 voinzaril	*	MAL-2025-91983	https://osv.dev/vulnerability/MAL-2025-91983
 voip-callkit	1.0.2	MAL-2025-47416	https://osv.dev/vulnerability/MAL-2025-47416
 voip-callkit	1.0.3	MAL-2025-47416	https://osv.dev/vulnerability/MAL-2025-47416
+voip-core	*	MAL-0000-ghsa-malware-f9113d1c48f7fee0	https://github.com/ossf/malicious-packages/blob/28c51032b1c53c561ded314f492c417fe25219f9/osv/malicious/npm/voip-core/MAL-0000-ghsa-malware-f9113d1c48f7fee0.json
+voip-plogme	*	MAL-0000-ghsa-malware-4cca2bbd5cbaf2cb	https://github.com/ossf/malicious-packages/blob/28c51032b1c53c561ded314f492c417fe25219f9/osv/malicious/npm/voip-plogme/MAL-0000-ghsa-malware-4cca2bbd5cbaf2cb.json
+voip-tinyasr	*	MAL-0000-ghsa-malware-9c685a153082b0f1	https://github.com/ossf/malicious-packages/blob/28c51032b1c53c561ded314f492c417fe25219f9/osv/malicious/npm/voip-tinyasr/MAL-0000-ghsa-malware-9c685a153082b0f1.json
+voip-tts	*	MAL-0000-ghsa-malware-cb97f788c85b26c5	https://github.com/ossf/malicious-packages/blob/28c51032b1c53c561ded314f492c417fe25219f9/osv/malicious/npm/voip-tts/MAL-0000-ghsa-malware-cb97f788c85b26c5.json
 voir-rwanda-benin-en-direct-streaming	1.0.0	MAL-2024-3829	https://osv.dev/vulnerability/MAL-2024-3829
 vojislav-web3-utils	*	MAL-2025-3774	https://osv.dev/vulnerability/MAL-2025-3774
 vojmd-ajgkr-util	*	MAL-2026-20274	https://osv.dev/vulnerability/MAL-2026-20274
