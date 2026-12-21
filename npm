@@ -19199,7 +19199,6 @@
 @xz-bails/baileys	*	MAL-2026-20340	https://osv.dev/vulnerability/MAL-2026-20340
 @xzips/baileys	*	MAL-2026-21180	https://osv.dev/vulnerability/MAL-2026-21180
 @xzips/baileyz	*	MAL-2026-21181	https://osv.dev/vulnerability/MAL-2026-21181
-@xzips/baileyz	1.2.10	MAL-0000-amazon-inspector-acb65f87e92ba09f	https://github.com/ossf/malicious-packages/blob/eab3c4ba1fcfdf3b3f057c33caca72a878bd37d7/osv/malicious/npm/@xzips/baileyz/MAL-0000-amazon-inspector-acb65f87e92ba09f.json
 @xzvbailss/baileys	*	MAL-2026-19946	https://osv.dev/vulnerability/MAL-2026-19946
 @xzvbailss/xz-protect	*	MAL-2026-19965	https://osv.dev/vulnerability/MAL-2026-19965
 @xzvbailss/xzgateway	*	MAL-2026-19966	https://osv.dev/vulnerability/MAL-2026-19966
@@ -176830,7 +176829,7 @@ reiactjs	8.7.6	MAL-2026-7383	https://osv.dev/vulnerability/MAL-2026-7383
 reiebruewe	*	MAL-2025-32037	https://osv.dev/vulnerability/MAL-2025-32037
 reilly-soluble-pot	*	MAL-2025-107833	https://osv.dev/vulnerability/MAL-2025-107833
 reilly-wallet-store	*	MAL-2025-107834	https://osv.dev/vulnerability/MAL-2025-107834
-reindiandikarc-baileys	7.0.0-rc13.2	MAL-0000-amazon-inspector-4a9858514b3fb4a2	https://github.com/ossf/malicious-packages/blob/eab3c4ba1fcfdf3b3f057c33caca72a878bd37d7/osv/malicious/npm/reindiandikarc-baileys/MAL-0000-amazon-inspector-4a9858514b3fb4a2.json
+reindiandikarc-baileys	7.0.0-rc13.2	MAL-2026-22213	https://osv.dev/vulnerability/MAL-2026-22213
 reion-tui-pix	*	MAL-2025-178168	https://osv.dev/vulnerability/MAL-2025-178168
 reject-await-hash-try-try	*	MAL-2025-189146	https://osv.dev/vulnerability/MAL-2025-189146
 reject-book-catch-module-short	*	MAL-2025-189147	https://osv.dev/vulnerability/MAL-2025-189147
