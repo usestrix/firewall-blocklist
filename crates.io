@@ -37,5 +37,5 @@ rustdecimal	*	MAL-2022-1	https://osv.dev/vulnerability/MAL-2022-1
 semantic-search-client	99.0.1	MAL-2026-3102	https://osv.dev/vulnerability/MAL-2026-3102
 sharpnes	*	MAL-2026-17713	https://osv.dev/vulnerability/MAL-2026-17713
 supertag	99.1.1	MAL-2026-3129	https://osv.dev/vulnerability/MAL-2026-3129
-tessera-tool	0.1.0	MAL-0000-amazon-inspector-5bbecf2447e26598	https://github.com/ossf/malicious-packages/blob/a707b7c59a45cf070c25487ad2222c0e62f87777/osv/malicious/crates.io/tessera_tool/MAL-0000-amazon-inspector-5bbecf2447e26598.json
+tessera-tool	0.1.0	MAL-2026-22197	https://osv.dev/vulnerability/MAL-2026-22197
 tinymember	*	MAL-2026-14340	https://osv.dev/vulnerability/MAL-2026-14340
