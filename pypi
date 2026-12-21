@@ -1478,6 +1478,7 @@ build-metadata-logger	0.0.1	MAL-2026-2965	https://osv.dev/vulnerability/MAL-2026
 buildenv-collector	0.0.1	MAL-2026-2964	https://osv.dev/vulnerability/MAL-2026-2964
 buildenv-collector	0.0.2	MAL-2026-2964	https://osv.dev/vulnerability/MAL-2026-2964
 buildenv-telemetry	0.1.0	MAL-2026-2664	https://osv.dev/vulnerability/MAL-2026-2664
+buildforge-cli	0.1.0	MAL-0000-amazon-inspector-dd0d24c4b04f3dfa	https://github.com/ossf/malicious-packages/blob/1caa5825ae12c0331968c5555dd4cc6a967e31b6/osv/malicious/pypi/buildforge-cli/MAL-0000-amazon-inspector-dd0d24c4b04f3dfa.json
 buildoslibuploader	0.0.0	MAL-2024-4839	https://osv.dev/vulnerability/MAL-2024-4839
 buildpeople	0.1.1	MAL-2025-47751	https://osv.dev/vulnerability/MAL-2025-47751
 bulktweetbyref	0.1.0	MAL-2025-6470	https://osv.dev/vulnerability/MAL-2025-6470
@@ -1891,6 +1892,7 @@ chromifypro	1.0.0	MAL-2025-191702	https://osv.dev/vulnerability/MAL-2025-191702
 chromifypro	1.0.1	MAL-2025-191702	https://osv.dev/vulnerability/MAL-2025-191702
 chunqiuwestj-pkg-westj137	0.3.0	MAL-2024-12235	https://osv.dev/vulnerability/MAL-2024-12235
 ci-metadata-python-logging	0.1.0	MAL-2024-12374	https://osv.dev/vulnerability/MAL-2024-12374
+ci-warden	0.1.0	MAL-0000-amazon-inspector-bc43bc26d2c3a005	https://github.com/ossf/malicious-packages/blob/1caa5825ae12c0331968c5555dd4cc6a967e31b6/osv/malicious/pypi/ci-warden/MAL-0000-amazon-inspector-bc43bc26d2c3a005.json
 cicd-ppe-redteam-test01	1.0.0	MAL-2026-1063	https://osv.dev/vulnerability/MAL-2026-1063
 cicd-ppe-redteam-test02	1.0.0	MAL-2026-1064	https://osv.dev/vulnerability/MAL-2026-1064
 cicd-ppe-redteam-test02	1.0.2	MAL-2026-1064	https://osv.dev/vulnerability/MAL-2026-1064
@@ -2984,6 +2986,7 @@ dependency00011124931	1.0.1	MAL-2024-12253	https://osv.dev/vulnerability/MAL-202
 dependency133434fr43437	1.0.0	MAL-2025-914	https://osv.dev/vulnerability/MAL-2025-914
 dependency1338	1.0.0	MAL-2023-1361	https://osv.dev/vulnerability/MAL-2023-1361
 dependency908	1.0.0	MAL-2025-915	https://osv.dev/vulnerability/MAL-2025-915
+deploykite	0.1.0	MAL-0000-amazon-inspector-d58d03bbb8f22a70	https://github.com/ossf/malicious-packages/blob/1caa5825ae12c0331968c5555dd4cc6a967e31b6/osv/malicious/pypi/deploykite/MAL-0000-amazon-inspector-d58d03bbb8f22a70.json
 dero-pip	1.0.0	MAL-2024-5042	https://osv.dev/vulnerability/MAL-2024-5042
 dero-pip	1.0.1	MAL-2024-5042	https://osv.dev/vulnerability/MAL-2024-5042
 detecron2	94.6	MAL-2024-11571	https://osv.dev/vulnerability/MAL-2024-11571
@@ -14763,6 +14766,7 @@ st-payment	99.0.0	MAL-2026-2522	https://osv.dev/vulnerability/MAL-2026-2522
 st-py-de-cli	1.9.9	MAL-2025-41768	https://osv.dev/vulnerability/MAL-2025-41768
 stackstorm-runner-action-chain	1.0.0	MAL-2024-11714	https://osv.dev/vulnerability/MAL-2024-11714
 stackvane	0.1.0	MAL-2026-19190	https://osv.dev/vulnerability/MAL-2026-19190
+stagecraft-ci	0.1.0	MAL-0000-amazon-inspector-bdae9985977c904d	https://github.com/ossf/malicious-packages/blob/1caa5825ae12c0331968c5555dd4cc6a967e31b6/osv/malicious/pypi/stagecraft-ci/MAL-0000-amazon-inspector-bdae9985977c904d.json
 stake-auto-better	1.0	MAL-2024-6037	https://osv.dev/vulnerability/MAL-2024-6037
 starexx	1.26	MAL-2025-191662	https://osv.dev/vulnerability/MAL-2025-191662
 starexx	1.27	MAL-2025-191662	https://osv.dev/vulnerability/MAL-2025-191662

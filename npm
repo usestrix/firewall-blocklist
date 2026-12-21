@@ -4657,6 +4657,7 @@
 @dekzypedia/baileys	7.0.0-dekzy.6	MAL-2026-21906	https://osv.dev/vulnerability/MAL-2026-21906
 @dekzypedia/baileys	7.2.1-dekzy.1	MAL-2026-21906	https://osv.dev/vulnerability/MAL-2026-21906
 @dekzypedia/baileys	7.2.3-dekzy.1	MAL-2026-21906	https://osv.dev/vulnerability/MAL-2026-21906
+@dekzypedia/baileys	7.2.3-dekzy.2	MAL-0000-amazon-inspector-f40baf43051c7dd1	https://github.com/ossf/malicious-packages/blob/1caa5825ae12c0331968c5555dd4cc6a967e31b6/osv/malicious/npm/@dekzypedia/baileys/MAL-0000-amazon-inspector-f40baf43051c7dd1.json
 @deliveroo/determinator	0.2.1	MAL-2026-11562	https://osv.dev/vulnerability/MAL-2026-11562
 @deliveroo/reevent	1.0.1	MAL-2026-11563	https://osv.dev/vulnerability/MAL-2026-11563
 @demica/core	*	MAL-2026-5349	https://osv.dev/vulnerability/MAL-2026-5349
