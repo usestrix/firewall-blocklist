@@ -8049,6 +8049,7 @@ megai	92.6	MAL-2024-10593	https://osv.dev/vulnerability/MAL-2024-10593
 melcuratts	0.1.0	MAL-2026-18141	https://osv.dev/vulnerability/MAL-2026-18141
 melstagen	0.1.0	MAL-2026-19187	https://osv.dev/vulnerability/MAL-2026-19187
 mem8	6.0.1	MAL-2026-5319	https://osv.dev/vulnerability/MAL-2026-5319
+memfix212	1.0.0	MAL-0000-amazon-inspector-31f3fc399c5b49b8	https://github.com/ossf/malicious-packages/blob/76d97f4ee1eec3500e08a675577b7cb42393cf39/osv/malicious/pypi/memfix212/MAL-0000-amazon-inspector-31f3fc399c5b49b8.json
 memfix212	1.0.0	MAL-2026-22089	https://osv.dev/vulnerability/MAL-2026-22089
 memlib	2.0.0	MAL-2025-6547	https://osv.dev/vulnerability/MAL-2025-6547
 memorylib	2.0.0	MAL-2025-6548	https://osv.dev/vulnerability/MAL-2025-6548
@@ -11849,6 +11850,7 @@ pystylerio	1.0	MAL-2024-5782	https://osv.dev/vulnerability/MAL-2024-5782
 pystylish	2.9	MAL-2026-6076	https://osv.dev/vulnerability/MAL-2026-6076
 pysubprocess	1.0.0	MAL-2024-5783	https://osv.dev/vulnerability/MAL-2024-5783
 pyswyfter	0.3.1	MAL-2025-41722	https://osv.dev/vulnerability/MAL-2025-41722
+pysyshelper201	1.0.4	MAL-0000-amazon-inspector-197504cf7ad9b1f3	https://github.com/ossf/malicious-packages/blob/76d97f4ee1eec3500e08a675577b7cb42393cf39/osv/malicious/pypi/pysyshelper201/MAL-0000-amazon-inspector-197504cf7ad9b1f3.json
 pysyshelper201	1.0.4	MAL-0000-first-seen-pysyshelper201	https://github.com/ossf/malicious-packages/pull/1978
 pysyshelper201	1.0.4	MAL-2026-22006	https://osv.dev/vulnerability/MAL-2026-22006
 pytablute	1.0.3	MAL-2026-13685	https://osv.dev/vulnerability/MAL-2026-13685
