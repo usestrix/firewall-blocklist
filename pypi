@@ -5985,7 +5985,6 @@ icloudprocessor	1.0.7	MAL-2026-449	https://osv.dev/vulnerability/MAL-2026-449
 icloudprocessor	1.0.9	MAL-2026-449	https://osv.dev/vulnerability/MAL-2026-449
 iconnect	0.0.1	MAL-2025-3743	https://osv.dev/vulnerability/MAL-2025-3743
 identityapi	3.0.0	MAL-2026-1141	https://osv.dev/vulnerability/MAL-2026-1141
-idlefree-mcp	0.2.4	MAL-0000-idlefree-mcp	https://github.com/ossf/malicious-packages/pull/1999
 idnna	0.1.1	MAL-2026-13488	https://osv.dev/vulnerability/MAL-2026-13488
 idnna	0.1.2	MAL-2026-13488	https://osv.dev/vulnerability/MAL-2026-13488
 idnna	0.2.0	MAL-2026-13488	https://osv.dev/vulnerability/MAL-2026-13488
@@ -7533,7 +7532,6 @@ livekit-agents-hedra	0.0.0	MAL-2025-192928	https://osv.dev/vulnerability/MAL-202
 livekit-agents-hedra	1.1.1	MAL-2025-192928	https://osv.dev/vulnerability/MAL-2025-192928
 lixxyly	0.0.1	MAL-2026-2841	https://osv.dev/vulnerability/MAL-2026-2841
 llamagenerator	2.22	MAL-2026-5771	https://osv.dev/vulnerability/MAL-2026-5771
-llm-spendguard	0.16.79	MAL-0000-llm-spendguard	https://github.com/ossf/malicious-packages/pull/1997
 llmboost-hub	0.1.1	MAL-2025-112503	https://osv.dev/vulnerability/MAL-2025-112503
 llmfree	2.21	MAL-2026-5796	https://osv.dev/vulnerability/MAL-2026-5796
 llmgenerator	2.21	MAL-2026-5770	https://osv.dev/vulnerability/MAL-2026-5770
@@ -8240,7 +8238,6 @@ modulebuild3240234t	1.0.1	MAL-2026-5029	https://osv.dev/vulnerability/MAL-2026-5
 modulebuild3240234t	2.0.0	MAL-2026-5029	https://osv.dev/vulnerability/MAL-2026-5029
 modulebuild3240234t	3.0.0	MAL-2026-5029	https://osv.dev/vulnerability/MAL-2026-5029
 modulelibraryv1	0.0.1	MAL-2024-5374	https://osv.dev/vulnerability/MAL-2024-5374
-mohio	6.0.5.9.1	MAL-0000-mohio	https://github.com/ossf/malicious-packages/pull/1998
 mongland	0.0.1	MAL-2025-191794	https://osv.dev/vulnerability/MAL-2025-191794
 monkeyui	0.0.1	MAL-2024-5375	https://osv.dev/vulnerability/MAL-2024-5375
 monlith	912.6	MAL-2024-11636	https://osv.dev/vulnerability/MAL-2024-11636
