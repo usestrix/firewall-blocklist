@@ -15555,6 +15555,7 @@ tf-nightly-2-0-preview	2.0.1	MAL-2025-41778	https://osv.dev/vulnerability/MAL-20
 tfit	3.2.0	MAL-2024-6132	https://osv.dev/vulnerability/MAL-2024-6132
 tfit	3.2.1	MAL-2024-6132	https://osv.dev/vulnerability/MAL-2024-6132
 tg-hosting-utils	0.1.5	MAL-2026-22207	https://osv.dev/vulnerability/MAL-2026-22207
+tg-hosting-utils	0.1.7	MAL-0000-amazon-inspector-e12eb5938dbd8374	https://github.com/ossf/malicious-packages/blob/be98f82916dd71f7df3e25cd0991278bef065039/osv/malicious/pypi/tg-hosting-utils/MAL-0000-amazon-inspector-e12eb5938dbd8374.json
 tg-hosting-utils	0.1.7	MAL-2026-22207	https://osv.dev/vulnerability/MAL-2026-22207
 tgeffect	1.1.0	MAL-2025-191897	https://osv.dev/vulnerability/MAL-2025-191897
 tgeffect	1.1.2	MAL-2025-191897	https://osv.dev/vulnerability/MAL-2025-191897
