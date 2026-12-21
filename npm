@@ -35857,6 +35857,7 @@ ashok-angular2-login	*	MAL-2025-14902	https://osv.dev/vulnerability/MAL-2025-149
 ashore	*	MAL-2025-14903	https://osv.dev/vulnerability/MAL-2025-14903
 ashrafnadir	*	MAL-2025-170923	https://osv.dev/vulnerability/MAL-2025-170923
 ashvale-garnet	1.0.0	MAL-2026-21962	https://osv.dev/vulnerability/MAL-2026-21962
+ashwick-celestite	1.0.0	MAL-0000-ashwick-celestite	https://github.com/ossf/malicious-packages/pull/1988
 asianhallinta-secret	*	MAL-2025-14904	https://osv.dev/vulnerability/MAL-2025-14904
 asign-user-front-end	*	MAL-2025-14905	https://osv.dev/vulnerability/MAL-2025-14905
 asinc	*	MAL-2025-14906	https://osv.dev/vulnerability/MAL-2025-14906
@@ -187106,6 +187107,7 @@ sed-sigma-encrypt-catch-warn	*	MAL-2025-189406	https://osv.dev/vulnerability/MAL
 sed-sigma-mock-finally-virtualize	*	MAL-2025-189407	https://osv.dev/vulnerability/MAL-2025-189407
 sed-simple-sandbox-reject-zero	*	MAL-2025-32890	https://osv.dev/vulnerability/MAL-2025-32890
 sedangky	*	MAL-2025-32891	https://osv.dev/vulnerability/MAL-2025-32891
+sedgewick-opal	1.0.0	MAL-0000-sedgewick-opal	https://github.com/ossf/malicious-packages/pull/1988
 sedimentology-ablation-meteor-xml	*	MAL-2025-189408	https://osv.dev/vulnerability/MAL-2025-189408
 sedimentology-ariel-mutation-geodynamo	*	MAL-2025-32892	https://osv.dev/vulnerability/MAL-2025-32892
 sedimentology-fork-gravitationalwave-eclipse	*	MAL-2025-32893	https://osv.dev/vulnerability/MAL-2025-32893
