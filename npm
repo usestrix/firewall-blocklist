@@ -8934,7 +8934,6 @@
 @logdna-web/shared	*	MAL-2026-10225	https://osv.dev/vulnerability/MAL-2026-10225
 @logdna-web/styles	*	MAL-2026-10226	https://osv.dev/vulnerability/MAL-2026-10226
 @logforge/pino-pretty-logger	*	MAL-2026-21999	https://osv.dev/vulnerability/MAL-2026-21999
-@logforge/pino-pretty-logger	2.1.0	MAL-0000-amazon-inspector-994ac7a35ce301b7	https://github.com/ossf/malicious-packages/blob/8446ed5942e12af14b820b572595cb9dfe088fb0/osv/malicious/npm/@logforge/pino-pretty-logger/MAL-0000-amazon-inspector-994ac7a35ce301b7.json
 @logistics-frontend/blocks	*	MAL-2022-390	https://osv.dev/vulnerability/MAL-2022-390
 @logistics-frontend/client-core	*	MAL-2022-391	https://osv.dev/vulnerability/MAL-2022-391
 @logistics-frontend/core	*	MAL-2022-392	https://osv.dev/vulnerability/MAL-2022-392
@@ -163506,13 +163505,6 @@ pino-pretty-kuiperbelt-vulcan-hugo	*	MAL-2025-188705	https://osv.dev/vulnerabili
 pino-pretty-less-janus-kastra	*	MAL-2025-146239	https://osv.dev/vulnerability/MAL-2025-146239
 pino-pretty-log	*	MAL-2026-2155	https://osv.dev/vulnerability/MAL-2026-2155
 pino-pretty-logger	*	MAL-2026-21070	https://osv.dev/vulnerability/MAL-2026-21070
-pino-pretty-logger	1.0.0	MAL-0000-amazon-inspector-bc813ce6d47629e1	https://github.com/ossf/malicious-packages/blob/8446ed5942e12af14b820b572595cb9dfe088fb0/osv/malicious/npm/pino-pretty-logger/MAL-0000-amazon-inspector-bc813ce6d47629e1.json
-pino-pretty-logger	1.0.1	MAL-0000-amazon-inspector-5a8fab22fe333c27	https://github.com/ossf/malicious-packages/blob/8446ed5942e12af14b820b572595cb9dfe088fb0/osv/malicious/npm/pino-pretty-logger/MAL-0000-amazon-inspector-5a8fab22fe333c27.json
-pino-pretty-logger	1.0.2	MAL-0000-amazon-inspector-db6e917269d81f56	https://github.com/ossf/malicious-packages/blob/8446ed5942e12af14b820b572595cb9dfe088fb0/osv/malicious/npm/pino-pretty-logger/MAL-0000-amazon-inspector-db6e917269d81f56.json
-pino-pretty-logger	1.0.3	MAL-0000-amazon-inspector-04a3d29908a858f0	https://github.com/ossf/malicious-packages/blob/8446ed5942e12af14b820b572595cb9dfe088fb0/osv/malicious/npm/pino-pretty-logger/MAL-0000-amazon-inspector-04a3d29908a858f0.json
-pino-pretty-logger	1.0.4	MAL-0000-amazon-inspector-eb05d756824632d8	https://github.com/ossf/malicious-packages/blob/8446ed5942e12af14b820b572595cb9dfe088fb0/osv/malicious/npm/pino-pretty-logger/MAL-0000-amazon-inspector-eb05d756824632d8.json
-pino-pretty-logger	1.0.6	MAL-0000-amazon-inspector-b5842e957a34ff98	https://github.com/ossf/malicious-packages/blob/8446ed5942e12af14b820b572595cb9dfe088fb0/osv/malicious/npm/pino-pretty-logger/MAL-0000-amazon-inspector-b5842e957a34ff98.json
-pino-pretty-logger	1.0.7	MAL-0000-amazon-inspector-97ea0ba76611542b	https://github.com/ossf/malicious-packages/blob/8446ed5942e12af14b820b572595cb9dfe088fb0/osv/malicious/npm/pino-pretty-logger/MAL-0000-amazon-inspector-97ea0ba76611542b.json
 pino-pretty-logs	1.0.7	MAL-2026-6862	https://osv.dev/vulnerability/MAL-2026-6862
 pino-pretty-logs	1.0.8	MAL-2026-6862	https://osv.dev/vulnerability/MAL-2026-6862
 pino-pretty-logs	1.1.0	MAL-2026-6862	https://osv.dev/vulnerability/MAL-2026-6862
@@ -233169,7 +233161,6 @@ xlsx-enhanced	*	MAL-2026-4802	https://osv.dev/vulnerability/MAL-2026-4802
 xlsx-to-json-lh	*	MAL-2025-39873	https://osv.dev/vulnerability/MAL-2025-39873
 xman-internal	*	MAL-2023-972	https://osv.dev/vulnerability/MAL-2023-972
 xmd-baileys	*	MAL-2026-17892	https://osv.dev/vulnerability/MAL-2026-17892
-xmd-baileys	1.0.33	MAL-0000-amazon-inspector-42e60b12180460f9	https://github.com/ossf/malicious-packages/blob/8446ed5942e12af14b820b572595cb9dfe088fb0/osv/malicious/npm/xmd-baileys/MAL-0000-amazon-inspector-42e60b12180460f9.json
 xmdzdom	*	MAL-2022-7282	https://osv.dev/vulnerability/MAL-2022-7282
 xmenddddl	999.999.999	MAL-2025-191603	https://osv.dev/vulnerability/MAL-2025-191603
 xml-aether-eleventy-apollo	*	MAL-2025-149727	https://osv.dev/vulnerability/MAL-2025-149727
@@ -237101,7 +237092,6 @@ yurukawa	*	MAL-2025-40677	https://osv.dev/vulnerability/MAL-2025-40677
 yusufputra	*	MAL-2025-172033	https://osv.dev/vulnerability/MAL-2025-172033
 yuuki-baileys	1.0.1	MAL-2026-19044	https://osv.dev/vulnerability/MAL-2026-19044
 yuuki-baileys	2.0.0	MAL-2026-19044	https://osv.dev/vulnerability/MAL-2026-19044
-yuuki-baileys	2.1.0	MAL-0000-amazon-inspector-3c712c3743af4445	https://github.com/ossf/malicious-packages/blob/8446ed5942e12af14b820b572595cb9dfe088fb0/osv/malicious/npm/yuuki-baileys/MAL-0000-amazon-inspector-3c712c3743af4445.json
 yuuki-baileys	2.1.0	MAL-2026-19044	https://osv.dev/vulnerability/MAL-2026-19044
 yux-utils	*	MAL-2025-4912	https://osv.dev/vulnerability/MAL-2025-4912
 yuxpje-devapp	*	MAL-2025-111403	https://osv.dev/vulnerability/MAL-2025-111403
@@ -239099,7 +239089,6 @@ zevairouter-cli	*	MAL-2026-20519	https://osv.dev/vulnerability/MAL-2026-20519
 zevkstacmkonlfdu	*	MAL-2022-7386	https://osv.dev/vulnerability/MAL-2022-7386
 zexxo-baileys	1.1.1	MAL-2026-19048	https://osv.dev/vulnerability/MAL-2026-19048
 zexxo-baileys	1.1.2	MAL-2026-19048	https://osv.dev/vulnerability/MAL-2026-19048
-zexxo-baileys	1.1.3	MAL-0000-amazon-inspector-aaceccff77a078ff	https://github.com/ossf/malicious-packages/blob/8446ed5942e12af14b820b572595cb9dfe088fb0/osv/malicious/npm/zexxo-baileys/MAL-0000-amazon-inspector-aaceccff77a078ff.json
 zexxo-baileys	1.1.3	MAL-2026-19048	https://osv.dev/vulnerability/MAL-2026-19048
 zexxo-baileys	1.2.1	MAL-2026-19048	https://osv.dev/vulnerability/MAL-2026-19048
 zexxo-baileys	1.2.2	MAL-2026-19048	https://osv.dev/vulnerability/MAL-2026-19048
