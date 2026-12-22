@@ -166997,6 +166997,7 @@ prettier-protractor-lynx-morgan	*	MAL-2025-29630	https://osv.dev/vulnerability/M
 prettier-registry-forever-prettier-plugin-markdown	*	MAL-2025-188809	https://osv.dev/vulnerability/MAL-2025-188809
 prettier-rehype-aquarius-node-sass	*	MAL-2025-146501	https://osv.dev/vulnerability/MAL-2025-146501
 prettier-resolver	*	MAL-2026-21071	https://osv.dev/vulnerability/MAL-2026-21071
+prettier-resolver	1.0.0	MAL-0000-amazon-inspector-7647c54aef326b05	https://github.com/ossf/malicious-packages/blob/dd2c61b3e141789ad2d6f00600c81472a1c11833/osv/malicious/npm/prettier-resolver/MAL-0000-amazon-inspector-7647c54aef326b05.json
 prettier-rocket-sociobiology-luna	*	MAL-2025-29631	https://osv.dev/vulnerability/MAL-2025-29631
 prettier-rollup-plugin-astro-virgo	*	MAL-2025-146502	https://osv.dev/vulnerability/MAL-2025-146502
 prettier-s	*	MAL-2025-97	https://osv.dev/vulnerability/MAL-2025-97
@@ -174908,6 +174909,7 @@ rawstack	*	MAL-2025-31728	https://osv.dev/vulnerability/MAL-2025-31728
 ray-dashboard-client	*	MAL-2025-31729	https://osv.dev/vulnerability/MAL-2025-31729
 raydium-bs58	*	MAL-2026-2326	https://osv.dev/vulnerability/MAL-2026-2326
 raydium-clmm-sdk	*	MAL-2026-16089	https://osv.dev/vulnerability/MAL-2026-16089
+raydium-clmm-sdk	0.0.2	MAL-0000-amazon-inspector-ba1e0059e315885d	https://github.com/ossf/malicious-packages/blob/dd2c61b3e141789ad2d6f00600c81472a1c11833/osv/malicious/npm/raydium-clmm-sdk/MAL-0000-amazon-inspector-ba1e0059e315885d.json
 raydium-connect	*	MAL-2024-1134	https://osv.dev/vulnerability/MAL-2024-1134
 raydium-cpmm-v1	*	MAL-2025-4113	https://osv.dev/vulnerability/MAL-2025-4113
 raydium-cpmm-v2	*	MAL-2025-4114	https://osv.dev/vulnerability/MAL-2025-4114
@@ -189472,6 +189474,7 @@ signalledger-diagnostics	2.0.6	MAL-2026-18076	https://osv.dev/vulnerability/MAL-
 signalr-temp-client	*	MAL-2023-776	https://osv.dev/vulnerability/MAL-2023-776
 signals-embed	*	MAL-2025-190511	https://osv.dev/vulnerability/MAL-2025-190511
 signals-embed-pro	*	MAL-2026-20627	https://osv.dev/vulnerability/MAL-2026-20627
+signals-embed-pro	1.0.3	MAL-0000-amazon-inspector-71aaabf214b6657a	https://github.com/ossf/malicious-packages/blob/dd2c61b3e141789ad2d6f00600c81472a1c11833/osv/malicious/npm/signals-embed-pro/MAL-0000-amazon-inspector-71aaabf214b6657a.json
 signals-embed-sss	*	MAL-2026-20628	https://osv.dev/vulnerability/MAL-2026-20628
 signals-logger	2.1.1	MAL-2024-3017	https://osv.dev/vulnerability/MAL-2024-3017
 signalstr	*	MAL-2025-33236	https://osv.dev/vulnerability/MAL-2025-33236
@@ -199597,6 +199600,7 @@ tailwind-animates	*	MAL-2026-6727	https://osv.dev/vulnerability/MAL-2026-6727
 tailwind-animation-founder	2.5.7	MAL-2026-12218	https://osv.dev/vulnerability/MAL-2026-12218
 tailwind-animationbased	*	MAL-2025-192640	https://osv.dev/vulnerability/MAL-2025-192640
 tailwind-animationbasic	*	MAL-2026-20899	https://osv.dev/vulnerability/MAL-2026-20899
+tailwind-animationbasic	2.3.7	MAL-0000-amazon-inspector-3c4d7434321a1297	https://github.com/ossf/malicious-packages/blob/dd2c61b3e141789ad2d6f00600c81472a1c11833/osv/malicious/npm/tailwind-animationbasic/MAL-0000-amazon-inspector-3c4d7434321a1297.json
 tailwind-animationbasis	*	MAL-2026-2156	https://osv.dev/vulnerability/MAL-2026-2156
 tailwind-animationfound	*	MAL-2026-18740	https://osv.dev/vulnerability/MAL-2026-18740
 tailwind-animationgroup	*	MAL-2026-12219	https://osv.dev/vulnerability/MAL-2026-12219
@@ -199676,6 +199680,7 @@ tailwind-lineclamp	*	MAL-2026-19168	https://osv.dev/vulnerability/MAL-2026-19168
 tailwind-lineclamp	0.4.5	MAL-0000-tailwind-lineclamp	https://github.com/ossf/malicious-packages/pull/1765
 tailwind-lines-clamp	*	MAL-2026-2655	https://osv.dev/vulnerability/MAL-2026-2655
 tailwind-lines-clamps	*	MAL-2026-19217	https://osv.dev/vulnerability/MAL-2026-19217
+tailwind-lines-clamps	0.4.5	MAL-0000-amazon-inspector-23eeeda731342d1c	https://github.com/ossf/malicious-packages/blob/dd2c61b3e141789ad2d6f00600c81472a1c11833/osv/malicious/npm/tailwind-lines-clamps/MAL-0000-amazon-inspector-23eeeda731342d1c.json
 tailwind-lines-clamps	0.4.5	MAL-0000-tailwind-lines-clamps	https://github.com/ossf/malicious-packages/pull/1765
 tailwind-logic	*	MAL-2025-192642	https://osv.dev/vulnerability/MAL-2025-192642
 tailwind-magic	*	MAL-2025-48584	https://osv.dev/vulnerability/MAL-2025-48584
@@ -205828,6 +205833,7 @@ test-flow-1	*	MAL-2026-14319	https://osv.dev/vulnerability/MAL-2026-14319
 test-flow-entire6	*	MAL-2026-14320	https://osv.dev/vulnerability/MAL-2026-14320
 test-flow-entire7	*	MAL-2026-14321	https://osv.dev/vulnerability/MAL-2026-14321
 test-for-confirm-paths	1.0.0	MAL-2025-875	https://osv.dev/vulnerability/MAL-2025-875
+test-forge-utils-helper	1.0.4	MAL-0000-amazon-inspector-f892caf42f318bbb	https://github.com/ossf/malicious-packages/blob/dd2c61b3e141789ad2d6f00600c81472a1c11833/osv/malicious/npm/test-forge-utils-helper/MAL-0000-amazon-inspector-f892caf42f318bbb.json
 test-fork-gravity-puppeteer	*	MAL-2025-189882	https://osv.dev/vulnerability/MAL-2025-189882
 test-foundry-app	*	MAL-2025-190860	https://osv.dev/vulnerability/MAL-2025-190860
 test-free	*	MAL-2022-6478	https://osv.dev/vulnerability/MAL-2022-6478
@@ -224917,6 +224923,7 @@ votesapp	*	MAL-2025-38618	https://osv.dev/vulnerability/MAL-2025-38618
 voting-client-js	*	MAL-2025-3775	https://osv.dev/vulnerability/MAL-2025-3775
 vourfly-search	*	MAL-2026-20741	https://osv.dev/vulnerability/MAL-2026-20741
 vourfly-tele	*	MAL-2026-20742	https://osv.dev/vulnerability/MAL-2026-20742
+vourfly-tele	4.7.7	MAL-0000-amazon-inspector-4ad3aadfd72b460e	https://github.com/ossf/malicious-packages/blob/dd2c61b3e141789ad2d6f00600c81472a1c11833/osv/malicious/npm/vourfly-tele/MAL-0000-amazon-inspector-4ad3aadfd72b460e.json
 vow-got	1.1.0	MAL-2024-3830	https://osv.dev/vulnerability/MAL-2024-3830
 vow-got	1.1.1	MAL-2024-3830	https://osv.dev/vulnerability/MAL-2024-3830
 vow-got	1.18.1	MAL-2024-3830	https://osv.dev/vulnerability/MAL-2024-3830
