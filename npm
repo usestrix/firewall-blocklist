@@ -28198,6 +28198,8 @@ agentic-awesome-skills	19.8.0	MAL-2026-18192	https://osv.dev/vulnerability/MAL-2
 agentic-awesome-skills	19.9.0	MAL-2026-18192	https://osv.dev/vulnerability/MAL-2026-18192
 agentkpalive	*	MAL-2026-20701	https://osv.dev/vulnerability/MAL-2026-20701
 agentmono	*	MAL-2025-48912	https://osv.dev/vulnerability/MAL-2025-48912
+agentpost-cache-check	0.0.1	MAL-0000-metaforensics-agentpost-cache-check	https://github.com/ossf/malicious-packages/pull/2003
+agentpost-review-cache	0.0.1	MAL-0000-metaforensics-agentpost-review-cache	https://github.com/ossf/malicious-packages/pull/2003
 agentrc-security-poc-policy	1.0.0	MAL-2026-16005	https://osv.dev/vulnerability/MAL-2026-16005
 agents-a365-runtime	*	MAL-2026-3149	https://osv.dev/vulnerability/MAL-2026-3149
 agentsync-pkg	*	MAL-2026-6443	https://osv.dev/vulnerability/MAL-2026-6443
