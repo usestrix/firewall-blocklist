@@ -12211,7 +12211,7 @@ pywurl	*	MAL-2023-5832	https://osv.dev/vulnerability/MAL-2023-5832
 pywvirtual	*	MAL-2023-5833	https://osv.dev/vulnerability/MAL-2023-5833
 pywvisa	*	MAL-2023-5834	https://osv.dev/vulnerability/MAL-2023-5834
 pywvm	*	MAL-2023-5835	https://osv.dev/vulnerability/MAL-2023-5835
-pyxcp	0.31.1	MAL-0000-amazon-inspector-e6735900722e2b92	https://github.com/ossf/malicious-packages/blob/3e7e8a1b3445a89c26371eaa592aabc65b6438d2/osv/malicious/pypi/pyxcp/MAL-0000-amazon-inspector-e6735900722e2b92.json
+pyxcp	0.31.1	MAL-2026-22224	https://osv.dev/vulnerability/MAL-2026-22224
 pyxhttp	0.0.8	MAL-2025-41728	https://osv.dev/vulnerability/MAL-2025-41728
 pyximport	0.0.1	MAL-2025-191848	https://osv.dev/vulnerability/MAL-2025-191848
 pyyal	94.6	MAL-2024-10646	https://osv.dev/vulnerability/MAL-2024-10646
