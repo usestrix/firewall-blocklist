@@ -8385,7 +8385,7 @@ my-first-pypi-demo	0.0.3	MAL-2025-191651	https://osv.dev/vulnerability/MAL-2025-
 my-first-pypi-demo	0.0.4	MAL-2025-191651	https://osv.dev/vulnerability/MAL-2025-191651
 my-fun-tools	0.1.1	MAL-2025-6552	https://osv.dev/vulnerability/MAL-2025-6552
 my-fun-tools	0.1.2	MAL-2025-6552	https://osv.dev/vulnerability/MAL-2025-6552
-my-lib-management	1.2.0	MAL-0000-amazon-inspector-789576a28162af18	https://github.com/ossf/malicious-packages/blob/667a7ecd5cd20038a49b7d8fa43f939af218f18f/osv/malicious/pypi/my-lib-management/MAL-0000-amazon-inspector-789576a28162af18.json
+my-lib-management	1.2.0	MAL-2026-22217	https://osv.dev/vulnerability/MAL-2026-22217
 my-main-manager	1.0.11	MAL-2024-12308	https://osv.dev/vulnerability/MAL-2024-12308
 my-main-manager	1.0.12	MAL-2024-12308	https://osv.dev/vulnerability/MAL-2024-12308
 my-main-manager	1.0.8	MAL-2024-12308	https://osv.dev/vulnerability/MAL-2024-12308
@@ -17918,7 +17918,6 @@ zelixnitro	1.0	MAL-2024-6255	https://osv.dev/vulnerability/MAL-2024-6255
 zencleaner	1.0.0	MAL-2026-17629	https://osv.dev/vulnerability/MAL-2026-17629
 zencleaner	1.0.3	MAL-2026-17629	https://osv.dev/vulnerability/MAL-2026-17629
 zencleaner	1.0.3.1	MAL-2026-17629	https://osv.dev/vulnerability/MAL-2026-17629
-zennittts	0.1.0	MAL-0000-amazon-inspector-e52678f28661190f	https://github.com/ossf/malicious-packages/blob/667a7ecd5cd20038a49b7d8fa43f939af218f18f/osv/malicious/pypi/zennittts/MAL-0000-amazon-inspector-e52678f28661190f.json
 zennittts	0.1.0	MAL-2026-18151	https://osv.dev/vulnerability/MAL-2026-18151
 zenomenallib	2.7.0	MAL-2025-47814	https://osv.dev/vulnerability/MAL-2025-47814
 zero123	9.6	MAL-2024-11752	https://osv.dev/vulnerability/MAL-2024-11752
