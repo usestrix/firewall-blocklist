@@ -8387,11 +8387,9 @@ my-first-pypi-demo	0.0.3	MAL-2025-191651	https://osv.dev/vulnerability/MAL-2025-
 my-first-pypi-demo	0.0.4	MAL-2025-191651	https://osv.dev/vulnerability/MAL-2025-191651
 my-fun-tools	0.1.1	MAL-2025-6552	https://osv.dev/vulnerability/MAL-2025-6552
 my-fun-tools	0.1.2	MAL-2025-6552	https://osv.dev/vulnerability/MAL-2025-6552
-my-lib-management	1.0.0	MAL-0000-kam193-e024a0da6b04ec34	https://github.com/ossf/malicious-packages/blob/6f075ef55464b088640fe27d34d59746d90d4548/osv/malicious/pypi/my-lib-management/MAL-0000-kam193-e024a0da6b04ec34.json
-my-lib-management	1.1.0	MAL-0000-kam193-e024a0da6b04ec34	https://github.com/ossf/malicious-packages/blob/6f075ef55464b088640fe27d34d59746d90d4548/osv/malicious/pypi/my-lib-management/MAL-0000-kam193-e024a0da6b04ec34.json
-my-lib-management	1.2.0	MAL-0000-kam193-e024a0da6b04ec34	https://github.com/ossf/malicious-packages/blob/6f075ef55464b088640fe27d34d59746d90d4548/osv/malicious/pypi/my-lib-management/MAL-0000-kam193-e024a0da6b04ec34.json
+my-lib-management	1.0.0	MAL-2026-22217	https://osv.dev/vulnerability/MAL-2026-22217
+my-lib-management	1.1.0	MAL-2026-22217	https://osv.dev/vulnerability/MAL-2026-22217
 my-lib-management	1.2.0	MAL-2026-22217	https://osv.dev/vulnerability/MAL-2026-22217
-my-lib-management	1.2.1	MAL-0000-kam193-e024a0da6b04ec34	https://github.com/ossf/malicious-packages/blob/6f075ef55464b088640fe27d34d59746d90d4548/osv/malicious/pypi/my-lib-management/MAL-0000-kam193-e024a0da6b04ec34.json
 my-lib-management	1.2.1	MAL-2026-22217	https://osv.dev/vulnerability/MAL-2026-22217
 my-main-manager	1.0.11	MAL-2024-12308	https://osv.dev/vulnerability/MAL-2024-12308
 my-main-manager	1.0.12	MAL-2024-12308	https://osv.dev/vulnerability/MAL-2024-12308
