@@ -17713,8 +17713,7 @@ worldnex	2.0.1	MAL-2025-47813	https://osv.dev/vulnerability/MAL-2025-47813
 wouki-lipok	1.0.0	MAL-2026-20309	https://osv.dev/vulnerability/MAL-2026-20309
 wr-test	100.1337	MAL-2025-1008	https://osv.dev/vulnerability/MAL-2025-1008
 wr-test	101.1337	MAL-2025-1008	https://osv.dev/vulnerability/MAL-2025-1008
-wsebetvsex	1.2.0	MAL-0000-amazon-inspector-0f6e6ef0523bb4b2	https://github.com/ossf/malicious-packages/blob/a3e4114595ada8f61aa1ce639602d3c4f364f546/osv/malicious/pypi/wsebetvsex/MAL-0000-amazon-inspector-0f6e6ef0523bb4b2.json
-wsebetvsex	1.2.0	MAL-0000-kam193-3fdcb4cc2a07112f	https://github.com/ossf/malicious-packages/blob/a3e4114595ada8f61aa1ce639602d3c4f364f546/osv/malicious/pypi/wsebetvsex/MAL-0000-kam193-3fdcb4cc2a07112f.json
+wsebetvsex	1.2.0	MAL-2026-22269	https://osv.dev/vulnerability/MAL-2026-22269
 wue	1.0	MAL-2024-6215	https://osv.dev/vulnerability/MAL-2024-6215
 wweb	1.0.0	MAL-2024-10217	https://osv.dev/vulnerability/MAL-2024-10217
 wweb3	1.0.0	MAL-2024-10218	https://osv.dev/vulnerability/MAL-2024-10218
