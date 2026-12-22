@@ -719,6 +719,7 @@ asptcer	1.0.0	MAL-2024-12207	https://osv.dev/vulnerability/MAL-2024-12207
 asrdock	0.1.0	MAL-2026-18156	https://osv.dev/vulnerability/MAL-2026-18156
 asrloom	0.1.0	MAL-2026-18157	https://osv.dev/vulnerability/MAL-2026-18157
 assaulthimars	1.3.5	MAL-2024-11531	https://osv.dev/vulnerability/MAL-2024-11531
+assets-sync	0.1.0	MAL-0000-kam193-e19380c1883cf7c0	https://github.com/ossf/malicious-packages/blob/a8cc2de0e0a2a3754c3d0cda2cfb31aa2e8824c7/osv/malicious/pypi/assets-sync/MAL-0000-kam193-e19380c1883cf7c0.json
 assistant-threader	0.1	MAL-2024-12208	https://osv.dev/vulnerability/MAL-2024-12208
 assisting-threading	0.1	MAL-2024-12209	https://osv.dev/vulnerability/MAL-2024-12209
 assulthimars	1.3.5	MAL-2024-11532	https://osv.dev/vulnerability/MAL-2024-11532
