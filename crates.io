@@ -32,8 +32,8 @@ numkeys-node	1.1.0	MAL-2026-22108	https://osv.dev/vulnerability/MAL-2026-22108
 proc-macro-en	*	MAL-2026-14339	https://osv.dev/vulnerability/MAL-2026-14339
 proc-macro1	*	MAL-2026-14338	https://osv.dev/vulnerability/MAL-2026-14338
 proton-pfff	99.99.5	MAL-2026-6959	https://osv.dev/vulnerability/MAL-2026-6959
-pure-bigint-internal	1.150.0	MAL-0000-amazon-inspector-6582240332c3f776	https://github.com/ossf/malicious-packages/blob/5268f0425e25b8e950741f6e6e91f0596c8ea5af/osv/malicious/crates.io/pure_bigint_internal/MAL-0000-amazon-inspector-6582240332c3f776.json
-pyapi	0.1.1	MAL-0000-amazon-inspector-e51f8c4c66c313c4	https://github.com/ossf/malicious-packages/blob/5268f0425e25b8e950741f6e6e91f0596c8ea5af/osv/malicious/crates.io/pyapi/MAL-0000-amazon-inspector-e51f8c4c66c313c4.json
+pure-bigint-internal	1.150.0	MAL-2026-22221	https://osv.dev/vulnerability/MAL-2026-22221
+pyapi	0.1.1	MAL-2026-22222	https://osv.dev/vulnerability/MAL-2026-22222
 replit_ruspty	1.0.0	MAL-2025-49350	https://osv.dev/vulnerability/MAL-2025-49350
 rustdecimal	*	MAL-2022-1	https://osv.dev/vulnerability/MAL-2022-1
 semantic-search-client	99.0.1	MAL-2026-3102	https://osv.dev/vulnerability/MAL-2026-3102
@@ -41,4 +41,4 @@ sharpnes	*	MAL-2026-17713	https://osv.dev/vulnerability/MAL-2026-17713
 supertag	99.1.1	MAL-2026-3129	https://osv.dev/vulnerability/MAL-2026-3129
 tessera-tool	0.1.0	MAL-2026-22197	https://osv.dev/vulnerability/MAL-2026-22197
 tinymember	*	MAL-2026-14340	https://osv.dev/vulnerability/MAL-2026-14340
-warm-cache	0.1.0	MAL-0000-amazon-inspector-9201044a10773c54	https://github.com/ossf/malicious-packages/blob/5268f0425e25b8e950741f6e6e91f0596c8ea5af/osv/malicious/crates.io/warm_cache/MAL-0000-amazon-inspector-9201044a10773c54.json
+warm-cache	0.1.0	MAL-2026-22223	https://osv.dev/vulnerability/MAL-2026-22223
