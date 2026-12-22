@@ -160476,7 +160476,7 @@ paradise_uhw53_2zc9s_ember	*	MAL-2025-28856	https://osv.dev/vulnerability/MAL-20
 paradise_w0wcx_mdc33_night	*	MAL-2025-28857	https://osv.dev/vulnerability/MAL-2025-28857
 paradise_ygvqn_nt521_iris	*	MAL-2025-28858	https://osv.dev/vulnerability/MAL-2025-28858
 paradise_zoa8c_q3ls4_dream	*	MAL-2025-28859	https://osv.dev/vulnerability/MAL-2025-28859
-paraglide	*	MAL-0000-ghsa-malware-762c4c2496d0681e	https://github.com/ossf/malicious-packages/blob/22ab6b0e3abcfff2eb11c920363575327478b5e5/osv/malicious/npm/paraglide/MAL-0000-ghsa-malware-762c4c2496d0681e.json
+paraglide	*	MAL-2026-22229	https://osv.dev/vulnerability/MAL-2026-22229
 paraglide-js	1.0.1	MAL-2026-11474	https://osv.dev/vulnerability/MAL-2026-11474
 parallax-browserify-event-inflation	*	MAL-2025-28860	https://osv.dev/vulnerability/MAL-2025-28860
 parallax-chakra-ui-cybernetics-unuk	*	MAL-2025-188552	https://osv.dev/vulnerability/MAL-2025-188552
