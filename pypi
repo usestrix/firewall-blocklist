@@ -11645,6 +11645,7 @@ pymem-win	1.14.1	MAL-2026-16128	https://osv.dev/vulnerability/MAL-2026-16128
 pymem-win	1.14.4	MAL-2026-16128	https://osv.dev/vulnerability/MAL-2026-16128
 pymem-win	1.14.5	MAL-2026-16128	https://osv.dev/vulnerability/MAL-2026-16128
 pymem-win	1.14.6	MAL-2026-16128	https://osv.dev/vulnerability/MAL-2026-16128
+pymilvus	3.0.6	MAL-0000-pymilvus	https://github.com/ossf/malicious-packages/pull/2004
 pymilvus	3.0.6	STRIX-MAL-pypi-pymilvus-3.0.6	https://github.com/usestrix/malicious-packages/blob/main/advisories/pypi/pymilvus/STRIX-MAL-pypi-pymilvus-3.0.6.json
 pyminor	*	MAL-2023-8582	https://osv.dev/vulnerability/MAL-2023-8582
 pymnemonic	1.1.2	MAL-2026-1438	https://osv.dev/vulnerability/MAL-2026-1438
