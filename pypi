@@ -4652,6 +4652,7 @@ faiss-cpu-avx512	1.9.3	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-162
 faiss-cpu-avx512	1.9.4	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-16203
 faiss-cpu-avx512	1.9.5	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-16203
 faiss-cpu-avx512	1.9.6	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-16203
+faiss-cpu-avx512	1.9.7	MAL-0000-amazon-inspector-7b4df8097c91576e	https://github.com/ossf/malicious-packages/blob/3fab7aa2b1f885e6e68b1966e28b16c2b9d85ec1/osv/malicious/pypi/faiss-cpu-avx512/MAL-0000-amazon-inspector-7b4df8097c91576e.json
 faiss-cpu-avx512	1.9.7	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-16203
 fake-usragent	1.5.2	MAL-2024-11589	https://osv.dev/vulnerability/MAL-2024-11589
 fake-usragent	1.5.3	MAL-2024-11589	https://osv.dev/vulnerability/MAL-2024-11589
