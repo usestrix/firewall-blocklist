@@ -28197,7 +28197,6 @@ agentic-awesome-skills	19.7.0	MAL-2026-18192	https://osv.dev/vulnerability/MAL-2
 agentic-awesome-skills	19.8.0	MAL-2026-18192	https://osv.dev/vulnerability/MAL-2026-18192
 agentic-awesome-skills	19.9.0	MAL-2026-18192	https://osv.dev/vulnerability/MAL-2026-18192
 agentkpalive	*	MAL-2026-20701	https://osv.dev/vulnerability/MAL-2026-20701
-agentkpalive	4.5.0	MAL-0000-amazon-inspector-6a9f479dc39e8189	https://github.com/ossf/malicious-packages/blob/0813bd2f913f67597a2c9b2b918b98b0dc33f1d7/osv/malicious/npm/agentkpalive/MAL-0000-amazon-inspector-6a9f479dc39e8189.json
 agentmono	*	MAL-2025-48912	https://osv.dev/vulnerability/MAL-2025-48912
 agentrc-security-poc-policy	1.0.0	MAL-2026-16005	https://osv.dev/vulnerability/MAL-2026-16005
 agents-a365-runtime	*	MAL-2026-3149	https://osv.dev/vulnerability/MAL-2026-3149
@@ -161740,7 +161739,6 @@ patron-pro	2.0.3	MAL-2026-19000	https://osv.dev/vulnerability/MAL-2026-19000
 patron-pro	2.1.0	MAL-2026-19000	https://osv.dev/vulnerability/MAL-2026-19000
 patron-pro	2.1.3	MAL-2026-19000	https://osv.dev/vulnerability/MAL-2026-19000
 patron-pro	2.1.4	MAL-2026-19000	https://osv.dev/vulnerability/MAL-2026-19000
-patron-pro	2.1.5	MAL-0000-amazon-inspector-d956e3c6897a5e91	https://github.com/ossf/malicious-packages/blob/0813bd2f913f67597a2c9b2b918b98b0dc33f1d7/osv/malicious/npm/patron-pro/MAL-0000-amazon-inspector-d956e3c6897a5e91.json
 patron-pro	2.1.5	MAL-2026-19000	https://osv.dev/vulnerability/MAL-2026-19000
 pattern-middleware	*	MAL-2022-5230	https://osv.dev/vulnerability/MAL-2022-5230
 pattern-picker	1.0.0	MAL-2025-1912	https://osv.dev/vulnerability/MAL-2025-1912
@@ -166535,7 +166533,6 @@ prashantpatel	*	MAL-2025-171726	https://osv.dev/vulnerability/MAL-2025-171726
 prashantsharma	*	MAL-2025-171727	https://osv.dev/vulnerability/MAL-2025-171727
 prastzy	*	MAL-2026-17448	https://osv.dev/vulnerability/MAL-2026-17448
 prastzyy	*	MAL-2026-17449	https://osv.dev/vulnerability/MAL-2026-17449
-prastzyy	1.0.0	MAL-0000-amazon-inspector-8881f1688507fbac	https://github.com/ossf/malicious-packages/blob/0813bd2f913f67597a2c9b2b918b98b0dc33f1d7/osv/malicious/npm/prastzyy/MAL-0000-amazon-inspector-8881f1688507fbac.json
 prathmeshox	*	MAL-2023-691	https://osv.dev/vulnerability/MAL-2023-691
 prathmi	*	MAL-2023-692	https://osv.dev/vulnerability/MAL-2023-692
 prathooi	*	MAL-2023-693	https://osv.dev/vulnerability/MAL-2023-693
@@ -173548,7 +173545,6 @@ queenjusmy-baileys-v1	1.0.1	MAL-2026-19003	https://osv.dev/vulnerability/MAL-202
 queenjusmy-baileys-v1	1.0.2	MAL-2026-19003	https://osv.dev/vulnerability/MAL-2026-19003
 queenjusmy-baileys-v1	1.0.3	MAL-2026-19003	https://osv.dev/vulnerability/MAL-2026-19003
 queenjusmy-baileys-v1	1.0.8	MAL-2026-19003	https://osv.dev/vulnerability/MAL-2026-19003
-queenjusmy-baileys-v1	1.0.9	MAL-0000-amazon-inspector-0f7d6b8626cae14c	https://github.com/ossf/malicious-packages/blob/0813bd2f913f67597a2c9b2b918b98b0dc33f1d7/osv/malicious/npm/queenjusmy-baileys-v1/MAL-0000-amazon-inspector-0f7d6b8626cae14c.json
 queenjusmy-baileys-v1	1.0.9	MAL-2026-19003	https://osv.dev/vulnerability/MAL-2026-19003
 queensu	*	MAL-2025-31273	https://osv.dev/vulnerability/MAL-2025-31273
 quercus-ginkgo-reeq	*	MAL-2025-31274	https://osv.dev/vulnerability/MAL-2025-31274
@@ -183521,7 +183517,6 @@ ryoucss	*	MAL-2025-32588	https://osv.dev/vulnerability/MAL-2025-32588
 rysewnplkutazmfc	*	MAL-2022-5887	https://osv.dev/vulnerability/MAL-2022-5887
 rysoupkizflktagx	*	MAL-2022-5888	https://osv.dev/vulnerability/MAL-2022-5888
 ryukini	*	MAL-2025-45937	https://osv.dev/vulnerability/MAL-2025-45937
-ryuubail	1.0.0	MAL-0000-amazon-inspector-08daf3e02484c651	https://github.com/ossf/malicious-packages/blob/0813bd2f913f67597a2c9b2b918b98b0dc33f1d7/osv/malicious/npm/ryuubail/MAL-0000-amazon-inspector-08daf3e02484c651.json
 ryuubail	1.0.0	MAL-2026-19012	https://osv.dev/vulnerability/MAL-2026-19012
 ryuzakil	*	MAL-2025-42075	https://osv.dev/vulnerability/MAL-2025-42075
 ryxdemsinpwqzujo	*	MAL-2022-5889	https://osv.dev/vulnerability/MAL-2022-5889
@@ -188439,7 +188434,6 @@ shadowmd	*	MAL-2026-17405	https://osv.dev/vulnerability/MAL-2026-17405
 shadowmd-baileys	*	MAL-2026-19014	https://osv.dev/vulnerability/MAL-2026-19014
 shadowx-baileys	*	MAL-0000-shadowx-baileys	https://github.com/ossf/malicious-packages/pull/1784
 shadowx-baileys	*	MAL-2026-19993	https://osv.dev/vulnerability/MAL-2026-19993
-shadowx-baileys	7.0.0-rc13-shadowx.2	MAL-0000-amazon-inspector-81fa2c182ce00e5c	https://github.com/ossf/malicious-packages/blob/0813bd2f913f67597a2c9b2b918b98b0dc33f1d7/osv/malicious/npm/shadowx-baileys/MAL-0000-amazon-inspector-81fa2c182ce00e5c.json
 shadowx-database	*	MAL-2026-20870	https://osv.dev/vulnerability/MAL-2026-20870
 shadowx-fbdl	*	MAL-2026-20871	https://osv.dev/vulnerability/MAL-2026-20871
 shadowx-fca	*	MAL-2026-13457	https://osv.dev/vulnerability/MAL-2026-13457
@@ -189470,9 +189464,6 @@ signalledger-diagnostics	2.0.6	MAL-2026-18076	https://osv.dev/vulnerability/MAL-
 signalr-temp-client	*	MAL-2023-776	https://osv.dev/vulnerability/MAL-2023-776
 signals-embed	*	MAL-2025-190511	https://osv.dev/vulnerability/MAL-2025-190511
 signals-embed-pro	*	MAL-2026-20627	https://osv.dev/vulnerability/MAL-2026-20627
-signals-embed-pro	1.2.1	MAL-0000-amazon-inspector-b4c0c8ffb908c994	https://github.com/ossf/malicious-packages/blob/0813bd2f913f67597a2c9b2b918b98b0dc33f1d7/osv/malicious/npm/signals-embed-pro/MAL-0000-amazon-inspector-b4c0c8ffb908c994.json
-signals-embed-pro	1.3.1	MAL-0000-amazon-inspector-e15989728a98963b	https://github.com/ossf/malicious-packages/blob/0813bd2f913f67597a2c9b2b918b98b0dc33f1d7/osv/malicious/npm/signals-embed-pro/MAL-0000-amazon-inspector-e15989728a98963b.json
-signals-embed-pro	1.3.8	MAL-0000-amazon-inspector-7133b7f73b6a1c28	https://github.com/ossf/malicious-packages/blob/0813bd2f913f67597a2c9b2b918b98b0dc33f1d7/osv/malicious/npm/signals-embed-pro/MAL-0000-amazon-inspector-7133b7f73b6a1c28.json
 signals-embed-sss	*	MAL-2026-20628	https://osv.dev/vulnerability/MAL-2026-20628
 signals-logger	2.1.1	MAL-2024-3017	https://osv.dev/vulnerability/MAL-2024-3017
 signalstr	*	MAL-2025-33236	https://osv.dev/vulnerability/MAL-2025-33236
@@ -191514,9 +191505,7 @@ skylen-baileys	7.6.8	MAL-2026-19017	https://osv.dev/vulnerability/MAL-2026-19017
 skylerss	2.0.0	MAL-2026-19018	https://osv.dev/vulnerability/MAL-2026-19018
 skylerss	2.0.1	MAL-2026-19018	https://osv.dev/vulnerability/MAL-2026-19018
 skylerss	2.0.2	MAL-2026-19018	https://osv.dev/vulnerability/MAL-2026-19018
-skylerss	2.0.3	MAL-0000-amazon-inspector-21e01019a91b9431	https://github.com/ossf/malicious-packages/blob/0813bd2f913f67597a2c9b2b918b98b0dc33f1d7/osv/malicious/npm/skylerss/MAL-0000-amazon-inspector-21e01019a91b9431.json
 skylerss	2.0.3	MAL-2026-19018	https://osv.dev/vulnerability/MAL-2026-19018
-skylerss	2.0.4	MAL-0000-amazon-inspector-a3860b4d2917348d	https://github.com/ossf/malicious-packages/blob/0813bd2f913f67597a2c9b2b918b98b0dc33f1d7/osv/malicious/npm/skylerss/MAL-0000-amazon-inspector-a3860b4d2917348d.json
 skylerss	2.0.4	MAL-2026-19018	https://osv.dev/vulnerability/MAL-2026-19018
 skyloftz	*	MAL-2025-33390	https://osv.dev/vulnerability/MAL-2025-33390
 skylon	*	MAL-2025-33391	https://osv.dev/vulnerability/MAL-2025-33391
