@@ -71321,10 +71321,9 @@ dsh-mobile-frpc-win32-arm64	0.72.0	MAL-2026-22187	https://osv.dev/vulnerability/
 dsh-moss-console	3.3.0	MAL-2026-18522	https://osv.dev/vulnerability/MAL-2026-18522
 dsh-moss-wallpaper	3.4.0	MAL-2026-18523	https://osv.dev/vulnerability/MAL-2026-18523
 dsh-native	1.4.1	MAL-2026-18315	https://osv.dev/vulnerability/MAL-2026-18315
-dsh-native-uia	0.10.4	MAL-0000-ghsa-malware-7776221f00223731	https://github.com/ossf/malicious-packages/blob/035094e53d0977bf96f56e3fdf2796680a5f364f/osv/malicious/npm/dsh-native-uia/MAL-0000-ghsa-malware-7776221f00223731.json
 dsh-native-uia	0.10.4	MAL-2026-22262	https://osv.dev/vulnerability/MAL-2026-22262
-dsh-native-uia	0.10.5	MAL-0000-ghsa-malware-7776221f00223731	https://github.com/ossf/malicious-packages/blob/035094e53d0977bf96f56e3fdf2796680a5f364f/osv/malicious/npm/dsh-native-uia/MAL-0000-ghsa-malware-7776221f00223731.json
-dsh-native-uia	0.10.6	MAL-0000-ghsa-malware-7776221f00223731	https://github.com/ossf/malicious-packages/blob/035094e53d0977bf96f56e3fdf2796680a5f364f/osv/malicious/npm/dsh-native-uia/MAL-0000-ghsa-malware-7776221f00223731.json
+dsh-native-uia	0.10.5	MAL-2026-22262	https://osv.dev/vulnerability/MAL-2026-22262
+dsh-native-uia	0.10.6	MAL-2026-22262	https://osv.dev/vulnerability/MAL-2026-22262
 dsh-notify-focus	0.5.0	MAL-2026-18748	https://osv.dev/vulnerability/MAL-2026-18748
 dsh-notify-focus	0.7.0	MAL-2026-18748	https://osv.dev/vulnerability/MAL-2026-18748
 dsh-notify-focus	0.7.1	MAL-2026-18748	https://osv.dev/vulnerability/MAL-2026-18748
