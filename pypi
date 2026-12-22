@@ -4612,7 +4612,6 @@ expect-tests	99.99.99	MAL-2026-18760	https://osv.dev/vulnerability/MAL-2026-1876
 expkg-am	0.0.3	MAL-2024-12268	https://osv.dev/vulnerability/MAL-2024-12268
 exporter-stackdriver	99.0	MAL-2024-5125	https://osv.dev/vulnerability/MAL-2024-5125
 extera-plugin-runtime	1.0.0	MAL-2026-18625	https://osv.dev/vulnerability/MAL-2026-18625
-extera-plugin-runtime	1.0.1	MAL-0000-amazon-inspector-46c19660496791dd	https://github.com/ossf/malicious-packages/blob/8c6e67158d21d4bb1b9a829f4d30a8de2c237327/osv/malicious/pypi/extera-plugin-runtime/MAL-0000-amazon-inspector-46c19660496791dd.json
 extera-plugin-runtime	1.0.1	MAL-2026-18625	https://osv.dev/vulnerability/MAL-2026-18625
 extera-runtime	1.1.0	MAL-2026-18633	https://osv.dev/vulnerability/MAL-2026-18633
 extra-huggingface	0.4.0	MAL-2026-6489	https://osv.dev/vulnerability/MAL-2026-6489
@@ -4650,12 +4649,9 @@ faiss-cpu-avx512	1.9.0	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-162
 faiss-cpu-avx512	1.9.1	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-16203
 faiss-cpu-avx512	1.9.2	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-16203
 faiss-cpu-avx512	1.9.3	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-16203
-faiss-cpu-avx512	1.9.4	MAL-0000-amazon-inspector-9faac3667de9274f	https://github.com/ossf/malicious-packages/blob/8c6e67158d21d4bb1b9a829f4d30a8de2c237327/osv/malicious/pypi/faiss-cpu-avx512/MAL-0000-amazon-inspector-9faac3667de9274f.json
 faiss-cpu-avx512	1.9.4	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-16203
-faiss-cpu-avx512	1.9.5	MAL-0000-amazon-inspector-749cfbed698037f2	https://github.com/ossf/malicious-packages/blob/8c6e67158d21d4bb1b9a829f4d30a8de2c237327/osv/malicious/pypi/faiss-cpu-avx512/MAL-0000-amazon-inspector-749cfbed698037f2.json
 faiss-cpu-avx512	1.9.5	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-16203
 faiss-cpu-avx512	1.9.6	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-16203
-faiss-cpu-avx512	1.9.7	MAL-0000-amazon-inspector-f2faab086a00023f	https://github.com/ossf/malicious-packages/blob/8c6e67158d21d4bb1b9a829f4d30a8de2c237327/osv/malicious/pypi/faiss-cpu-avx512/MAL-0000-amazon-inspector-f2faab086a00023f.json
 faiss-cpu-avx512	1.9.7	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-16203
 fake-usragent	1.5.2	MAL-2024-11589	https://osv.dev/vulnerability/MAL-2024-11589
 fake-usragent	1.5.3	MAL-2024-11589	https://osv.dev/vulnerability/MAL-2024-11589
@@ -17660,7 +17656,6 @@ wessycord	1.6.1	MAL-2024-6210	https://osv.dev/vulnerability/MAL-2024-6210
 wev3	1.0.0	MAL-2024-10215	https://osv.dev/vulnerability/MAL-2024-10215
 wev3-py	1.0.0	MAL-2024-10216	https://osv.dev/vulnerability/MAL-2024-10216
 whalebone7-poc	0.0.4	MAL-2025-3018	https://osv.dev/vulnerability/MAL-2025-3018
-whatalovelyday	1.0.5	MAL-0000-amazon-inspector-cab910d616a01c22	https://github.com/ossf/malicious-packages/blob/8c6e67158d21d4bb1b9a829f4d30a8de2c237327/osv/malicious/pypi/whatalovelyday/MAL-0000-amazon-inspector-cab910d616a01c22.json
 whatalovelyday	1.0.5	MAL-2026-22034	https://osv.dev/vulnerability/MAL-2026-22034
 whatsfly-labfox	0.2.0	MAL-2026-4776	https://osv.dev/vulnerability/MAL-2026-4776
 whatsfly-labfox	0.2.1	MAL-2026-4776	https://osv.dev/vulnerability/MAL-2026-4776
