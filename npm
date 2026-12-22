@@ -4586,6 +4586,9 @@
 @cygnus-dao/core	*	MAL-2026-19982	https://osv.dev/vulnerability/MAL-2026-19982
 @cygnus-finance/sdk	*	MAL-2026-19983	https://osv.dev/vulnerability/MAL-2026-19983
 @cygnusfi/sdk	*	MAL-2026-19984	https://osv.dev/vulnerability/MAL-2026-19984
+@cynb666/taffy-ver	1.0.10	MAL-0000-ghsa-malware-a624f7a8aafe715c	https://github.com/ossf/malicious-packages/blob/ab6e46157abbba0b58987fa94f6916ebbcb0dc09/osv/malicious/npm/@cynb666/taffy-ver/MAL-0000-ghsa-malware-a624f7a8aafe715c.json
+@cynb666/taffy-ver	1.0.8	MAL-0000-ghsa-malware-a624f7a8aafe715c	https://github.com/ossf/malicious-packages/blob/ab6e46157abbba0b58987fa94f6916ebbcb0dc09/osv/malicious/npm/@cynb666/taffy-ver/MAL-0000-ghsa-malware-a624f7a8aafe715c.json
+@cynb666/taffy-ver	1.0.9	MAL-0000-ghsa-malware-a624f7a8aafe715c	https://github.com/ossf/malicious-packages/blob/ab6e46157abbba0b58987fa94f6916ebbcb0dc09/osv/malicious/npm/@cynb666/taffy-ver/MAL-0000-ghsa-malware-a624f7a8aafe715c.json
 @d0ug_dc_1/fulfillment-cuprum-auth-widget	0.0.1	MAL-2026-21177	https://osv.dev/vulnerability/MAL-2026-21177
 @dadaai/common	*	MAL-2026-21659	https://osv.dev/vulnerability/MAL-2026-21659
 @daffaadev/baileys	1.0.1	MAL-2026-18813	https://osv.dev/vulnerability/MAL-2026-18813
@@ -39329,6 +39332,7 @@ b3dtiles-sample	*	MAL-2025-191507	https://osv.dev/vulnerability/MAL-2025-191507
 b3rnt7	*	MAL-2024-9127	https://osv.dev/vulnerability/MAL-2024-9127
 b4lesised	*	MAL-2022-1401	https://osv.dev/vulnerability/MAL-2022-1401
 b4n1-audit	0.3.3	MAL-2026-21748	https://osv.dev/vulnerability/MAL-2026-21748
+b4n1-secrets	0.1.5	MAL-0000-ghsa-malware-ef95dee4b4638609	https://github.com/ossf/malicious-packages/blob/ab6e46157abbba0b58987fa94f6916ebbcb0dc09/osv/malicious/npm/b4n1-secrets/MAL-0000-ghsa-malware-ef95dee4b4638609.json
 b5ffer-xor	*	MAL-2025-15277	https://osv.dev/vulnerability/MAL-2025-15277
 b64-svn	*	MAL-2023-119	https://osv.dev/vulnerability/MAL-2023-119
 ba-graphics	*	MAL-2024-11206	https://osv.dev/vulnerability/MAL-2024-11206
