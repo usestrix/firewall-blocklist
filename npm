@@ -192656,7 +192656,6 @@ socketon	1.8.3	MAL-2026-21905	https://osv.dev/vulnerability/MAL-2026-21905
 socketon	1.8.32	MAL-2026-21905	https://osv.dev/vulnerability/MAL-2026-21905
 socketon	1.8.4	MAL-2026-21905	https://osv.dev/vulnerability/MAL-2026-21905
 socketon	1.8.5	MAL-2026-21905	https://osv.dev/vulnerability/MAL-2026-21905
-socketon	1.8.6	MAL-0000-amazon-inspector-6bfd3449297facb5	https://github.com/ossf/malicious-packages/blob/456d88c3ebb0b4fdd59833ef1e030b29bc054490/osv/malicious/npm/socketon/MAL-0000-amazon-inspector-6bfd3449297facb5.json
 socketon	1.8.6	MAL-2026-21905	https://osv.dev/vulnerability/MAL-2026-21905
 socketon	1.8.7	MAL-2026-21905	https://osv.dev/vulnerability/MAL-2026-21905
 socketon	1.8.9	MAL-2026-21905	https://osv.dev/vulnerability/MAL-2026-21905
