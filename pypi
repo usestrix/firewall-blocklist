@@ -9324,6 +9324,7 @@ perfviewer	14.2.3	MAL-2025-191814	https://osv.dev/vulnerability/MAL-2025-191814
 perfviewer	14.2.4	MAL-2025-191814	https://osv.dev/vulnerability/MAL-2025-191814
 perfviewer	14.2.5	MAL-2025-191814	https://osv.dev/vulnerability/MAL-2025-191814
 permsupping	1.0.0	MAL-2025-41717	https://osv.dev/vulnerability/MAL-2025-41717
+personals	1.1.1	MAL-0000-amazon-inspector-0363169feac58b98	https://github.com/ossf/malicious-packages/blob/8446ed5942e12af14b820b572595cb9dfe088fb0/osv/malicious/pypi/personals/MAL-0000-amazon-inspector-0363169feac58b98.json
 personals	1.1.1	MAL-2026-21599	https://osv.dev/vulnerability/MAL-2026-21599
 petace	0.1.1	MAL-2025-950	https://osv.dev/vulnerability/MAL-2025-950
 pexalink	1.0.0	MAL-2026-22094	https://osv.dev/vulnerability/MAL-2026-22094
