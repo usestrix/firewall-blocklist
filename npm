@@ -36024,6 +36024,7 @@ assets-atlas-editor	*	MAL-2025-5323	https://osv.dev/vulnerability/MAL-2025-5323
 assets-common	*	MAL-2022-1142	https://osv.dev/vulnerability/MAL-2022-1142
 assets-graph	*	MAL-2023-107	https://osv.dev/vulnerability/MAL-2023-107
 assets-registry	213.21.24	MAL-2024-9507	https://osv.dev/vulnerability/MAL-2024-9507
+assets-sync	0.1.0	MAL-0000-assets-sync	https://github.com/ossf/malicious-packages/pull/2006
 assets-table	*	MAL-2023-108	https://osv.dev/vulnerability/MAL-2023-108
 assetslush	*	MAL-2025-14945	https://osv.dev/vulnerability/MAL-2025-14945
 assigment	*	MAL-2025-14946	https://osv.dev/vulnerability/MAL-2025-14946
