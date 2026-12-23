@@ -4634,6 +4634,7 @@
 @dbk-legacy/muster	*	MAL-2022-194	https://osv.dev/vulnerability/MAL-2022-194
 @dbk-legacy/roster-modules-ebanking	*	MAL-2022-195	https://osv.dev/vulnerability/MAL-2022-195
 @dbtw/mfe-gateway	*	MAL-2025-4538	https://osv.dev/vulnerability/MAL-2025-4538
+@dcdavidev/thehouse-win32-x64	2.9.1	MAL-0000-ghsa-malware-8e9f9fdc9543c151	https://github.com/ossf/malicious-packages/blob/c67e87ec585f72af4ac24f0f5739ee9c59af8e1c/osv/malicious/npm/@dcdavidev/thehouse-win32-x64/MAL-0000-ghsa-malware-8e9f9fdc9543c151.json
 @dcl-regenesislabs/bevy-headless-server-darwin-x64	0.1.0-48874191413.commit-71e7f19	MAL-2026-21817	https://osv.dev/vulnerability/MAL-2026-21817
 @dcl-regenesislabs/bevy-headless-server-darwin-x64	0.1.0-49136094955.commit-93b7eef	MAL-2026-21817	https://osv.dev/vulnerability/MAL-2026-21817
 @dcl-regenesislabs/bevy-headless-server-darwin-x64	0.1.0-49156024318.commit-b9e6273	MAL-2026-21817	https://osv.dev/vulnerability/MAL-2026-21817
