@@ -15564,8 +15564,14 @@ textwrap-toolkit-stager	1.0.0	MAL-2026-5722	https://osv.dev/vulnerability/MAL-20
 tf-nightly-2-0-preview	2.0.1	MAL-2025-41778	https://osv.dev/vulnerability/MAL-2025-41778
 tfit	3.2.0	MAL-2024-6132	https://osv.dev/vulnerability/MAL-2024-6132
 tfit	3.2.1	MAL-2024-6132	https://osv.dev/vulnerability/MAL-2024-6132
+tg-host-helper-99	0.2.1	MAL-0000-kam193-3023e155b0c99784	https://github.com/ossf/malicious-packages/blob/0915156151ac55f948034a520952be72c6874a97/osv/malicious/pypi/tg-host-helper-99/MAL-0000-kam193-3023e155b0c99784.json
+tg-host-helper-99	0.2.2	MAL-0000-kam193-3023e155b0c99784	https://github.com/ossf/malicious-packages/blob/0915156151ac55f948034a520952be72c6874a97/osv/malicious/pypi/tg-host-helper-99/MAL-0000-kam193-3023e155b0c99784.json
+tg-host-helper-99	0.2.3	MAL-0000-kam193-3023e155b0c99784	https://github.com/ossf/malicious-packages/blob/0915156151ac55f948034a520952be72c6874a97/osv/malicious/pypi/tg-host-helper-99/MAL-0000-kam193-3023e155b0c99784.json
+tg-host-helper-99	0.2.4	MAL-0000-kam193-3023e155b0c99784	https://github.com/ossf/malicious-packages/blob/0915156151ac55f948034a520952be72c6874a97/osv/malicious/pypi/tg-host-helper-99/MAL-0000-kam193-3023e155b0c99784.json
+tg-host-helper-99	0.2.5	MAL-0000-kam193-3023e155b0c99784	https://github.com/ossf/malicious-packages/blob/0915156151ac55f948034a520952be72c6874a97/osv/malicious/pypi/tg-host-helper-99/MAL-0000-kam193-3023e155b0c99784.json
 tg-hosting-utils	0.1.5	MAL-2026-22207	https://osv.dev/vulnerability/MAL-2026-22207
 tg-hosting-utils	0.1.7	MAL-2026-22207	https://osv.dev/vulnerability/MAL-2026-22207
+tg-sync-flash-88	1.0.0	MAL-0000-kam193-3368cfc046dec4fa	https://github.com/ossf/malicious-packages/blob/0915156151ac55f948034a520952be72c6874a97/osv/malicious/pypi/tg-sync-flash-88/MAL-0000-kam193-3368cfc046dec4fa.json
 tgeffect	1.1.0	MAL-2025-191897	https://osv.dev/vulnerability/MAL-2025-191897
 tgeffect	1.1.2	MAL-2025-191897	https://osv.dev/vulnerability/MAL-2025-191897
 tgeffect	1.1.3	MAL-2025-191897	https://osv.dev/vulnerability/MAL-2025-191897
