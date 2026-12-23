@@ -19281,6 +19281,7 @@
 @xz-bails/baileys	*	MAL-2026-20340	https://osv.dev/vulnerability/MAL-2026-20340
 @xzips/baileys	*	MAL-2026-21180	https://osv.dev/vulnerability/MAL-2026-21180
 @xzips/baileyz	*	MAL-2026-21181	https://osv.dev/vulnerability/MAL-2026-21181
+@xzipss/baileys	*	MAL-0000-ghsa-malware-c5a84f4aaf2234f0	https://github.com/ossf/malicious-packages/blob/40cad2026ee74d9cc0d697af0651a1b88bca56c7/osv/malicious/npm/@xzipss/baileys/MAL-0000-ghsa-malware-c5a84f4aaf2234f0.json
 @xzipss/baileys	1.0.0	MAL-2026-22225	https://osv.dev/vulnerability/MAL-2026-22225
 @xzvbailss/baileys	*	MAL-2026-19946	https://osv.dev/vulnerability/MAL-2026-19946
 @xzvbailss/xz-protect	*	MAL-2026-19965	https://osv.dev/vulnerability/MAL-2026-19965
@@ -197967,6 +197968,7 @@ supun-ai	*	MAL-2026-22208	https://osv.dev/vulnerability/MAL-2026-22208
 supun-bailey-vip	*	MAL-2026-20840	https://osv.dev/vulnerability/MAL-2026-20840
 supun-baileys	*	MAL-2026-675	https://osv.dev/vulnerability/MAL-2026-675
 supun-baileyz	*	MAL-2026-19019	https://osv.dev/vulnerability/MAL-2026-19019
+supunfernando-baileys	*	MAL-0000-ghsa-malware-40283cb6f8ab6a94	https://github.com/ossf/malicious-packages/blob/40cad2026ee74d9cc0d697af0651a1b88bca56c7/osv/malicious/npm/supunfernando-baileys/MAL-0000-ghsa-malware-40283cb6f8ab6a94.json
 supunfernando-baileys	0.0.16	MAL-2026-22227	https://osv.dev/vulnerability/MAL-2026-22227
 supunfernando-baileys	0.0.17	MAL-2026-22227	https://osv.dev/vulnerability/MAL-2026-22227
 supunfernando-baileys	0.0.18	MAL-2026-22227	https://osv.dev/vulnerability/MAL-2026-22227
@@ -205910,6 +205912,7 @@ test-flow-1	*	MAL-2026-14319	https://osv.dev/vulnerability/MAL-2026-14319
 test-flow-entire6	*	MAL-2026-14320	https://osv.dev/vulnerability/MAL-2026-14320
 test-flow-entire7	*	MAL-2026-14321	https://osv.dev/vulnerability/MAL-2026-14321
 test-for-confirm-paths	1.0.0	MAL-2025-875	https://osv.dev/vulnerability/MAL-2025-875
+test-forge-utils-helper	*	MAL-0000-ghsa-malware-8b12ba19edb4ef2a	https://github.com/ossf/malicious-packages/blob/40cad2026ee74d9cc0d697af0651a1b88bca56c7/osv/malicious/npm/test-forge-utils-helper/MAL-0000-ghsa-malware-8b12ba19edb4ef2a.json
 test-forge-utils-helper	1.0.4	MAL-2026-22230	https://osv.dev/vulnerability/MAL-2026-22230
 test-fork-gravity-puppeteer	*	MAL-2025-189882	https://osv.dev/vulnerability/MAL-2025-189882
 test-foundry-app	*	MAL-2025-190860	https://osv.dev/vulnerability/MAL-2025-190860
