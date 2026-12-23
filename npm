@@ -18338,6 +18338,7 @@
 @vinzsocket/baileys	3.3.13	MAL-2026-18909	https://osv.dev/vulnerability/MAL-2026-18909
 @vinzzofficial/baileys	1.0.0	MAL-2026-18910	https://osv.dev/vulnerability/MAL-2026-18910
 @vinzzofficial/baileys	1.0.1	MAL-2026-18910	https://osv.dev/vulnerability/MAL-2026-18910
+@vinzzstarid/baileys	7.0.4	MAL-0000-amazon-inspector-468a650c4172e21a	https://github.com/ossf/malicious-packages/blob/7955617670ddc195b21779e11f01d57161c9a19a/osv/malicious/npm/@vinzzstarid/baileys/MAL-0000-amazon-inspector-468a650c4172e21a.json
 @violetix/baileys	0.0.0-stage	MAL-2026-18911	https://osv.dev/vulnerability/MAL-2026-18911
 @violetix/baileys	0.3.18	MAL-2026-18911	https://osv.dev/vulnerability/MAL-2026-18911
 @violetix/baileys	0.4.0	MAL-2026-18911	https://osv.dev/vulnerability/MAL-2026-18911
