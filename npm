@@ -205586,6 +205586,9 @@ terminati	*	MAL-2025-34724	https://osv.dev/vulnerability/MAL-2025-34724
 termly-namespace	*	MAL-2026-11395	https://osv.dev/vulnerability/MAL-2026-11395
 termonate	*	MAL-2025-34725	https://osv.dev/vulnerability/MAL-2025-34725
 termsat	*	MAL-2025-34726	https://osv.dev/vulnerability/MAL-2025-34726
+termtint	1.0.0	MAL-0000-ghsa-malware-47b0f856888d0f56	https://github.com/ossf/malicious-packages/blob/888034ddf02f33f577c0d8abfc2fc414c3e4b9a6/osv/malicious/npm/termtint/MAL-0000-ghsa-malware-47b0f856888d0f56.json
+termtint	1.0.1	MAL-0000-ghsa-malware-47b0f856888d0f56	https://github.com/ossf/malicious-packages/blob/888034ddf02f33f577c0d8abfc2fc414c3e4b9a6/osv/malicious/npm/termtint/MAL-0000-ghsa-malware-47b0f856888d0f56.json
+termtint	1.0.2	MAL-0000-ghsa-malware-47b0f856888d0f56	https://github.com/ossf/malicious-packages/blob/888034ddf02f33f577c0d8abfc2fc414c3e4b9a6/osv/malicious/npm/termtint/MAL-0000-ghsa-malware-47b0f856888d0f56.json
 tern-caf	*	MAL-2025-34727	https://osv.dev/vulnerability/MAL-2025-34727
 tern-cafe	*	MAL-2025-34728	https://osv.dev/vulnerability/MAL-2025-34728
 tern_from_ts	*	MAL-2025-34729	https://osv.dev/vulnerability/MAL-2025-34729
