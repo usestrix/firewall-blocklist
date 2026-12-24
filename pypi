@@ -13201,6 +13201,7 @@ saql4l	1.0.5	MAL-2026-21086	https://osv.dev/vulnerability/MAL-2026-21086
 saql4l	1.1.0	MAL-2026-21086	https://osv.dev/vulnerability/MAL-2026-21086
 saql4l	1.1.1	MAL-2026-21086	https://osv.dev/vulnerability/MAL-2026-21086
 saql4l	1.1.3	MAL-2026-21086	https://osv.dev/vulnerability/MAL-2026-21086
+saql4l	1.3.0	MAL-0000-amazon-inspector-90af11590b437075	https://github.com/ossf/malicious-packages/blob/726fb7ad4fb96b4fc7a868f4228a3e5eb590ae47/osv/malicious/pypi/saql4l/MAL-0000-amazon-inspector-90af11590b437075.json
 saywh11222	0.0.1	MAL-2024-9022	https://osv.dev/vulnerability/MAL-2024-9022
 saywh222	0.0.1	MAL-2024-9005	https://osv.dev/vulnerability/MAL-2024-9005
 saywhu	0.0.1	MAL-2024-9002	https://osv.dev/vulnerability/MAL-2024-9002
@@ -14688,6 +14689,7 @@ spaysrbx	0.3.0	MAL-2026-5334	https://osv.dev/vulnerability/MAL-2026-5334
 speakbench	0.1.0	MAL-2026-18166	https://osv.dev/vulnerability/MAL-2026-18166
 speaksocket	0.1.0	MAL-2026-18167	https://osv.dev/vulnerability/MAL-2026-18167
 spectrova	0.1.0	MAL-2026-19189	https://osv.dev/vulnerability/MAL-2026-19189
+speechenvoy	0.1.0	MAL-0000-amazon-inspector-f418bfd3981ea0a5	https://github.com/ossf/malicious-packages/blob/726fb7ad4fb96b4fc7a868f4228a3e5eb590ae47/osv/malicious/pypi/speechenvoy/MAL-0000-amazon-inspector-f418bfd3981ea0a5.json
 speechenvoy	0.1.0	MAL-2026-20719	https://osv.dev/vulnerability/MAL-2026-20719
 speechenvoy	0.2.0	MAL-2026-20719	https://osv.dev/vulnerability/MAL-2026-20719
 speechenvoy	0.2.1	MAL-2026-20719	https://osv.dev/vulnerability/MAL-2026-20719
@@ -17326,11 +17328,13 @@ voxeval	0.4.2	MAL-2026-17457	https://osv.dev/vulnerability/MAL-2026-17457
 voxeval	0.4.3	MAL-2026-17457	https://osv.dev/vulnerability/MAL-2026-17457
 voxeval	0.4.4	MAL-2026-17457	https://osv.dev/vulnerability/MAL-2026-17457
 voxeval	0.4.5	MAL-2026-17457	https://osv.dev/vulnerability/MAL-2026-17457
+voxgramasr	0.1.0	MAL-0000-amazon-inspector-c0a0cd6581d0514d	https://github.com/ossf/malicious-packages/blob/726fb7ad4fb96b4fc7a868f4228a3e5eb590ae47/osv/malicious/pypi/voxgramasr/MAL-0000-amazon-inspector-c0a0cd6581d0514d.json
 voxgramasr	0.1.0	MAL-2026-19191	https://osv.dev/vulnerability/MAL-2026-19191
 voxilaratts	0.1.0	MAL-2026-18150	https://osv.dev/vulnerability/MAL-2026-18150
 voxlane	0.1.0	MAL-2026-20721	https://osv.dev/vulnerability/MAL-2026-20721
 voxlane	0.2.0	MAL-2026-20721	https://osv.dev/vulnerability/MAL-2026-20721
 voxlane	0.2.1	MAL-2026-20721	https://osv.dev/vulnerability/MAL-2026-20721
+voxrelitts	0.1.0	MAL-0000-amazon-inspector-3a4dc932fab7d0a7	https://github.com/ossf/malicious-packages/blob/726fb7ad4fb96b4fc7a868f4228a3e5eb590ae47/osv/malicious/pypi/voxrelitts/MAL-0000-amazon-inspector-3a4dc932fab7d0a7.json
 voxrelitts	0.1.0	MAL-2026-19192	https://osv.dev/vulnerability/MAL-2026-19192
 voxweaver	0.1.0	MAL-2026-18176	https://osv.dev/vulnerability/MAL-2026-18176
 vper	*	MAL-2023-2348	https://osv.dev/vulnerability/MAL-2023-2348
@@ -17416,6 +17420,7 @@ watchitoring	0.1.1	MAL-2025-3015	https://osv.dev/vulnerability/MAL-2025-3015
 wave-opensdk	1.0.0	MAL-2024-12368	https://osv.dev/vulnerability/MAL-2024-12368
 waveferry	0.2.1	MAL-2026-20731	https://osv.dev/vulnerability/MAL-2026-20731
 waveferry	0.2.2	MAL-2026-20731	https://osv.dev/vulnerability/MAL-2026-20731
+wavforge	0.1.0	MAL-0000-amazon-inspector-492f2ba5c030f3b4	https://github.com/ossf/malicious-packages/blob/726fb7ad4fb96b4fc7a868f4228a3e5eb590ae47/osv/malicious/pypi/wavforge/MAL-0000-amazon-inspector-492f2ba5c030f3b4.json
 wavforge	0.1.0	MAL-2026-19193	https://osv.dev/vulnerability/MAL-2026-19193
 wavlathe	0.1.0	MAL-2026-20722	https://osv.dev/vulnerability/MAL-2026-20722
 wavlathe	0.2.0	MAL-2026-20722	https://osv.dev/vulnerability/MAL-2026-20722
