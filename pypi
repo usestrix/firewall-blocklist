@@ -15588,6 +15588,8 @@ tg-host-helper-99	0.2.4	MAL-2026-22298	https://osv.dev/vulnerability/MAL-2026-22
 tg-host-helper-99	0.2.5	MAL-2026-22298	https://osv.dev/vulnerability/MAL-2026-22298
 tg-hosting-utils	0.1.5	MAL-2026-22207	https://osv.dev/vulnerability/MAL-2026-22207
 tg-hosting-utils	0.1.7	MAL-2026-22207	https://osv.dev/vulnerability/MAL-2026-22207
+tg-pyhost-sync	0.1.0	MAL-0000-kam193-7fba94743d0dbefa	https://github.com/ossf/malicious-packages/blob/f3ee6001e7582f7b12b85a30ab9b5a790d2ab6b8/osv/malicious/pypi/tg-pyhost-sync/MAL-0000-kam193-7fba94743d0dbefa.json
+tg-pyhost-sync-2	0.1.0	MAL-0000-kam193-b9c28592a90f8fb1	https://github.com/ossf/malicious-packages/blob/f3ee6001e7582f7b12b85a30ab9b5a790d2ab6b8/osv/malicious/pypi/tg-pyhost-sync-2/MAL-0000-kam193-b9c28592a90f8fb1.json
 tg-sync-flash-88	1.0.0	MAL-2026-22299	https://osv.dev/vulnerability/MAL-2026-22299
 tg-sync-flash-90	0.1.0	MAL-2026-22300	https://osv.dev/vulnerability/MAL-2026-22300
 tg-sync-flash-90	0.1.1	MAL-2026-22300	https://osv.dev/vulnerability/MAL-2026-22300
