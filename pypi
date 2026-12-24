@@ -15572,7 +15572,7 @@ tg-cyber-sync-2	0.1.0	MAL-2026-22315	https://osv.dev/vulnerability/MAL-2026-2231
 tg-flash-cloud-100	0.1.0	MAL-2026-22316	https://osv.dev/vulnerability/MAL-2026-22316
 tg-flash-cloud-101	0.1.0	MAL-2026-22317	https://osv.dev/vulnerability/MAL-2026-22317
 tg-flash-cloud-102	0.1.0	MAL-2026-22318	https://osv.dev/vulnerability/MAL-2026-22318
-tg-flash-cloud-104	0.1.0	MAL-0000-kam193-7d02a88203dd2674	https://github.com/ossf/malicious-packages/blob/139c8101a7c55e9b96a2c91bf98d0e9c755d3854/osv/malicious/pypi/tg-flash-cloud-104/MAL-0000-kam193-7d02a88203dd2674.json
+tg-flash-cloud-104	0.1.0	MAL-2026-22323	https://osv.dev/vulnerability/MAL-2026-22323
 tg-flash-cloud-94	0.1.0	MAL-2026-22319	https://osv.dev/vulnerability/MAL-2026-22319
 tg-flash-cloud-94	0.1.1	MAL-2026-22319	https://osv.dev/vulnerability/MAL-2026-22319
 tg-flash-cloud-96	0.1.0	MAL-2026-22320	https://osv.dev/vulnerability/MAL-2026-22320
