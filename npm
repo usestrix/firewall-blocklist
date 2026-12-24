@@ -100030,6 +100030,7 @@ hazel-redshift-60dx	*	MAL-2025-22302	https://osv.dev/vulnerability/MAL-2025-2230
 hazel-vinegar-mx3y	*	MAL-2025-22303	https://osv.dev/vulnerability/MAL-2025-22303
 hazel-whiskey-l2ig	*	MAL-2025-22304	https://osv.dev/vulnerability/MAL-2025-22304
 hazel-windmill-tyeg	*	MAL-2025-22305	https://osv.dev/vulnerability/MAL-2025-22305
+hazelbrook-quartz	1.0.0	MAL-0000-hazelbrook-quartz	https://github.com/ossf/malicious-packages/pull/1988
 hazelreach-slate	1.0.0	MAL-2026-21976	https://osv.dev/vulnerability/MAL-2026-21976
 hazmat-cfr	1.0.0	MAL-2026-11465	https://osv.dev/vulnerability/MAL-2026-11465
 hb-analytics-js-sdk	*	MAL-2022-3570	https://osv.dev/vulnerability/MAL-2022-3570
@@ -182387,6 +182388,7 @@ routing-config	*	MAL-2025-4396	https://osv.dev/vulnerability/MAL-2025-4396
 routing-controls	*	MAL-2026-5635	https://osv.dev/vulnerability/MAL-2026-5635
 row5it	*	MAL-2025-32478	https://osv.dev/vulnerability/MAL-2025-32478
 rowanvale-mica	1.0.0	MAL-2026-21988	https://osv.dev/vulnerability/MAL-2026-21988
+rowanwick-agate	1.0.0	MAL-0000-rowanwick-agate	https://github.com/ossf/malicious-packages/pull/1988
 rowling	*	MAL-2025-32479	https://osv.dev/vulnerability/MAL-2025-32479
 rowshow	*	MAL-2025-32480	https://osv.dev/vulnerability/MAL-2025-32480
 rox-browser-test	*	MAL-2025-32481	https://osv.dev/vulnerability/MAL-2025-32481
