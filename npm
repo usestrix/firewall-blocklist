@@ -71378,6 +71378,7 @@ dsh-notify-focus	0.7.0	MAL-2026-18748	https://osv.dev/vulnerability/MAL-2026-187
 dsh-notify-focus	0.7.1	MAL-2026-18748	https://osv.dev/vulnerability/MAL-2026-18748
 dsh-pcwork	0.3.0	MAL-2026-21806	https://osv.dev/vulnerability/MAL-2026-21806
 dsh-plugin-blender-3d	0.2.1	MAL-2026-18321	https://osv.dev/vulnerability/MAL-2026-18321
+dsh-plugin-realtime-agent	0.0.3	MAL-0000-ghsa-malware-aa6a44e3e936af2e	https://github.com/ossf/malicious-packages/blob/0b77293b060cdb45d3a64f1f06556c48c5e8d480/osv/malicious/npm/dsh-plugin-realtime-agent/MAL-0000-ghsa-malware-aa6a44e3e936af2e.json
 dsh-purge	1.2.1	MAL-2026-18707	https://osv.dev/vulnerability/MAL-2026-18707
 dsh-qx-purge	2.2.1	MAL-2026-21832	https://osv.dev/vulnerability/MAL-2026-21832
 dsh-qx-purge	3.0.0	MAL-2026-21832	https://osv.dev/vulnerability/MAL-2026-21832
