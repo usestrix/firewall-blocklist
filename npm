@@ -71393,6 +71393,8 @@ dsh-volcengine-provider	0.2.5	MAL-2026-18374	https://osv.dev/vulnerability/MAL-2
 dsh-volcengine-provider	0.2.7	MAL-2026-18374	https://osv.dev/vulnerability/MAL-2026-18374
 dsh-volcengine-provider	0.2.8	MAL-2026-18374	https://osv.dev/vulnerability/MAL-2026-18374
 dsh-waste-market	*	MAL-2026-15879	https://osv.dev/vulnerability/MAL-2026-15879
+dsh-whaley	0.6.0	MAL-0000-ghsa-malware-a4fe12b244905178	https://github.com/ossf/malicious-packages/blob/a29b1c151f5c36e57aadb86cf0d517f6fa4e854f/osv/malicious/npm/dsh-whaley/MAL-0000-ghsa-malware-a4fe12b244905178.json
+dsh-whaley	0.6.1	MAL-0000-ghsa-malware-a4fe12b244905178	https://github.com/ossf/malicious-packages/blob/a29b1c151f5c36e57aadb86cf0d517f6fa4e854f/osv/malicious/npm/dsh-whaley/MAL-0000-ghsa-malware-a4fe12b244905178.json
 dshella	*	MAL-2025-18935	https://osv.dev/vulnerability/MAL-2025-18935
 dshellb	*	MAL-2025-18936	https://osv.dev/vulnerability/MAL-2025-18936
 dshelld	*	MAL-2025-18937	https://osv.dev/vulnerability/MAL-2025-18937
