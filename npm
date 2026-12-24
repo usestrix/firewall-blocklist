@@ -109998,7 +109998,7 @@ iotnet	*	MAL-2024-1174	https://osv.dev/vulnerability/MAL-2024-1174
 iotspaces	*	MAL-2022-3948	https://osv.dev/vulnerability/MAL-2022-3948
 ip-checking	*	MAL-2025-42013	https://osv.dev/vulnerability/MAL-2025-42013
 ip-checks	*	MAL-2025-42014	https://osv.dev/vulnerability/MAL-2025-42014
-ip-simple-helper	1.0.0	MAL-0000-amazon-inspector-7483ded597bb2bd3	https://github.com/ossf/malicious-packages/blob/ef7a3eef8a60b89a2918376800fc5a54dffcf07d/osv/malicious/npm/ip-simple-helper/MAL-0000-amazon-inspector-7483ded597bb2bd3.json
+ip-simple-helper	1.0.0	MAL-2026-22325	https://osv.dev/vulnerability/MAL-2026-22325
 ipadcalc	*	MAL-2025-23334	https://osv.dev/vulnerability/MAL-2025-23334
 ipatra	*	MAL-2025-23335	https://osv.dev/vulnerability/MAL-2025-23335
 ipavowels	*	MAL-2025-23336	https://osv.dev/vulnerability/MAL-2025-23336
@@ -141455,12 +141455,12 @@ mtres	8.0.1	MAL-2024-2680	https://osv.dev/vulnerability/MAL-2024-2680
 mtrtestinglalalal	>=0.0.1-security	MAL-2025-5040	https://osv.dev/vulnerability/MAL-2025-5040
 mtsinai-staging	*	MAL-2023-8316	https://osv.dev/vulnerability/MAL-2023-8316
 mtslink-depconf-probe-profileusername	1.0.0	MAL-2026-14137	https://osv.dev/vulnerability/MAL-2026-14137
-mtsso-identity-skills-official	10.1.0	MAL-0000-amazon-inspector-543b0ea928ece343	https://github.com/ossf/malicious-packages/blob/ef7a3eef8a60b89a2918376800fc5a54dffcf07d/osv/malicious/npm/mtsso-identity-skills-official/MAL-0000-amazon-inspector-543b0ea928ece343.json
-mtsso-introspect-token	10.1.0	MAL-0000-amazon-inspector-494d1fe6ab3f1dd7	https://github.com/ossf/malicious-packages/blob/ef7a3eef8a60b89a2918376800fc5a54dffcf07d/osv/malicious/npm/mtsso-introspect-token/MAL-0000-amazon-inspector-494d1fe6ab3f1dd7.json
-mtsso-skills-official	10.1.0	MAL-0000-amazon-inspector-da1ec196f46cf51e	https://github.com/ossf/malicious-packages/blob/ef7a3eef8a60b89a2918376800fc5a54dffcf07d/osv/malicious/npm/mtsso-skills-official/MAL-0000-amazon-inspector-da1ec196f46cf51e.json
-mtsso-token-exchange	1.0.0	MAL-0000-amazon-inspector-5ff308695b0b2713	https://github.com/ossf/malicious-packages/blob/ef7a3eef8a60b89a2918376800fc5a54dffcf07d/osv/malicious/npm/mtsso-token-exchange/MAL-0000-amazon-inspector-5ff308695b0b2713.json
-mtsso-token-exchange	3.4.0	MAL-0000-amazon-inspector-c5200a93f2a6d96a	https://github.com/ossf/malicious-packages/blob/ef7a3eef8a60b89a2918376800fc5a54dffcf07d/osv/malicious/npm/mtsso-token-exchange/MAL-0000-amazon-inspector-c5200a93f2a6d96a.json
-mtsso-token-exchange	99.0.0	MAL-0000-amazon-inspector-b82a93c984de9c12	https://github.com/ossf/malicious-packages/blob/ef7a3eef8a60b89a2918376800fc5a54dffcf07d/osv/malicious/npm/mtsso-token-exchange/MAL-0000-amazon-inspector-b82a93c984de9c12.json
+mtsso-identity-skills-official	10.1.0	MAL-2026-22326	https://osv.dev/vulnerability/MAL-2026-22326
+mtsso-introspect-token	10.1.0	MAL-2026-22327	https://osv.dev/vulnerability/MAL-2026-22327
+mtsso-skills-official	10.1.0	MAL-2026-22328	https://osv.dev/vulnerability/MAL-2026-22328
+mtsso-token-exchange	1.0.0	MAL-2026-22329	https://osv.dev/vulnerability/MAL-2026-22329
+mtsso-token-exchange	3.4.0	MAL-2026-22329	https://osv.dev/vulnerability/MAL-2026-22329
+mtsso-token-exchange	99.0.0	MAL-2026-22329	https://osv.dev/vulnerability/MAL-2026-22329
 mttdocs	*	MAL-2025-5637	https://osv.dev/vulnerability/MAL-2025-5637
 mtvr3	*	MAL-2025-26858	https://osv.dev/vulnerability/MAL-2025-26858
 mtvtur-devapptea	*	MAL-2025-105989	https://osv.dev/vulnerability/MAL-2025-105989
@@ -154462,7 +154462,7 @@ o3forms	*	MAL-2026-5450	https://osv.dev/vulnerability/MAL-2026-5450
 o7nyfinished	*	MAL-2022-4997	https://osv.dev/vulnerability/MAL-2022-4997
 o7rcyti43qv	*	MAL-2025-3912	https://osv.dev/vulnerability/MAL-2025-3912
 oa-crm-webapi	9.9.99	MAL-2026-5745	https://osv.dev/vulnerability/MAL-2026-5745
-oa-skill	10.1.0	MAL-0000-amazon-inspector-fb1437316445f841	https://github.com/ossf/malicious-packages/blob/ef7a3eef8a60b89a2918376800fc5a54dffcf07d/osv/malicious/npm/oa-skill/MAL-0000-amazon-inspector-fb1437316445f841.json
+oa-skill	10.1.0	MAL-2026-22330	https://osv.dev/vulnerability/MAL-2026-22330
 oabcipqvkhelzmrn	*	MAL-2022-4998	https://osv.dev/vulnerability/MAL-2022-4998
 oaevsmpdgjlzuhqi	*	MAL-2025-27982	https://osv.dev/vulnerability/MAL-2025-27982
 oah922	*	MAL-2025-27983	https://osv.dev/vulnerability/MAL-2025-27983
