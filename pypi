@@ -73,6 +73,7 @@ acme-widget-layout-utils	0.0.3	MAL-2026-5545	https://osv.dev/vulnerability/MAL-2
 acoustichub	0.1.0	MAL-2026-18155	https://osv.dev/vulnerability/MAL-2026-18155
 acousticpack	0.1.0	MAL-2026-18152	https://osv.dev/vulnerability/MAL-2026-18152
 acpi-tables	1.0.9	MAL-2026-876	https://osv.dev/vulnerability/MAL-2026-876
+acustoviasr	0.1.0	MAL-0000-amazon-inspector-66f018e376c1837b	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/acustoviasr/MAL-0000-amazon-inspector-66f018e376c1837b.json
 acustoviasr	0.1.0	MAL-2026-19199	https://osv.dev/vulnerability/MAL-2026-19199
 adad	*	MAL-2023-2476	https://osv.dev/vulnerability/MAL-2023-2476
 adafruit-display-text	1.0.0	MAL-2024-12187	https://osv.dev/vulnerability/MAL-2024-12187
@@ -391,6 +392,7 @@ alksdjpureranser	3.0.0	MAL-2025-6430	https://osv.dev/vulnerability/MAL-2025-6430
 alogithms	1.0.1	MAL-2026-20608	https://osv.dev/vulnerability/MAL-2026-20608
 alogithms	1.0.2	MAL-2026-20608	https://osv.dev/vulnerability/MAL-2026-20608
 alogithms	1.0.3	MAL-2026-20608	https://osv.dev/vulnerability/MAL-2026-20608
+alogrithms	1.0.0	MAL-0000-amazon-inspector-c5b182c52b7222c5	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/alogrithms/MAL-0000-amazon-inspector-c5b182c52b7222c5.json
 alogrithms	1.0.0	MAL-2026-20748	https://osv.dev/vulnerability/MAL-2026-20748
 alpha-booster	1.0	MAL-2025-6431	https://osv.dev/vulnerability/MAL-2025-6431
 alpha-booster	1.1	MAL-2025-6431	https://osv.dev/vulnerability/MAL-2025-6431
@@ -709,6 +711,7 @@ ase-jreq	0.0.3	MAL-2025-191684	https://osv.dev/vulnerability/MAL-2025-191684
 aseity	0.1.0	MAL-2026-17200	https://osv.dev/vulnerability/MAL-2026-17200
 aseitylab	0.1.0	MAL-2026-17240	https://osv.dev/vulnerability/MAL-2026-17240
 aseitylab	0.1.1	MAL-2026-17240	https://osv.dev/vulnerability/MAL-2026-17240
+ashcombe-conditions-parser	1.0.2	MAL-0000-amazon-inspector-8ec9dde4f6a5fbf6	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/ashcombe-conditions-parser/MAL-0000-amazon-inspector-8ec9dde4f6a5fbf6.json
 ashcombe-conditions-parser	1.0.2	MAL-2026-22102	https://osv.dev/vulnerability/MAL-2026-22102
 aslmutetion	98.7	MAL-2024-11529	https://osv.dev/vulnerability/MAL-2024-11529
 aslmutetion	99.7	MAL-2024-11529	https://osv.dev/vulnerability/MAL-2024-11529
@@ -719,6 +722,7 @@ asptcer	1.0.0	MAL-2024-12207	https://osv.dev/vulnerability/MAL-2024-12207
 asrdock	0.1.0	MAL-2026-18156	https://osv.dev/vulnerability/MAL-2026-18156
 asrloom	0.1.0	MAL-2026-18157	https://osv.dev/vulnerability/MAL-2026-18157
 assaulthimars	1.3.5	MAL-2024-11531	https://osv.dev/vulnerability/MAL-2024-11531
+assets-sync	0.1.0	MAL-0000-amazon-inspector-07e9c7299c7b67a3	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/assets-sync/MAL-0000-amazon-inspector-07e9c7299c7b67a3.json
 assets-sync	0.1.0	MAL-2026-22268	https://osv.dev/vulnerability/MAL-2026-22268
 assistant-threader	0.1	MAL-2024-12208	https://osv.dev/vulnerability/MAL-2024-12208
 assisting-threading	0.1	MAL-2024-12209	https://osv.dev/vulnerability/MAL-2024-12209
@@ -901,13 +905,16 @@ automsg	0.0.1	MAL-2024-9948	https://osv.dev/vulnerability/MAL-2024-9948
 autoreply	0.1.0	MAL-2026-20749	https://osv.dev/vulnerability/MAL-2026-20749
 autoreply	0.1.1	MAL-2026-20749	https://osv.dev/vulnerability/MAL-2026-20749
 autoreply	0.1.2	MAL-2026-20749	https://osv.dev/vulnerability/MAL-2026-20749
+autoreply	0.1.3	MAL-0000-amazon-inspector-ffcd44dfac4dd6bf	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/autoreply/MAL-0000-amazon-inspector-ffcd44dfac4dd6bf.json
 autoreply	0.1.3	MAL-2026-20749	https://osv.dev/vulnerability/MAL-2026-20749
 autoreply	0.1.4	MAL-2026-20749	https://osv.dev/vulnerability/MAL-2026-20749
 autoreply	0.1.5	MAL-2026-20749	https://osv.dev/vulnerability/MAL-2026-20749
 autoreply	0.1.6	MAL-2026-20749	https://osv.dev/vulnerability/MAL-2026-20749
 autoreply	0.1.7	MAL-2026-20749	https://osv.dev/vulnerability/MAL-2026-20749
 autoreply	0.1.8	MAL-2026-20749	https://osv.dev/vulnerability/MAL-2026-20749
+autoreply	0.1.9	MAL-0000-amazon-inspector-746c82cfbaa91246	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/autoreply/MAL-0000-amazon-inspector-746c82cfbaa91246.json
 autoreply	0.1.9	MAL-2026-20749	https://osv.dev/vulnerability/MAL-2026-20749
+autoreply	0.2.1	MAL-0000-amazon-inspector-c57a45832ede6f50	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/autoreply/MAL-0000-amazon-inspector-c57a45832ede6f50.json
 autoreply	0.2.1	MAL-2026-20749	https://osv.dev/vulnerability/MAL-2026-20749
 autorequirements	0.1.0	MAL-2024-4788	https://osv.dev/vulnerability/MAL-2024-4788
 avatar-handler	1.0.0	MAL-2025-191685	https://osv.dev/vulnerability/MAL-2025-191685
@@ -1589,7 +1596,9 @@ calcboxlite	1.0	MAL-2026-15488	https://osv.dev/vulnerability/MAL-2026-15488
 calccc	1.0.0	MAL-2024-12226	https://osv.dev/vulnerability/MAL-2024-12226
 calcnotepad	1.0.0	MAL-2024-12227	https://osv.dev/vulnerability/MAL-2024-12227
 calctestchristmas	1.0.0	MAL-2024-12228	https://osv.dev/vulnerability/MAL-2024-12228
+calculates	1.0.1	MAL-0000-amazon-inspector-455f1dea7e45300a	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/calculates/MAL-0000-amazon-inspector-455f1dea7e45300a.json
 calculates	1.0.1	MAL-2026-21000	https://osv.dev/vulnerability/MAL-2026-21000
+calculates	1.0.2	MAL-0000-amazon-inspector-e45bb9377c52f338	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/calculates/MAL-0000-amazon-inspector-e45bb9377c52f338.json
 calculates	1.0.2	MAL-2026-21000	https://osv.dev/vulnerability/MAL-2026-21000
 calculatingtime	0.1.0	MAL-2024-4843	https://osv.dev/vulnerability/MAL-2024-4843
 calculator-c08d6d50f5964131	1000.0.2	MAL-2024-12229	https://osv.dev/vulnerability/MAL-2024-12229
@@ -2858,6 +2867,7 @@ dash-grid-normalizer	0.0.4	MAL-2026-5725	https://osv.dev/vulnerability/MAL-2026-
 dash-grid-normalizer	0.0.5	MAL-2026-5725	https://osv.dev/vulnerability/MAL-2026-5725
 dashloom	1.0.0	MAL-2026-19202	https://osv.dev/vulnerability/MAL-2026-19202
 dashloom	1.1.0	MAL-2026-19202	https://osv.dev/vulnerability/MAL-2026-19202
+dashloom	1.1.1	MAL-0000-amazon-inspector-e57532e02b36fd83	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/dashloom/MAL-0000-amazon-inspector-e57532e02b36fd83.json
 dashloom	1.1.1	MAL-2026-19202	https://osv.dev/vulnerability/MAL-2026-19202
 data-harvester	0.3.1	MAL-2026-10191	https://osv.dev/vulnerability/MAL-2026-10191
 data-parser-utils	2.4.1	MAL-2026-10780	https://osv.dev/vulnerability/MAL-2026-10780
@@ -4561,6 +4571,7 @@ ethtoolz	1.0	MAL-2024-5120	https://osv.dev/vulnerability/MAL-2024-5120
 etlisalat	1.0	MAL-2024-5121	https://osv.dev/vulnerability/MAL-2024-5121
 etnsorflow	*	MAL-2023-1827	https://osv.dev/vulnerability/MAL-2023-1827
 ettherium	1.0.0	MAL-2024-10021	https://osv.dev/vulnerability/MAL-2024-10021
+eulaliatts	0.1.0	MAL-0000-amazon-inspector-ad2a7d28a4dc0572	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/eulaliatts/MAL-0000-amazon-inspector-ad2a7d28a4dc0572.json
 eulaliatts	0.1.0	MAL-2026-19179	https://osv.dev/vulnerability/MAL-2026-19179
 euler-sdk	1.0.0	MAL-2026-13730	https://osv.dev/vulnerability/MAL-2026-13730
 eutherium	1.0.0	MAL-2024-10022	https://osv.dev/vulnerability/MAL-2024-10022
@@ -4617,6 +4628,7 @@ exorigsim	0.1.0	MAL-2025-6501	https://osv.dev/vulnerability/MAL-2025-6501
 expect-tests	99.99.99	MAL-2026-18760	https://osv.dev/vulnerability/MAL-2026-18760
 expkg-am	0.0.3	MAL-2024-12268	https://osv.dev/vulnerability/MAL-2024-12268
 exporter-stackdriver	99.0	MAL-2024-5125	https://osv.dev/vulnerability/MAL-2024-5125
+extera-plugin-runtime	1.0.0	MAL-0000-amazon-inspector-52df620f2cbb8eef	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/extera-plugin-runtime/MAL-0000-amazon-inspector-52df620f2cbb8eef.json
 extera-plugin-runtime	1.0.0	MAL-2026-18625	https://osv.dev/vulnerability/MAL-2026-18625
 extera-plugin-runtime	1.0.1	MAL-2026-18625	https://osv.dev/vulnerability/MAL-2026-18625
 extera-runtime	1.1.0	MAL-2026-18633	https://osv.dev/vulnerability/MAL-2026-18633
@@ -4651,9 +4663,11 @@ faest	0.14.6	MAL-2024-12269	https://osv.dev/vulnerability/MAL-2024-12269
 fairness-bias	99.0.0	MAL-2026-2170	https://osv.dev/vulnerability/MAL-2026-2170
 fairseqn	92.6	MAL-2024-10585	https://osv.dev/vulnerability/MAL-2024-10585
 fairsequence	91.6	MAL-2024-10583	https://osv.dev/vulnerability/MAL-2024-10583
+faiss-cpu-avx512	1.9.0	MAL-0000-amazon-inspector-a225d1d93ce88765	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/faiss-cpu-avx512/MAL-0000-amazon-inspector-a225d1d93ce88765.json
 faiss-cpu-avx512	1.9.0	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-16203
 faiss-cpu-avx512	1.9.1	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-16203
 faiss-cpu-avx512	1.9.2	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-16203
+faiss-cpu-avx512	1.9.3	MAL-0000-amazon-inspector-3a6a947366be9bee	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/faiss-cpu-avx512/MAL-0000-amazon-inspector-3a6a947366be9bee.json
 faiss-cpu-avx512	1.9.3	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-16203
 faiss-cpu-avx512	1.9.4	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-16203
 faiss-cpu-avx512	1.9.5	MAL-2026-16203	https://osv.dev/vulnerability/MAL-2026-16203
@@ -4748,6 +4762,7 @@ fernets	0.0.1	MAL-2025-191728	https://osv.dev/vulnerability/MAL-2025-191728
 ferns	1.0	MAL-2024-5137	https://osv.dev/vulnerability/MAL-2024-5137
 ferqtrade	*	MAL-2023-1830	https://osv.dev/vulnerability/MAL-2023-1830
 ferretqueue	0.1.0	MAL-2026-18226	https://osv.dev/vulnerability/MAL-2026-18226
+ferrotts	0.1.0	MAL-0000-amazon-inspector-2d60f5e98b26bf66	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/ferrotts/MAL-0000-amazon-inspector-2d60f5e98b26bf66.json
 ferrotts	0.1.0	MAL-2026-19181	https://osv.dev/vulnerability/MAL-2026-19181
 fet	2.0.1	MAL-2025-41671	https://osv.dev/vulnerability/MAL-2025-41671
 fetch-data-api-syncapi	0.1.0	MAL-2026-3100	https://osv.dev/vulnerability/MAL-2026-3100
@@ -5091,6 +5106,7 @@ gandon-pidar1	1.0.0	MAL-2025-928	https://osv.dev/vulnerability/MAL-2025-928
 gangomodule	1.0.20	MAL-2026-2486	https://osv.dev/vulnerability/MAL-2026-2486
 gangomodule	1.0.37	MAL-2026-2486	https://osv.dev/vulnerability/MAL-2026-2486
 garviscope	0.1.0	MAL-2026-19183	https://osv.dev/vulnerability/MAL-2026-19183
+garvisometerui	0.1.0	MAL-0000-amazon-inspector-98ed90772411605d	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/garvisometerui/MAL-0000-amazon-inspector-98ed90772411605d.json
 garvisometerui	0.1.0	MAL-2026-19206	https://osv.dev/vulnerability/MAL-2026-19206
 garvisuite	0.1.0	MAL-2026-19184	https://osv.dev/vulnerability/MAL-2026-19184
 gate-apis	2.33.0	MAL-2026-2630	https://osv.dev/vulnerability/MAL-2026-2630
@@ -5262,7 +5278,9 @@ ggghhhrrr	0.1	MAL-2024-11600	https://osv.dev/vulnerability/MAL-2024-11600
 ggghhhrrr	0.3	MAL-2024-11600	https://osv.dev/vulnerability/MAL-2024-11600
 ggitpython	*	MAL-2023-1854	https://osv.dev/vulnerability/MAL-2023-1854
 gguf-accelerator	0.1.0	MAL-2026-20102	https://osv.dev/vulnerability/MAL-2026-20102
+ghraphy	1.0.1	MAL-0000-amazon-inspector-41d8771863d737bc	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/ghraphy/MAL-0000-amazon-inspector-41d8771863d737bc.json
 ghraphy	1.0.1	MAL-2026-21038	https://osv.dev/vulnerability/MAL-2026-21038
+ghraphy	1.0.2	MAL-0000-amazon-inspector-c9b2237fe733dd61	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/ghraphy/MAL-0000-amazon-inspector-c9b2237fe733dd61.json
 ghraphy	1.0.2	MAL-2026-21038	https://osv.dev/vulnerability/MAL-2026-21038
 ghraphy	1.0.3	MAL-2026-21038	https://osv.dev/vulnerability/MAL-2026-21038
 ghraphy	1.0.5	MAL-2026-21038	https://osv.dev/vulnerability/MAL-2026-21038
@@ -6613,6 +6631,7 @@ lib-1779997093-yjeeqn	1.0.0	MAL-2026-4861	https://osv.dev/vulnerability/MAL-2026
 lib-defender	0.5.0	MAL-2024-11625	https://osv.dev/vulnerability/MAL-2024-11625
 lib-defender	0.9.0	MAL-2024-11625	https://osv.dev/vulnerability/MAL-2024-11625
 lib-python-v1-1	1.1.0	MAL-2026-21801	https://osv.dev/vulnerability/MAL-2026-21801
+lib-python-v1-7	1.7.1	MAL-0000-amazon-inspector-22b9f2227b84adcf	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/lib-python-v1-7/MAL-0000-amazon-inspector-22b9f2227b84adcf.json
 lib-python-v1-7	1.7.1	MAL-2026-21815	https://osv.dev/vulnerability/MAL-2026-21815
 libad	*	MAL-2023-3856	https://osv.dev/vulnerability/MAL-2023-3856
 libadcandy	*	MAL-2023-3857	https://osv.dev/vulnerability/MAL-2023-3857
@@ -7695,6 +7714,7 @@ lukz	2.0.1	MAL-2024-5339	https://osv.dev/vulnerability/MAL-2024-5339
 lukz	3.0.0	MAL-2024-5339	https://osv.dev/vulnerability/MAL-2024-5339
 lulumortreux	0.1.3	MAL-2024-5340	https://osv.dev/vulnerability/MAL-2024-5340
 lulumortreux	0.1.4	MAL-2024-5340	https://osv.dev/vulnerability/MAL-2024-5340
+lumitts	0.1.0	MAL-0000-amazon-inspector-181da01a2b5c596f	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/lumitts/MAL-0000-amazon-inspector-181da01a2b5c596f.json
 lumitts	0.1.0	MAL-2026-19186	https://osv.dev/vulnerability/MAL-2026-19186
 luna-paysure	0.7.1	MAL-2024-11627	https://osv.dev/vulnerability/MAL-2024-11627
 luna-paysure	0.7.2	MAL-2024-11627	https://osv.dev/vulnerability/MAL-2024-11627
@@ -8391,7 +8411,9 @@ my-first-pypi-demo	0.0.3	MAL-2025-191651	https://osv.dev/vulnerability/MAL-2025-
 my-first-pypi-demo	0.0.4	MAL-2025-191651	https://osv.dev/vulnerability/MAL-2025-191651
 my-fun-tools	0.1.1	MAL-2025-6552	https://osv.dev/vulnerability/MAL-2025-6552
 my-fun-tools	0.1.2	MAL-2025-6552	https://osv.dev/vulnerability/MAL-2025-6552
+my-lib-management	1.0.0	MAL-0000-amazon-inspector-89f5292c3ad627a1	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/my-lib-management/MAL-0000-amazon-inspector-89f5292c3ad627a1.json
 my-lib-management	1.0.0	MAL-2026-22217	https://osv.dev/vulnerability/MAL-2026-22217
+my-lib-management	1.1.0	MAL-0000-amazon-inspector-bc58d346f45cc584	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/my-lib-management/MAL-0000-amazon-inspector-bc58d346f45cc584.json
 my-lib-management	1.1.0	MAL-2026-22217	https://osv.dev/vulnerability/MAL-2026-22217
 my-lib-management	1.2.0	MAL-2026-22217	https://osv.dev/vulnerability/MAL-2026-22217
 my-lib-management	1.2.1	MAL-2026-22217	https://osv.dev/vulnerability/MAL-2026-22217
@@ -9358,6 +9380,7 @@ phantomdecoderss	1.6.9	MAL-2024-10104	https://osv.dev/vulnerability/MAL-2024-101
 phasedibd	0.0.1	MAL-2026-2533	https://osv.dev/vulnerability/MAL-2026-2533
 phenopacket-store-toolkit	0.1.7	MAL-2026-5322	https://osv.dev/vulnerability/MAL-2026-5322
 phishermanx	4.0.1	MAL-2025-6563	https://osv.dev/vulnerability/MAL-2025-6563
+phoneliasr	0.1.0	MAL-0000-amazon-inspector-f35f6c79a3e7f6f3	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/phoneliasr/MAL-0000-amazon-inspector-f35f6c79a3e7f6f3.json
 phoneliasr	0.1.0	MAL-2026-19188	https://osv.dev/vulnerability/MAL-2026-19188
 phonemeforge	0.1.0	MAL-2026-18163	https://osv.dev/vulnerability/MAL-2026-18163
 phonemeprobe	0.1.0	MAL-2026-18164	https://osv.dev/vulnerability/MAL-2026-18164
@@ -14687,6 +14710,7 @@ spaysrbdata	0.5.0	MAL-2026-5170	https://osv.dev/vulnerability/MAL-2026-5170
 spaysrbx	0.3.0	MAL-2026-5334	https://osv.dev/vulnerability/MAL-2026-5334
 speakbench	0.1.0	MAL-2026-18166	https://osv.dev/vulnerability/MAL-2026-18166
 speaksocket	0.1.0	MAL-2026-18167	https://osv.dev/vulnerability/MAL-2026-18167
+spectrova	0.1.0	MAL-0000-amazon-inspector-6c47d8f79242b625	https://github.com/ossf/malicious-packages/blob/3edeed9937be1031d6e8cdcadd00068b8752f2db/osv/malicious/pypi/spectrova/MAL-0000-amazon-inspector-6c47d8f79242b625.json
 spectrova	0.1.0	MAL-2026-19189	https://osv.dev/vulnerability/MAL-2026-19189
 speechenvoy	0.1.0	MAL-2026-20719	https://osv.dev/vulnerability/MAL-2026-20719
 speechenvoy	0.2.0	MAL-2026-20719	https://osv.dev/vulnerability/MAL-2026-20719
