@@ -67,6 +67,7 @@ acloud-client	1.0.1	MAL-2025-2929	https://osv.dev/vulnerability/MAL-2025-2929
 acloud-client-uses	1.0.0	MAL-2025-191672	https://osv.dev/vulnerability/MAL-2025-191672
 acloud-clients	1.0.0	MAL-2025-191673	https://osv.dev/vulnerability/MAL-2025-191673
 acloud-clients	1.0.1	MAL-2025-191673	https://osv.dev/vulnerability/MAL-2025-191673
+acme-internal	1.0.0	MAL-0000-ciphero-acme-internal	https://github.com/ossf/malicious-packages/pull/2013
 acme-widget-layout-utils	0.0.1	MAL-2026-5545	https://osv.dev/vulnerability/MAL-2026-5545
 acme-widget-layout-utils	0.0.2	MAL-2026-5545	https://osv.dev/vulnerability/MAL-2026-5545
 acme-widget-layout-utils	0.0.3	MAL-2026-5545	https://osv.dev/vulnerability/MAL-2026-5545
