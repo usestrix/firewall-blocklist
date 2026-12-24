@@ -1944,8 +1944,11 @@ claudedashbord	0.1.0	MAL-2026-17195	https://osv.dev/vulnerability/MAL-2026-17195
 claudedashbord	0.1.1	MAL-2026-17195	https://osv.dev/vulnerability/MAL-2026-17195
 claudedashbord	0.1.2	MAL-2026-17195	https://osv.dev/vulnerability/MAL-2026-17195
 claudedashbord	0.1.3	MAL-2026-17195	https://osv.dev/vulnerability/MAL-2026-17195
+claudeeyes	1.0.4	MAL-0000-amazon-inspector-9b205554bf9c197a	https://github.com/ossf/malicious-packages/blob/e8d932c59870a7f5aefd30a64daadd0df0fb0b85/osv/malicious/pypi/claudeeyes/MAL-0000-amazon-inspector-9b205554bf9c197a.json
 claudeeyes	1.0.4	MAL-2026-22305	https://osv.dev/vulnerability/MAL-2026-22305
+claudeeyes	1.0.5	MAL-0000-amazon-inspector-3850895cb7115739	https://github.com/ossf/malicious-packages/blob/e8d932c59870a7f5aefd30a64daadd0df0fb0b85/osv/malicious/pypi/claudeeyes/MAL-0000-amazon-inspector-3850895cb7115739.json
 claudeeyes	1.0.5	MAL-2026-22305	https://osv.dev/vulnerability/MAL-2026-22305
+claudeeyes	1.1.0	MAL-0000-amazon-inspector-998783ba02f06797	https://github.com/ossf/malicious-packages/blob/e8d932c59870a7f5aefd30a64daadd0df0fb0b85/osv/malicious/pypi/claudeeyes/MAL-0000-amazon-inspector-998783ba02f06797.json
 claudeeyes	1.1.0	MAL-2026-22305	https://osv.dev/vulnerability/MAL-2026-22305
 claudeeyes	1.2.0	MAL-2026-22305	https://osv.dev/vulnerability/MAL-2026-22305
 claudeopuseni	0.1.0	MAL-2026-18299	https://osv.dev/vulnerability/MAL-2026-18299
