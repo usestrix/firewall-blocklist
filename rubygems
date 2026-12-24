@@ -612,6 +612,8 @@ aws_elasticsearch	0.1.0	MAL-2024-6740	https://osv.dev/vulnerability/MAL-2024-674
 aws_logs	0.3.4	MAL-2024-6741	https://osv.dev/vulnerability/MAL-2024-6741
 aws_s3-deploy	0.3.0	MAL-2024-6742	https://osv.dev/vulnerability/MAL-2024-6742
 aws_sdk_wrapper	0.0.99	MAL-2026-20210	https://osv.dev/vulnerability/MAL-2026-20210
+awsma_rails	9.9.11	MAL-0000-amazon-inspector-bf37bdef93a3881b	https://github.com/ossf/malicious-packages/blob/ef7a3eef8a60b89a2918376800fc5a54dffcf07d/osv/malicious/rubygems/awsma_rails/MAL-0000-amazon-inspector-bf37bdef93a3881b.json
+awsma_rails	9.9.12	MAL-0000-amazon-inspector-f48cb75b312e53b1	https://github.com/ossf/malicious-packages/blob/ef7a3eef8a60b89a2918376800fc5a54dffcf07d/osv/malicious/rubygems/awsma_rails/MAL-0000-amazon-inspector-f48cb75b312e53b1.json
 awsma_rails	9.9.9	MAL-2026-22312	https://osv.dev/vulnerability/MAL-2026-22312
 b00_arcguide	0.0.1	MAL-2026-7543	https://osv.dev/vulnerability/MAL-2026-7543
 ba-upload	0.1.0	MAL-2024-6743	https://osv.dev/vulnerability/MAL-2024-6743
@@ -1825,6 +1827,9 @@ chef-partial-search	1.0.7	MAL-2024-6825	https://osv.dev/vulnerability/MAL-2024-6
 chef_cloudsearch	0.0.2	MAL-2024-6826	https://osv.dev/vulnerability/MAL-2024-6826
 chef_handler-datadog-demo	0.2.0	MAL-2024-6827	https://osv.dev/vulnerability/MAL-2024-6827
 chef_handler-statsd	1.0.1	MAL-2024-6828	https://osv.dev/vulnerability/MAL-2024-6828
+chemtrails	9.9.10	MAL-0000-amazon-inspector-3d853cb0ae6f95af	https://github.com/ossf/malicious-packages/blob/ef7a3eef8a60b89a2918376800fc5a54dffcf07d/osv/malicious/rubygems/chemtrails/MAL-0000-amazon-inspector-3d853cb0ae6f95af.json
+chemtrails	9.9.11	MAL-0000-amazon-inspector-51f14536d6ea598a	https://github.com/ossf/malicious-packages/blob/ef7a3eef8a60b89a2918376800fc5a54dffcf07d/osv/malicious/rubygems/chemtrails/MAL-0000-amazon-inspector-51f14536d6ea598a.json
+chemtrails	9.9.12	MAL-0000-amazon-inspector-8610ba9308ce0ca4	https://github.com/ossf/malicious-packages/blob/ef7a3eef8a60b89a2918376800fc5a54dffcf07d/osv/malicious/rubygems/chemtrails/MAL-0000-amazon-inspector-8610ba9308ce0ca4.json
 chemtrails	9.9.9	MAL-2026-22313	https://osv.dev/vulnerability/MAL-2026-22313
 chmid10000x542027	0.0.1	MAL-2026-7576	https://osv.dev/vulnerability/MAL-2026-7576
 chmid4000x579098	0.0.1	MAL-2026-7577	https://osv.dev/vulnerability/MAL-2026-7577
@@ -2870,6 +2875,8 @@ newhackhg1778556006	0.0.1	MAL-2026-8117	https://osv.dev/vulnerability/MAL-2026-8
 newhacksvn1778556129	0.0.1	MAL-2026-8118	https://osv.dev/vulnerability/MAL-2026-8118
 newlogger	99.9.1	MAL-2026-1918	https://osv.dev/vulnerability/MAL-2026-1918
 newlogger	99.9.2	MAL-2026-1918	https://osv.dev/vulnerability/MAL-2026-1918
+newrelic_nsq_plugin	9.9.11	MAL-0000-amazon-inspector-17e21b957cab8816	https://github.com/ossf/malicious-packages/blob/ef7a3eef8a60b89a2918376800fc5a54dffcf07d/osv/malicious/rubygems/newrelic_nsq_plugin/MAL-0000-amazon-inspector-17e21b957cab8816.json
+newrelic_nsq_plugin	9.9.12	MAL-0000-amazon-inspector-8334505dc2d460b0	https://github.com/ossf/malicious-packages/blob/ef7a3eef8a60b89a2918376800fc5a54dffcf07d/osv/malicious/rubygems/newrelic_nsq_plugin/MAL-0000-amazon-inspector-8334505dc2d460b0.json
 newrelic_nsq_plugin	9.9.9	MAL-2026-22314	https://osv.dev/vulnerability/MAL-2026-22314
 newrubylogger	99.9.1	MAL-2026-1002	https://osv.dev/vulnerability/MAL-2026-1002
 newslambcaljan5	0.0.1	MAL-2026-8119	https://osv.dev/vulnerability/MAL-2026-8119
