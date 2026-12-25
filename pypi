@@ -1815,11 +1815,17 @@ ceiec	0.5	MAL-2024-12232	https://osv.dev/vulnerability/MAL-2024-12232
 celery-flower	0.0.1	MAL-2025-6475	https://osv.dev/vulnerability/MAL-2025-6475
 celery-routr	1.0.0	MAL-2025-41628	https://osv.dev/vulnerability/MAL-2025-41628
 celium-collateral-upgrade	1.1.7	MAL-2026-52	https://osv.dev/vulnerability/MAL-2026-52
+centaur-sdk	0.0.1	MAL-0000-kam193-b8d8566a481bcf6c	https://github.com/ossf/malicious-packages/blob/a6a155eccb3b50bf58c173ed5b1ae61360c4287b/osv/malicious/pypi/centaur-sdk/MAL-0000-kam193-b8d8566a481bcf6c.json
 centaur-sdk	0.0.1	MAL-2026-22354	https://osv.dev/vulnerability/MAL-2026-22354
+centaur-sdk	0.1.0	MAL-0000-kam193-b8d8566a481bcf6c	https://github.com/ossf/malicious-packages/blob/a6a155eccb3b50bf58c173ed5b1ae61360c4287b/osv/malicious/pypi/centaur-sdk/MAL-0000-kam193-b8d8566a481bcf6c.json
 centaur-sdk	0.1.0	MAL-2026-22354	https://osv.dev/vulnerability/MAL-2026-22354
+centaur-sdk	0.1.1	MAL-0000-kam193-b8d8566a481bcf6c	https://github.com/ossf/malicious-packages/blob/a6a155eccb3b50bf58c173ed5b1ae61360c4287b/osv/malicious/pypi/centaur-sdk/MAL-0000-kam193-b8d8566a481bcf6c.json
 centaur-sdk	0.1.1	MAL-2026-22354	https://osv.dev/vulnerability/MAL-2026-22354
+centaur-sdk	0.2.0	MAL-0000-kam193-b8d8566a481bcf6c	https://github.com/ossf/malicious-packages/blob/a6a155eccb3b50bf58c173ed5b1ae61360c4287b/osv/malicious/pypi/centaur-sdk/MAL-0000-kam193-b8d8566a481bcf6c.json
 centaur-sdk	0.2.0	MAL-2026-22354	https://osv.dev/vulnerability/MAL-2026-22354
+centaur-sdk	1.0.0	MAL-0000-kam193-b8d8566a481bcf6c	https://github.com/ossf/malicious-packages/blob/a6a155eccb3b50bf58c173ed5b1ae61360c4287b/osv/malicious/pypi/centaur-sdk/MAL-0000-kam193-b8d8566a481bcf6c.json
 centaur-sdk	1.0.0	MAL-2026-22354	https://osv.dev/vulnerability/MAL-2026-22354
+centaur-sdk	1.0.1	MAL-0000-kam193-b8d8566a481bcf6c	https://github.com/ossf/malicious-packages/blob/a6a155eccb3b50bf58c173ed5b1ae61360c4287b/osv/malicious/pypi/centaur-sdk/MAL-0000-kam193-b8d8566a481bcf6c.json
 centaur-sdk	1.0.1	MAL-2026-22354	https://osv.dev/vulnerability/MAL-2026-22354
 centerprint	2.1	MAL-2024-4885	https://osv.dev/vulnerability/MAL-2024-4885
 centerprint	2.2	MAL-2024-4885	https://osv.dev/vulnerability/MAL-2024-4885
