@@ -15060,7 +15060,9 @@ swapoc	0.0.9	MAL-2025-989	https://osv.dev/vulnerability/MAL-2025-989
 swapoc	1.0.0	MAL-2025-989	https://osv.dev/vulnerability/MAL-2025-989
 swapoc	1.0.1	MAL-2025-989	https://osv.dev/vulnerability/MAL-2025-989
 swapoc	2.0.0	MAL-2025-989	https://osv.dev/vulnerability/MAL-2025-989
+swiftfetch	2.34.2	MAL-0000-kam193-582d704a0425f1b4	https://github.com/ossf/malicious-packages/blob/67f2c144892a818ad7bd67f384aa66e83f55827e/osv/malicious/pypi/swiftfetch/MAL-0000-kam193-582d704a0425f1b4.json
 swiftfetch	2.34.2	MAL-2026-22355	https://osv.dev/vulnerability/MAL-2026-22355
+swiftfetch	2.34.3	MAL-0000-kam193-582d704a0425f1b4	https://github.com/ossf/malicious-packages/blob/67f2c144892a818ad7bd67f384aa66e83f55827e/osv/malicious/pypi/swiftfetch/MAL-0000-kam193-582d704a0425f1b4.json
 swiftfetch	2.34.3	MAL-2026-22355	https://osv.dev/vulnerability/MAL-2026-22355
 swiftypy	2.1	MAL-2024-6054	https://osv.dev/vulnerability/MAL-2024-6054
 swiftypy	3.1	MAL-2024-6054	https://osv.dev/vulnerability/MAL-2024-6054
