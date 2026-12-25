@@ -17341,6 +17341,7 @@
 @testsecuiitytestme/cache-helper	1.0.7	MAL-2026-18358	https://osv.dev/vulnerability/MAL-2026-18358
 @texashealth/fetlife-assets	*	MAL-2022-635	https://osv.dev/vulnerability/MAL-2022-635
 @tezign/html-webpack-plugin	*	MAL-2025-190916	https://osv.dev/vulnerability/MAL-2025-190916
+@tfnb666/taffy-ver	1.0.39	MAL-0000-ghsa-malware-a6b8ecaff3878df4	https://github.com/ossf/malicious-packages/blob/87635e31aa7eb832b91d63edba905380c83fbb3a/osv/malicious/npm/@tfnb666/taffy-ver/MAL-0000-ghsa-malware-a6b8ecaff3878df4.json
 @than-xs/libsignal-node	*	MAL-2026-2848	https://osv.dev/vulnerability/MAL-2026-2848
 @than1st/baileys	2.0.5	MAL-2026-2849	https://osv.dev/vulnerability/MAL-2026-2849
 @than1st/baileys	2.0.6	MAL-2026-2849	https://osv.dev/vulnerability/MAL-2026-2849
