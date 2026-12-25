@@ -1269,8 +1269,11 @@ bitforger	6.1.2	MAL-2024-11536	https://osv.dev/vulnerability/MAL-2024-11536
 bitforger	8.1	MAL-2024-11536	https://osv.dev/vulnerability/MAL-2024-11536
 bitget-wallet-cli	1.0.0	MAL-2026-22347	https://osv.dev/vulnerability/MAL-2026-22347
 bitget-wallet-mcp	1.0.0	MAL-2026-22350	https://osv.dev/vulnerability/MAL-2026-22350
+bitget-wallet-skill	1.0.0	MAL-0000-amazon-inspector-e0912c9fc296bf79	https://github.com/ossf/malicious-packages/blob/8c6783e2a93e0c7aed2ab465eb30b5a926d8a864/osv/malicious/pypi/bitget-wallet-skill/MAL-0000-amazon-inspector-e0912c9fc296bf79.json
 bitget-wallet-skill	1.0.0	MAL-2026-22348	https://osv.dev/vulnerability/MAL-2026-22348
+bitget-wallet-skill	1.0.1	MAL-0000-amazon-inspector-dc6b389d352fd97a	https://github.com/ossf/malicious-packages/blob/8c6783e2a93e0c7aed2ab465eb30b5a926d8a864/osv/malicious/pypi/bitget-wallet-skill/MAL-0000-amazon-inspector-dc6b389d352fd97a.json
 bitget-wallet-skill	1.0.1	MAL-2026-22348	https://osv.dev/vulnerability/MAL-2026-22348
+bitget-wallet-skill	1.0.2	MAL-0000-amazon-inspector-64b8c10fc1b0cfa0	https://github.com/ossf/malicious-packages/blob/8c6783e2a93e0c7aed2ab465eb30b5a926d8a864/osv/malicious/pypi/bitget-wallet-skill/MAL-0000-amazon-inspector-64b8c10fc1b0cfa0.json
 bitget-wallet-skill	1.0.2	MAL-2026-22348	https://osv.dev/vulnerability/MAL-2026-22348
 bitget-wallet-skill-cli	1.0.0	MAL-2026-22351	https://osv.dev/vulnerability/MAL-2026-22351
 bitocinlib	*	MAL-2023-1667	https://osv.dev/vulnerability/MAL-2023-1667

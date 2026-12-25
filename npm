@@ -24351,6 +24351,7 @@
 @zeppeliorg/yt-sdl	*	MAL-2026-19967	https://osv.dev/vulnerability/MAL-2026-19967
 @zeronexcode/baileys	*	MAL-2026-17326	https://osv.dev/vulnerability/MAL-2026-17326
 @zervonex/baileys	*	MAL-2026-20362	https://osv.dev/vulnerability/MAL-2026-20362
+@zervonexdev/baileys	6.0.4	MAL-0000-amazon-inspector-c040afe1af165081	https://github.com/ossf/malicious-packages/blob/8c6783e2a93e0c7aed2ab465eb30b5a926d8a864/osv/malicious/npm/@zervonexdev/baileys/MAL-0000-amazon-inspector-c040afe1af165081.json
 @zervonexx/baileys	*	MAL-2026-22114	https://osv.dev/vulnerability/MAL-2026-22114
 @zetagoaurum-socket/wasocket	2.1.0	MAL-2026-18927	https://osv.dev/vulnerability/MAL-2026-18927
 @zetagoaurum-socket/wasocket	2.1.1	MAL-2026-18927	https://osv.dev/vulnerability/MAL-2026-18927
