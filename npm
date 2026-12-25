@@ -9974,6 +9974,7 @@
 @meli-lint/eslint-config-base-ts	*	MAL-2026-793	https://osv.dev/vulnerability/MAL-2026-793
 @meli-lint/eslint-config-tests-jest	*	MAL-2026-794	https://osv.dev/vulnerability/MAL-2026-794
 @meli-testing/jest-react	*	MAL-2026-11440	https://osv.dev/vulnerability/MAL-2026-11440
+@mellychan/baileys	8.0.0	MAL-0000-invisirisk-mellychan-baileys	https://github.com/ossf/malicious-packages/pull/2014
 @mellychan/baileys	8.0.0	MAL-2026-22112	https://osv.dev/vulnerability/MAL-2026-22112
 @meme-sdk/trade	*	MAL-2026-5494	https://osv.dev/vulnerability/MAL-2026-5494
 @memtensor/memos-cloud-openclaw-plugin	0.1.21	MAL-2026-16476	https://osv.dev/vulnerability/MAL-2026-16476
