@@ -85,9 +85,13 @@ adalflow	1.1.12	MAL-2026-22343	https://osv.dev/vulnerability/MAL-2026-22343
 adalflow	1.1.13	MAL-2026-22343	https://osv.dev/vulnerability/MAL-2026-22343
 adalflow	1.1.5	MAL-0000-ciphero-adalflow	https://github.com/ossf/malicious-packages/pull/2013
 adalflow	1.1.5	MAL-2026-22343	https://osv.dev/vulnerability/MAL-2026-22343
+adalflow	1.1.6	MAL-0000-ciphero-adalflow	https://github.com/ossf/malicious-packages/pull/2013
 adalflow	1.1.6	MAL-2026-22343	https://osv.dev/vulnerability/MAL-2026-22343
+adalflow	1.1.7	MAL-0000-ciphero-adalflow	https://github.com/ossf/malicious-packages/pull/2013
 adalflow	1.1.7	MAL-2026-22343	https://osv.dev/vulnerability/MAL-2026-22343
+adalflow	1.1.8	MAL-0000-ciphero-adalflow	https://github.com/ossf/malicious-packages/pull/2013
 adalflow	1.1.8	MAL-2026-22343	https://osv.dev/vulnerability/MAL-2026-22343
+adalflow	1.1.9	MAL-0000-ciphero-adalflow	https://github.com/ossf/malicious-packages/pull/2013
 adalflow	1.1.9	MAL-2026-22343	https://osv.dev/vulnerability/MAL-2026-22343
 adalflow-common	0.1798155361.0	MAL-2026-22344	https://osv.dev/vulnerability/MAL-2026-22344
 adalflow-runtime	0.1798150875.0	MAL-2026-22345	https://osv.dev/vulnerability/MAL-2026-22345
