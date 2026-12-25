@@ -38777,6 +38777,7 @@ awake_snail_z3n	*	MAL-2025-112756	https://osv.dev/vulnerability/MAL-2025-112756
 awake_swallow_requirement	*	MAL-2025-93324	https://osv.dev/vulnerability/MAL-2025-93324
 awake_tahr_z3n	*	MAL-2025-93325	https://osv.dev/vulnerability/MAL-2025-93325
 awake_tiger_z3n	*	MAL-2025-55275	https://osv.dev/vulnerability/MAL-2025-55275
+awan-baileys	1.0.0	MAL-0000-amazon-inspector-229c108d772c686a	https://github.com/ossf/malicious-packages/blob/e02bda24456ff91df1c68ba9ca4291df88bb78c4/osv/malicious/npm/awan-baileys/MAL-0000-amazon-inspector-229c108d772c686a.json
 aware-aqua-louse	*	MAL-2025-66902	https://osv.dev/vulnerability/MAL-2025-66902
 aware-coffee-sparrow	*	MAL-2025-66903	https://osv.dev/vulnerability/MAL-2025-66903
 aware-coral-swift	*	MAL-2025-66904	https://osv.dev/vulnerability/MAL-2025-66904
