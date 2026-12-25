@@ -15060,8 +15060,8 @@ swapoc	0.0.9	MAL-2025-989	https://osv.dev/vulnerability/MAL-2025-989
 swapoc	1.0.0	MAL-2025-989	https://osv.dev/vulnerability/MAL-2025-989
 swapoc	1.0.1	MAL-2025-989	https://osv.dev/vulnerability/MAL-2025-989
 swapoc	2.0.0	MAL-2025-989	https://osv.dev/vulnerability/MAL-2025-989
-swiftfetch	2.34.2	MAL-0000-amazon-inspector-753431d953aae856	https://github.com/ossf/malicious-packages/blob/a7ecc843ed8f41510aa147173fcc6c2c91972360/osv/malicious/pypi/swiftfetch/MAL-0000-amazon-inspector-753431d953aae856.json
-swiftfetch	2.34.3	MAL-0000-amazon-inspector-a310a005d8b93b1e	https://github.com/ossf/malicious-packages/blob/a7ecc843ed8f41510aa147173fcc6c2c91972360/osv/malicious/pypi/swiftfetch/MAL-0000-amazon-inspector-a310a005d8b93b1e.json
+swiftfetch	2.34.2	MAL-2026-22355	https://osv.dev/vulnerability/MAL-2026-22355
+swiftfetch	2.34.3	MAL-2026-22355	https://osv.dev/vulnerability/MAL-2026-22355
 swiftypy	2.1	MAL-2024-6054	https://osv.dev/vulnerability/MAL-2024-6054
 swiftypy	3.1	MAL-2024-6054	https://osv.dev/vulnerability/MAL-2024-6054
 swiftypy	4.1	MAL-2024-6054	https://osv.dev/vulnerability/MAL-2024-6054
