@@ -1815,6 +1815,12 @@ ceiec	0.5	MAL-2024-12232	https://osv.dev/vulnerability/MAL-2024-12232
 celery-flower	0.0.1	MAL-2025-6475	https://osv.dev/vulnerability/MAL-2025-6475
 celery-routr	1.0.0	MAL-2025-41628	https://osv.dev/vulnerability/MAL-2025-41628
 celium-collateral-upgrade	1.1.7	MAL-2026-52	https://osv.dev/vulnerability/MAL-2026-52
+centaur-sdk	0.0.1	MAL-0000-kam193-58795db9e608392f	https://github.com/ossf/malicious-packages/blob/571930524aa4f3fb747056d80733d766077ba797/osv/malicious/pypi/centaur-sdk/MAL-0000-kam193-58795db9e608392f.json
+centaur-sdk	0.1.0	MAL-0000-kam193-58795db9e608392f	https://github.com/ossf/malicious-packages/blob/571930524aa4f3fb747056d80733d766077ba797/osv/malicious/pypi/centaur-sdk/MAL-0000-kam193-58795db9e608392f.json
+centaur-sdk	0.1.1	MAL-0000-kam193-58795db9e608392f	https://github.com/ossf/malicious-packages/blob/571930524aa4f3fb747056d80733d766077ba797/osv/malicious/pypi/centaur-sdk/MAL-0000-kam193-58795db9e608392f.json
+centaur-sdk	0.2.0	MAL-0000-kam193-58795db9e608392f	https://github.com/ossf/malicious-packages/blob/571930524aa4f3fb747056d80733d766077ba797/osv/malicious/pypi/centaur-sdk/MAL-0000-kam193-58795db9e608392f.json
+centaur-sdk	1.0.0	MAL-0000-kam193-58795db9e608392f	https://github.com/ossf/malicious-packages/blob/571930524aa4f3fb747056d80733d766077ba797/osv/malicious/pypi/centaur-sdk/MAL-0000-kam193-58795db9e608392f.json
+centaur-sdk	1.0.1	MAL-0000-kam193-58795db9e608392f	https://github.com/ossf/malicious-packages/blob/571930524aa4f3fb747056d80733d766077ba797/osv/malicious/pypi/centaur-sdk/MAL-0000-kam193-58795db9e608392f.json
 centerprint	2.1	MAL-2024-4885	https://osv.dev/vulnerability/MAL-2024-4885
 centerprint	2.2	MAL-2024-4885	https://osv.dev/vulnerability/MAL-2024-4885
 centerprint	2.3	MAL-2024-4885	https://osv.dev/vulnerability/MAL-2024-4885
