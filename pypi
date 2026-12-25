@@ -1267,13 +1267,12 @@ bitforger	5.1	MAL-2024-11536	https://osv.dev/vulnerability/MAL-2024-11536
 bitforger	5.1.4	MAL-2024-11536	https://osv.dev/vulnerability/MAL-2024-11536
 bitforger	6.1.2	MAL-2024-11536	https://osv.dev/vulnerability/MAL-2024-11536
 bitforger	8.1	MAL-2024-11536	https://osv.dev/vulnerability/MAL-2024-11536
-bitget-wallet-cli	1.0.0	MAL-0000-kam193-70011c3aa1c47e6f	https://github.com/ossf/malicious-packages/blob/809ce06c978ed6a38a83f7e807b728d276a6dd89/osv/malicious/pypi/bitget-wallet-cli/MAL-0000-kam193-70011c3aa1c47e6f.json
 bitget-wallet-cli	1.0.0	MAL-2026-22347	https://osv.dev/vulnerability/MAL-2026-22347
-bitget-wallet-mcp	1.0.0	MAL-0000-kam193-942beef0eaefb8c2	https://github.com/ossf/malicious-packages/blob/809ce06c978ed6a38a83f7e807b728d276a6dd89/osv/malicious/pypi/bitget-wallet-mcp/MAL-0000-kam193-942beef0eaefb8c2.json
+bitget-wallet-mcp	1.0.0	MAL-2026-22350	https://osv.dev/vulnerability/MAL-2026-22350
 bitget-wallet-skill	1.0.0	MAL-2026-22348	https://osv.dev/vulnerability/MAL-2026-22348
 bitget-wallet-skill	1.0.1	MAL-2026-22348	https://osv.dev/vulnerability/MAL-2026-22348
 bitget-wallet-skill	1.0.2	MAL-2026-22348	https://osv.dev/vulnerability/MAL-2026-22348
-bitget-wallet-skill-cli	1.0.0	MAL-0000-kam193-c23fa167aa8131c2	https://github.com/ossf/malicious-packages/blob/809ce06c978ed6a38a83f7e807b728d276a6dd89/osv/malicious/pypi/bitget-wallet-skill-cli/MAL-0000-kam193-c23fa167aa8131c2.json
+bitget-wallet-skill-cli	1.0.0	MAL-2026-22351	https://osv.dev/vulnerability/MAL-2026-22351
 bitocinlib	*	MAL-2023-1667	https://osv.dev/vulnerability/MAL-2023-1667
 bitoinlib	*	MAL-2023-1668	https://osv.dev/vulnerability/MAL-2023-1668
 bitranox-coloredlogs	0.0.1	MAL-2025-6463	https://osv.dev/vulnerability/MAL-2025-6463
