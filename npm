@@ -156476,6 +156476,7 @@ oh-aicoding-tool	*	MAL-2026-20852	https://osv.dev/vulnerability/MAL-2026-20852
 oh-aireport	*	MAL-2026-20853	https://osv.dev/vulnerability/MAL-2026-20853
 oh-langfuse	*	MAL-2026-4625	https://osv.dev/vulnerability/MAL-2026-4625
 oh-my-ashclaw	4.11.2	MAL-2026-5751	https://osv.dev/vulnerability/MAL-2026-5751
+oh-my-gigabytes-win32-x64	0.4.1	MAL-0000-ghsa-malware-a9f022bc6c000790	https://github.com/ossf/malicious-packages/blob/47d51d45f9663aee942b15bbd510a32582c45061/osv/malicious/npm/oh-my-gigabytes-win32-x64/MAL-0000-ghsa-malware-a9f022bc6c000790.json
 oh-my-got	*	MAL-2022-5036	https://osv.dev/vulnerability/MAL-2022-5036
 oh-no	*	MAL-2025-28170	https://osv.dev/vulnerability/MAL-2025-28170
 oh-skillhub	*	MAL-2026-20854	https://osv.dev/vulnerability/MAL-2026-20854
