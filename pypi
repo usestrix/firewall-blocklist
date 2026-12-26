@@ -9685,8 +9685,8 @@ pitest117	1.1.2	MAL-2024-12326	https://osv.dev/vulnerability/MAL-2024-12326
 piynstaller	*	MAL-2023-1947	https://osv.dev/vulnerability/MAL-2023-1947
 pjllow	1.0.0	MAL-2024-5550	https://osv.dev/vulnerability/MAL-2024-5550
 pkg-fallback	*	MAL-2026-6557	https://osv.dev/vulnerability/MAL-2026-6557
-pkgdiagpygl6ybc	0.0.1	MAL-0000-kam193-5981482231a379e5	https://github.com/ossf/malicious-packages/blob/6c675ceda1c8361c3c40b9026bea4dbd944c5f52/osv/malicious/pypi/pkgdiagpygl6ybc/MAL-0000-kam193-5981482231a379e5.json
-pkgdiagpygl6ybc	0.0.2	MAL-0000-kam193-5981482231a379e5	https://github.com/ossf/malicious-packages/blob/6c675ceda1c8361c3c40b9026bea4dbd944c5f52/osv/malicious/pypi/pkgdiagpygl6ybc/MAL-0000-kam193-5981482231a379e5.json
+pkgdiagpygl6ybc	0.0.1	MAL-2026-22360	https://osv.dev/vulnerability/MAL-2026-22360
+pkgdiagpygl6ybc	0.0.2	MAL-2026-22360	https://osv.dev/vulnerability/MAL-2026-22360
 pkgreg-buildprobe-16c409218045	0.0.1	MAL-2026-20308	https://osv.dev/vulnerability/MAL-2026-20308
 pkgreg-buildprobe-16c409218045	0.0.2	MAL-2026-20308	https://osv.dev/vulnerability/MAL-2026-20308
 pkproxy	6.9.2	MAL-2025-41718	https://osv.dev/vulnerability/MAL-2025-41718
