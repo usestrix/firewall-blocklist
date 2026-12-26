@@ -77640,7 +77640,7 @@ epimetheus-unuk-galaxy-leda	*	MAL-2025-19717	https://osv.dev/vulnerability/MAL-2
 epimetheus-yakutsk-cors-cassini	*	MAL-2025-142113	https://osv.dev/vulnerability/MAL-2025-142113
 epimetheus-zephyr-cygnus-cypress	*	MAL-2025-142114	https://osv.dev/vulnerability/MAL-2025-142114
 epiro	1.0.0	MAL-2025-6799	https://osv.dev/vulnerability/MAL-2025-6799
-epismo	1.42.0	MAL-0000-ghsa-malware-0a23397a3d7161f5	https://github.com/ossf/malicious-packages/blob/2348b71bf673ab42bbe47008a3baecea95331eae/osv/malicious/npm/epismo/MAL-0000-ghsa-malware-0a23397a3d7161f5.json
+epismo	1.42.0	MAL-2026-22359	https://osv.dev/vulnerability/MAL-2026-22359
 episode-free-gems-and-passes-300	*	MAL-2025-19718	https://osv.dev/vulnerability/MAL-2025-19718
 episode-free-gems-passes-tool-home-facebook	*	MAL-2025-19719	https://osv.dev/vulnerability/MAL-2025-19719
 eplectron	*	MAL-2025-19720	https://osv.dev/vulnerability/MAL-2025-19720
