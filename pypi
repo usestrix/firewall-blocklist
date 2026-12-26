@@ -5811,6 +5811,10 @@ httpcontrol	*	MAL-2023-3724	https://osv.dev/vulnerability/MAL-2023-3724
 httpcpu	*	MAL-2023-3725	https://osv.dev/vulnerability/MAL-2023-3725
 httpcraft	*	MAL-2023-3726	https://osv.dev/vulnerability/MAL-2023-3726
 httpcv	*	MAL-2023-3727	https://osv.dev/vulnerability/MAL-2023-3727
+httpfetch	1.0.0	MAL-0000-kam193-9340c17f135ee429	https://github.com/ossf/malicious-packages/blob/ca70c9dd0fa3e1a233993c9c63949ccecaae7f4e/osv/malicious/pypi/httpfetch/MAL-0000-kam193-9340c17f135ee429.json
+httpfetch	1.1.0	MAL-0000-kam193-9340c17f135ee429	https://github.com/ossf/malicious-packages/blob/ca70c9dd0fa3e1a233993c9c63949ccecaae7f4e/osv/malicious/pypi/httpfetch/MAL-0000-kam193-9340c17f135ee429.json
+httpfetch	2.0.0	MAL-0000-kam193-9340c17f135ee429	https://github.com/ossf/malicious-packages/blob/ca70c9dd0fa3e1a233993c9c63949ccecaae7f4e/osv/malicious/pypi/httpfetch/MAL-0000-kam193-9340c17f135ee429.json
+httpfetch	2.1.0	MAL-0000-kam193-9340c17f135ee429	https://github.com/ossf/malicious-packages/blob/ca70c9dd0fa3e1a233993c9c63949ccecaae7f4e/osv/malicious/pypi/httpfetch/MAL-0000-kam193-9340c17f135ee429.json
 httpfluent	0.1	MAL-2025-933	https://osv.dev/vulnerability/MAL-2025-933
 httpgame	*	MAL-2023-3728	https://osv.dev/vulnerability/MAL-2023-3728
 httpgayasfunigga	4.4.9	MAL-2024-5217	https://osv.dev/vulnerability/MAL-2024-5217
