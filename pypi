@@ -5832,7 +5832,6 @@ httpcontrol	*	MAL-2023-3724	https://osv.dev/vulnerability/MAL-2023-3724
 httpcpu	*	MAL-2023-3725	https://osv.dev/vulnerability/MAL-2023-3725
 httpcraft	*	MAL-2023-3726	https://osv.dev/vulnerability/MAL-2023-3726
 httpcv	*	MAL-2023-3727	https://osv.dev/vulnerability/MAL-2023-3727
-httpfetch	1.0.0	MAL-0000-amazon-inspector-d390e2ec58939628	https://github.com/ossf/malicious-packages/blob/04e1079419ad3d65e4bfad0b5cbc80b032075410/osv/malicious/pypi/httpfetch/MAL-0000-amazon-inspector-d390e2ec58939628.json
 httpfetch	1.0.0	MAL-2026-22358	https://osv.dev/vulnerability/MAL-2026-22358
 httpfetch	1.1.0	MAL-2026-22358	https://osv.dev/vulnerability/MAL-2026-22358
 httpfetch	2.0.0	MAL-2026-22358	https://osv.dev/vulnerability/MAL-2026-22358
@@ -9686,7 +9685,6 @@ pitest117	1.1.2	MAL-2024-12326	https://osv.dev/vulnerability/MAL-2024-12326
 piynstaller	*	MAL-2023-1947	https://osv.dev/vulnerability/MAL-2023-1947
 pjllow	1.0.0	MAL-2024-5550	https://osv.dev/vulnerability/MAL-2024-5550
 pkg-fallback	*	MAL-2026-6557	https://osv.dev/vulnerability/MAL-2026-6557
-pkgdiagpygl6ybc	0.0.1	MAL-0000-amazon-inspector-1bd92506bb8d533f	https://github.com/ossf/malicious-packages/blob/04e1079419ad3d65e4bfad0b5cbc80b032075410/osv/malicious/pypi/pkgdiagpygl6ybc/MAL-0000-amazon-inspector-1bd92506bb8d533f.json
 pkgdiagpygl6ybc	0.0.1	MAL-2026-22360	https://osv.dev/vulnerability/MAL-2026-22360
 pkgdiagpygl6ybc	0.0.2	MAL-2026-22360	https://osv.dev/vulnerability/MAL-2026-22360
 pkgreg-buildprobe-16c409218045	0.0.1	MAL-2026-20308	https://osv.dev/vulnerability/MAL-2026-20308
