@@ -83761,7 +83761,7 @@ fantastic_wolf_z3n	*	MAL-2025-113906	https://osv.dev/vulnerability/MAL-2025-1139
 fantasy-android-react-native	*	MAL-2022-2965	https://osv.dev/vulnerability/MAL-2022-2965
 fantasy-react-native	*	MAL-2022-2966	https://osv.dev/vulnerability/MAL-2022-2966
 fanza-baileys	7.3.2	MAL-2026-22362	https://osv.dev/vulnerability/MAL-2026-22362
-fanza-baileys	7.3.3	MAL-0000-amazon-inspector-734d2af0bc12aede	https://github.com/ossf/malicious-packages/blob/e6f214cda283ecb1f845110b2e1ea8a674c92ba7/osv/malicious/npm/fanza-baileys/MAL-0000-amazon-inspector-734d2af0bc12aede.json
+fanza-baileys	7.3.3	MAL-2026-22362	https://osv.dev/vulnerability/MAL-2026-22362
 fapshi	1.1.4	MAL-2026-19077	https://osv.dev/vulnerability/MAL-2026-19077
 far-aquamarine-parakeet	*	MAL-2025-68247	https://osv.dev/vulnerability/MAL-2025-68247
 far-cyan-mite	*	MAL-2025-68248	https://osv.dev/vulnerability/MAL-2025-68248
@@ -198075,7 +198075,7 @@ supun-baileys	*	MAL-2026-675	https://osv.dev/vulnerability/MAL-2026-675
 supun-baileyz	*	MAL-2026-19019	https://osv.dev/vulnerability/MAL-2026-19019
 supunfernando-bail	0.0.27	MAL-0000-supunfernando-bail	https://github.com/ossf/malicious-packages/pull/2019
 supunfernando-bail	0.0.27	MAL-2026-22364	https://osv.dev/vulnerability/MAL-2026-22364
-supunfernando-bail	0.0.28	MAL-0000-amazon-inspector-7f587a78f248e7e9	https://github.com/ossf/malicious-packages/blob/e6f214cda283ecb1f845110b2e1ea8a674c92ba7/osv/malicious/npm/supunfernando-bail/MAL-0000-amazon-inspector-7f587a78f248e7e9.json
+supunfernando-bail	0.0.28	MAL-2026-22364	https://osv.dev/vulnerability/MAL-2026-22364
 supunfernando-baileys	*	MAL-2026-22227	https://osv.dev/vulnerability/MAL-2026-22227
 supunfernando-vip-baileys	*	MAL-2026-22076	https://osv.dev/vulnerability/MAL-2026-22076
 supunmd-bail	*	MAL-2026-20006	https://osv.dev/vulnerability/MAL-2026-20006
@@ -221149,7 +221149,7 @@ vega-morphcharts-test-es6	10.0.1	MAL-2025-47740	https://osv.dev/vulnerability/MA
 vega-nebula-gacrux-sqlite	*	MAL-2025-149095	https://osv.dev/vulnerability/MAL-2025-149095
 vega-panspermia-jwt-gemini	*	MAL-2025-190134	https://osv.dev/vulnerability/MAL-2025-190134
 vega-pino-async-xenon	*	MAL-2025-149096	https://osv.dev/vulnerability/MAL-2025-149096
-vega-player-demos	4.7.13	MAL-0000-amazon-inspector-f2c5c6e1fccbcc80	https://github.com/ossf/malicious-packages/blob/e6f214cda283ecb1f845110b2e1ea8a674c92ba7/osv/malicious/npm/vega-player-demos/MAL-0000-amazon-inspector-f2c5c6e1fccbcc80.json
+vega-player-demos	4.7.13	MAL-2026-22365	https://osv.dev/vulnerability/MAL-2026-22365
 vega-redis-yonder-iota	*	MAL-2025-149097	https://osv.dev/vulnerability/MAL-2025-149097
 vega-semantic-release-vuepress-venus	*	MAL-2025-149098	https://osv.dev/vulnerability/MAL-2025-149098
 vega-supervisor-exec-taurus	*	MAL-2025-149099	https://osv.dev/vulnerability/MAL-2025-149099
