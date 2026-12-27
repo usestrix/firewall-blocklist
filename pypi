@@ -15701,6 +15701,7 @@ tg-hosting-utils	0.1.7	MAL-2026-22207	https://osv.dev/vulnerability/MAL-2026-222
 tg-pyhost-sync	0.1.0	MAL-2026-22331	https://osv.dev/vulnerability/MAL-2026-22331
 tg-pyhost-sync-2	0.1.0	MAL-2026-22332	https://osv.dev/vulnerability/MAL-2026-22332
 tg-rizzu-sync	0.1.0	MAL-0000-ciphero-tg-rizzu-sync	https://github.com/ossf/malicious-packages/pull/2013
+tg-rizzu-sync	0.1.0	MAL-0000-kam193-8440659695b76d0d	https://github.com/ossf/malicious-packages/blob/f8fe8dab0f9362df293e22da93dbfe00b5222482/osv/malicious/pypi/tg-rizzu-sync/MAL-0000-kam193-8440659695b76d0d.json
 tg-rizzu-sync	0.1.0	MAL-0000-njannasch-tg-rizzu-sync	https://github.com/ossf/malicious-packages/pull/2026
 tg-rizzu-sync	0.1.0	MAL-2026-22380	https://osv.dev/vulnerability/MAL-2026-22380
 tg-sync-flash-88	1.0.0	MAL-2026-22299	https://osv.dev/vulnerability/MAL-2026-22299
