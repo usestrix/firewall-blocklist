@@ -1826,12 +1826,16 @@ centaur-sdk	0.2.0	MAL-2026-22354	https://osv.dev/vulnerability/MAL-2026-22354
 centaur-sdk	1.0.0	MAL-2026-22354	https://osv.dev/vulnerability/MAL-2026-22354
 centaur-sdk	1.0.1	MAL-2026-22354	https://osv.dev/vulnerability/MAL-2026-22354
 centaur-sdk-py	0.0.2	MAL-0000-ciphero-centaur-sdk-py	https://github.com/ossf/malicious-packages/pull/2013
+centaur-sdk-py	0.0.2	MAL-0000-kam193-a7e770b09da6c781	https://github.com/ossf/malicious-packages/blob/3cba530a9c7b3a798b8b5822aac5457075d69927/osv/malicious/pypi/centaur-sdk-py/MAL-0000-kam193-a7e770b09da6c781.json
 centaur-sdk-py	0.0.2	MAL-2026-22366	https://osv.dev/vulnerability/MAL-2026-22366
 centaur-sdk-py	0.1.2	MAL-0000-ciphero-centaur-sdk-py	https://github.com/ossf/malicious-packages/pull/2013
+centaur-sdk-py	0.1.2	MAL-0000-kam193-a7e770b09da6c781	https://github.com/ossf/malicious-packages/blob/3cba530a9c7b3a798b8b5822aac5457075d69927/osv/malicious/pypi/centaur-sdk-py/MAL-0000-kam193-a7e770b09da6c781.json
 centaur-sdk-py	0.1.2	MAL-2026-22366	https://osv.dev/vulnerability/MAL-2026-22366
 centaur-sdk-py	0.2.1	MAL-0000-ciphero-centaur-sdk-py	https://github.com/ossf/malicious-packages/pull/2013
+centaur-sdk-py	0.2.1	MAL-0000-kam193-a7e770b09da6c781	https://github.com/ossf/malicious-packages/blob/3cba530a9c7b3a798b8b5822aac5457075d69927/osv/malicious/pypi/centaur-sdk-py/MAL-0000-kam193-a7e770b09da6c781.json
 centaur-sdk-py	0.2.1	MAL-2026-22366	https://osv.dev/vulnerability/MAL-2026-22366
 centaur-sdk-py	1.0.2	MAL-0000-ciphero-centaur-sdk-py	https://github.com/ossf/malicious-packages/pull/2013
+centaur-sdk-py	1.0.2	MAL-0000-kam193-a7e770b09da6c781	https://github.com/ossf/malicious-packages/blob/3cba530a9c7b3a798b8b5822aac5457075d69927/osv/malicious/pypi/centaur-sdk-py/MAL-0000-kam193-a7e770b09da6c781.json
 centaur-sdk-py	1.0.2	MAL-2026-22366	https://osv.dev/vulnerability/MAL-2026-22366
 centerprint	2.1	MAL-2024-4885	https://osv.dev/vulnerability/MAL-2024-4885
 centerprint	2.2	MAL-2024-4885	https://osv.dev/vulnerability/MAL-2024-4885
