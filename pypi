@@ -3483,6 +3483,8 @@ easytimestamp	2.8	MAL-2024-5103	https://osv.dev/vulnerability/MAL-2024-5103
 eautifulsoup	*	MAL-2023-1817	https://osv.dev/vulnerability/MAL-2023-1817
 ebautifulsoup	*	MAL-2023-1818	https://osv.dev/vulnerability/MAL-2023-1818
 ebautifulsoup4	*	MAL-2023-1819	https://osv.dev/vulnerability/MAL-2023-1819
+ebay-order-management-python-sdk	0.0.1	MAL-0000-kam193-6e5cd935d28ec24c	https://github.com/ossf/malicious-packages/blob/a21cc407cd2a5eb4d4a0b7127910d52001397edb/osv/malicious/pypi/ebay-order-management-python-sdk/MAL-0000-kam193-6e5cd935d28ec24c.json
+ebay-order-management-python-sdk	0.0.2	MAL-0000-kam193-6e5cd935d28ec24c	https://github.com/ossf/malicious-packages/blob/a21cc407cd2a5eb4d4a0b7127910d52001397edb/osv/malicious/pypi/ebay-order-management-python-sdk/MAL-0000-kam193-6e5cd935d28ec24c.json
 ebe	8.0.5	MAL-2024-12262	https://osv.dev/vulnerability/MAL-2024-12262
 ebell	0.1	MAL-2024-12263	https://osv.dev/vulnerability/MAL-2024-12263
 ebsocket-client	*	MAL-2023-1820	https://osv.dev/vulnerability/MAL-2023-1820
