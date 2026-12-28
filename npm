@@ -2342,7 +2342,6 @@
 @ask123/idam-baileys	2.1.0	MAL-0000-ask123-idam-baileys	https://github.com/ossf/malicious-packages/pull/2017
 @ask123/idam-baileys	2.2.0	MAL-0000-ask123-idam-baileys	https://github.com/ossf/malicious-packages/pull/2017
 @ask123/idam-baileys	2.2.1	MAL-0000-ask123-idam-baileys	https://github.com/ossf/malicious-packages/pull/2017
-@ask123/idam-baileys	>=2.0.0	MAL-0000-idam-baileys-channel-follow	https://github.com/ossf/malicious-packages/pull/2020
 @aspect-adv-ui/consent-manager	2.4.0	MAL-2026-16050	https://osv.dev/vulnerability/MAL-2026-16050
 @aspect-adv-ui/consent-manager	2.4.1	MAL-2026-16050	https://osv.dev/vulnerability/MAL-2026-16050
 @aspect-security/argon2	*	MAL-2026-2505	https://osv.dev/vulnerability/MAL-2026-2505
