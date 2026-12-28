@@ -199813,6 +199813,8 @@ tailwind-animator	*	MAL-2026-5516	https://osv.dev/vulnerability/MAL-2026-5516
 tailwind-animator-scroll	*	MAL-2026-5618	https://osv.dev/vulnerability/MAL-2026-5618
 tailwind-animatrix	*	MAL-2026-18481	https://osv.dev/vulnerability/MAL-2026-18481
 tailwind-anime	*	MAL-2026-12027	https://osv.dev/vulnerability/MAL-2026-12027
+tailwind-animora	2.0.1	MAL-0000-louai-tailwind-animora	https://github.com/ossf/malicious-packages/pull/2031
+tailwind-animora	2.0.2	MAL-0000-louai-tailwind-animora	https://github.com/ossf/malicious-packages/pull/2031
 tailwind-aspect	0.4.2	MAL-2026-15912	https://osv.dev/vulnerability/MAL-2026-15912
 tailwind-aspect-styles	0.4.2	MAL-2026-16056	https://osv.dev/vulnerability/MAL-2026-16056
 tailwind-autoanimation	*	MAL-2026-148	https://osv.dev/vulnerability/MAL-2026-148
@@ -199876,7 +199878,10 @@ tailwind-inquirer	*	MAL-2025-190631	https://osv.dev/vulnerability/MAL-2025-19063
 tailwind-keyframe-utils	*	MAL-2026-20218	https://osv.dev/vulnerability/MAL-2026-20218
 tailwind-keyframes	*	MAL-2026-18083	https://osv.dev/vulnerability/MAL-2026-18083
 tailwind-kinetic	*	MAL-2026-18084	https://osv.dev/vulnerability/MAL-2026-18084
+tailwind-kinetica	3.1.12	MAL-0000-louai-tailwind-kinetica	https://github.com/ossf/malicious-packages/pull/2031
+tailwind-kinetics	2.0.10	MAL-0000-louai-tailwind-kinetics	https://github.com/ossf/malicious-packages/pull/2031
 tailwind-kinetics	2.0.7	MAL-0000-gatekeeper-tailwind-kinetics	https://github.com/ossf/malicious-packages/pull/1694
+tailwind-kinetics	2.0.9	MAL-0000-louai-tailwind-kinetics	https://github.com/ossf/malicious-packages/pull/2031
 tailwind-kinetix	*	MAL-2026-19078	https://osv.dev/vulnerability/MAL-2026-19078
 tailwind-kinetix	2.0.7	MAL-0000-gatekeeper-tailwind-kinetix	https://github.com/ossf/malicious-packages/pull/1694
 tailwind-lineclamp	*	MAL-2026-19168	https://osv.dev/vulnerability/MAL-2026-19168
@@ -200034,6 +200039,8 @@ tailwindcss-merge	*	MAL-2026-5632	https://osv.dev/vulnerability/MAL-2026-5632
 tailwindcss-miranda-aquarius-duplex	*	MAL-2025-148447	https://osv.dev/vulnerability/MAL-2025-148447
 tailwindcss-morgan-xenon-prettier-plugin-markdown	*	MAL-2025-148448	https://osv.dev/vulnerability/MAL-2025-148448
 tailwindcss-motion-advanced	1.0.1	MAL-2026-13604	https://osv.dev/vulnerability/MAL-2026-13604
+tailwindcss-motion-extras	2.3.1	MAL-0000-louai-tailwindcss-motion-extras	https://github.com/ossf/malicious-packages/pull/2031
+tailwindcss-motion-extras	2.3.2	MAL-0000-louai-tailwindcss-motion-extras	https://github.com/ossf/malicious-packages/pull/2031
 tailwindcss-motion-toolkit	*	MAL-2026-19960	https://osv.dev/vulnerability/MAL-2026-19960
 tailwindcss-motionanimate	*	MAL-2026-18089	https://osv.dev/vulnerability/MAL-2026-18089
 tailwindcss-motionflex	*	MAL-2025-48598	https://osv.dev/vulnerability/MAL-2025-48598
