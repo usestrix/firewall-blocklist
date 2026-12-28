@@ -196478,6 +196478,7 @@ streak-calendar	*	MAL-2026-10981	https://osv.dev/vulnerability/MAL-2026-10981
 streak-calendar-core	*	MAL-2026-12458	https://osv.dev/vulnerability/MAL-2026-12458
 streak-core-bucket	*	MAL-2026-12806	https://osv.dev/vulnerability/MAL-2026-12806
 streak-core-insights	*	MAL-2026-12459	https://osv.dev/vulnerability/MAL-2026-12459
+streak-core-lib	1.0.0	MAL-0000-ghsa-malware-a9b0dbdae70f5660	https://github.com/ossf/malicious-packages/blob/6afd5c4039caa295ff9b942e25df9988b576e89a/osv/malicious/npm/streak-core-lib/MAL-0000-ghsa-malware-a9b0dbdae70f5660.json
 streak-core-lib	1.0.0	MAL-2026-11148	https://osv.dev/vulnerability/MAL-2026-11148
 streak-core-math	1.0.0	MAL-2026-11149	https://osv.dev/vulnerability/MAL-2026-11149
 streak-count-core	*	MAL-2026-12460	https://osv.dev/vulnerability/MAL-2026-12460
