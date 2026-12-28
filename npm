@@ -3092,6 +3092,8 @@
 @callcenter-frontend/ui	99.0.2025091-3.15	MAL-2025-41829	https://osv.dev/vulnerability/MAL-2025-41829
 @callcenter-frontend/ui-components	99.0.2025091-3.14	MAL-2025-41830	https://osv.dev/vulnerability/MAL-2025-41830
 @callcenter-frontend/ui-components	99.0.2025091-3.2	MAL-2025-41830	https://osv.dev/vulnerability/MAL-2025-41830
+@callmewanz/bails	0.0.0-stage	MAL-0000-ghsa-malware-64bffae0c365a33a	https://github.com/ossf/malicious-packages/blob/ddbaa39047e31d842e09a7850cfd8c84bdfc7960/osv/malicious/npm/@callmewanz/bails/MAL-0000-ghsa-malware-64bffae0c365a33a.json
+@callmewanz/bails	1.0.0	MAL-0000-ghsa-malware-64bffae0c365a33a	https://github.com/ossf/malicious-packages/blob/ddbaa39047e31d842e09a7850cfd8c84bdfc7960/osv/malicious/npm/@callmewanz/bails/MAL-0000-ghsa-malware-64bffae0c365a33a.json
 @callmewanz/bails	1.0.0	MAL-2026-20334	https://osv.dev/vulnerability/MAL-2026-20334
 @calm2026/imux	*	MAL-2026-7027	https://osv.dev/vulnerability/MAL-2026-7027
 @camdenliving/fetlife-assets	*	MAL-2022-164	https://osv.dev/vulnerability/MAL-2022-164
@@ -61919,6 +61921,7 @@ dantest6	*	MAL-2025-17961	https://osv.dev/vulnerability/MAL-2025-17961
 danum	89.3.5	MAL-2024-11339	https://osv.dev/vulnerability/MAL-2024-11339
 danz-bails	*	MAL-2026-17444	https://osv.dev/vulnerability/MAL-2026-17444
 danzoo1-utilss	*	MAL-2025-17962	https://osv.dev/vulnerability/MAL-2025-17962
+danzvip	*	MAL-0000-ghsa-malware-8e8e571439f8efac	https://github.com/ossf/malicious-packages/blob/ddbaa39047e31d842e09a7850cfd8c84bdfc7960/osv/malicious/npm/danzvip/MAL-0000-ghsa-malware-8e8e571439f8efac.json
 danzvip	1.0.0	MAL-2026-21827	https://osv.dev/vulnerability/MAL-2026-21827
 danzxoffc74	*	MAL-2026-1146	https://osv.dev/vulnerability/MAL-2026-1146
 danzxoffc74-libsignal	*	MAL-2026-1147	https://osv.dev/vulnerability/MAL-2026-1147
