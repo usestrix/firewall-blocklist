@@ -2237,6 +2237,7 @@
 @apics/apps-ppp-web	9.39.2	MAL-2024-1048	https://osv.dev/vulnerability/MAL-2024-1048
 @apiwizards/auth-middleware	4.7.0	MAL-2026-6211	https://osv.dev/vulnerability/MAL-2026-6211
 @apiwizards/auth-middleware	5.1.2	MAL-2026-6211	https://osv.dev/vulnerability/MAL-2026-6211
+@apmixbot/dsh-api-gateway	0.2.1-rc.2	MAL-0000-dsh-api-gateway	https://github.com/ossf/malicious-packages/pull/2028
 @app-services-components/usedomlocation	*	MAL-2022-80	https://osv.dev/vulnerability/MAL-2022-80
 @app-tray-ui/stencil-component	10.1.0	MAL-2026-7036	https://osv.dev/vulnerability/MAL-2026-7036
 @apple-pay-trust/authorize-payment	*	MAL-2026-3111	https://osv.dev/vulnerability/MAL-2026-3111
@@ -34001,6 +34002,7 @@ apm-web-vitals	0.0.1-rc.5	MAL-2024-1762	https://osv.dev/vulnerability/MAL-2024-1
 apm-web-vitals	0.0.2	MAL-2024-1762	https://osv.dev/vulnerability/MAL-2024-1762
 apm-web-vitals	1.0.2	MAL-2024-1762	https://osv.dev/vulnerability/MAL-2024-1762
 apmfe	*	MAL-2026-2637	https://osv.dev/vulnerability/MAL-2026-2637
+apmixbot	1.0.1	MAL-0000-apmixbot	https://github.com/ossf/malicious-packages/pull/2028
 apnic-bootstrap4	*	MAL-2022-1056	https://osv.dev/vulnerability/MAL-2022-1056
 apnic-ui	*	MAL-2023-104	https://osv.dev/vulnerability/MAL-2023-104
 apollo-acamar-babel-neptune	*	MAL-2025-139490	https://osv.dev/vulnerability/MAL-2025-139490
