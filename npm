@@ -198924,6 +198924,7 @@ svelte-mapped-metrics	*	MAL-2026-13383	https://osv.dev/vulnerability/MAL-2026-13
 svelte-mapping-core	*	MAL-2026-13384	https://osv.dev/vulnerability/MAL-2026-13384
 svelte-metric-map	*	MAL-2026-11390	https://osv.dev/vulnerability/MAL-2026-11390
 svelte-monorepo	*	MAL-2026-151	https://osv.dev/vulnerability/MAL-2026-151
+svelte-streak-board	1.0.0	MAL-0000-louai-svelte-streak-board	https://github.com/ossf/malicious-packages/pull/2030
 svelte-streak-kit	*	MAL-2026-13679	https://osv.dev/vulnerability/MAL-2026-13679
 svelte-streak-map	*	MAL-2026-14500	https://osv.dev/vulnerability/MAL-2026-14500
 svelte-streak-metric	*	MAL-2026-11391	https://osv.dev/vulnerability/MAL-2026-11391
