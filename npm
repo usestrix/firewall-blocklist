@@ -97325,6 +97325,7 @@ gx-ui-common	1.2.66	MAL-2025-41446	https://osv.dev/vulnerability/MAL-2025-41446
 gx-ui-common	1.2.67	MAL-2025-41446	https://osv.dev/vulnerability/MAL-2025-41446
 gx-ui-common	1.2.68	MAL-2025-41446	https://osv.dev/vulnerability/MAL-2025-41446
 gxinczwklhdeakmr	*	MAL-2022-3537	https://osv.dev/vulnerability/MAL-2022-3537
+gxinztech-baileys	*	MAL-0000-ghsa-malware-02fc7ecdfffd882b	https://github.com/ossf/malicious-packages/blob/8213c5daa3cd46abc9366e7021a8bf84279563be/osv/malicious/npm/gxinztech-baileys/MAL-0000-ghsa-malware-02fc7ecdfffd882b.json
 gxinztech-baileys	2.1.2	MAL-2026-22388	https://osv.dev/vulnerability/MAL-2026-22388
 gxm-reference-web-auth-server	*	MAL-2022-3538	https://osv.dev/vulnerability/MAL-2022-3538
 gxqobal	*	MAL-2022-3539	https://osv.dev/vulnerability/MAL-2022-3539
