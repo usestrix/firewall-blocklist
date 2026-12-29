@@ -44,6 +44,15 @@ github.com/dimetro-only/slv	*	MAL-2026-21954	https://osv.dev/vulnerability/MAL-2
 github.com/elenardi/belajar-golang	0.0.0-20220317093440-fa630b61d1f1	MAL-0000-metaforensics-github-com-elenardi-belajar-golang	https://github.com/ossf/malicious-packages/pull/2021
 github.com/etherdev12/go-rpc	>=0.1.3	MAL-2026-21955	https://osv.dev/vulnerability/MAL-2026-21955
 github.com/evilgodfahim/kal	v0.0.0-20260805062327-23dc26d5459b	MAL-0000-levpachmanov-3c545d1fa1b45be4	https://github.com/ossf/malicious-packages/pull/1835
+github.com/frmdeveloper/gdrive-go	v0.0.0-20261120034643-14cb633ac0b0	MAL-0000-frmdeveloper-gdrive-go	https://github.com/ossf/malicious-packages/pull/2042
+github.com/frmdeveloper/mywagua	v0.0.0-20261202124334-498fa7f6433f	MAL-0000-frmdeveloper-mywagua	https://github.com/ossf/malicious-packages/pull/2042
+github.com/frmdeveloper/mywagua	v0.0.0-20261202124334-50a2e9429cda	MAL-0000-frmdeveloper-mywagua	https://github.com/ossf/malicious-packages/pull/2042
+github.com/frmdeveloper/mywagua	v0.0.0-20261216123708-7df8b1ad3451	MAL-0000-frmdeveloper-mywagua	https://github.com/ossf/malicious-packages/pull/2042
+github.com/frmdeveloper/mywagua	v0.0.0-20261223131924-dbf884b97fee	MAL-0000-frmdeveloper-mywagua	https://github.com/ossf/malicious-packages/pull/2042
+github.com/frmdeveloper/mywagua	v0.0.0-20261223134456-603b0eb6c512	MAL-0000-frmdeveloper-mywagua	https://github.com/ossf/malicious-packages/pull/2042
+github.com/frmdeveloper/mywagua	v0.0.0-20261227131231-018254acc540	MAL-0000-frmdeveloper-mywagua	https://github.com/ossf/malicious-packages/pull/2042
+github.com/frmdeveloper/mywagua	v0.0.0-20261227221702-1f579351b1ea	MAL-0000-frmdeveloper-mywagua	https://github.com/ossf/malicious-packages/pull/2042
+github.com/frmdeveloper/readsw	v0.0.0-20261120034342-da66a82b918e	MAL-0000-frmdeveloper-readsw	https://github.com/ossf/malicious-packages/pull/2042
 github.com/ivandonyk/Crypto-Trader	0.0.0-20200218172335-f1f5b7b53121	MAL-0000-metaforensics-github-com-ivandonyk-crypto-trader	https://github.com/ossf/malicious-packages/pull/2021
 github.com/ivandonyk/Websocket-Client	0.0.0-20200410194124-708f10862a59	MAL-0000-metaforensics-github-com-ivandonyk-websocket-client	https://github.com/ossf/malicious-packages/pull/2021
 github.com/jack8960/guuidx	*	MAL-2026-21956	https://osv.dev/vulnerability/MAL-2026-21956
