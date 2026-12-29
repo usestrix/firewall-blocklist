@@ -5682,6 +5682,7 @@ heleket-invoice-creation	1.1.0	MAL-0000-heleket-invoice-creation	https://github.
 heleket-invoice-creation	1.1.0	MAL-2026-22370	https://osv.dev/vulnerability/MAL-2026-22370
 heleket-invoice-creation	1.1.1	MAL-0000-heleket-invoice-creation	https://github.com/ossf/malicious-packages/pull/2018
 heleket-invoice-creation	1.1.1	MAL-2026-22370	https://osv.dev/vulnerability/MAL-2026-22370
+heleket-invoice-creation	1.1.2	MAL-0000-amazon-inspector-b977522aaec783cb	https://github.com/ossf/malicious-packages/blob/caee01a32bce773b32c3d1b63360100cc63e9cd5/osv/malicious/pypi/heleket-invoice-creation/MAL-0000-amazon-inspector-b977522aaec783cb.json
 heleket-invoice-creation	1.1.2	MAL-0000-heleket-invoice-creation	https://github.com/ossf/malicious-packages/pull/2018
 heleket-invoice-creation	1.1.2	MAL-2026-22370	https://osv.dev/vulnerability/MAL-2026-22370
 heleket-off	1.0.0	MAL-0000-heleket-off	https://github.com/ossf/malicious-packages/pull/2018
@@ -5868,8 +5869,10 @@ httpcpu	*	MAL-2023-3725	https://osv.dev/vulnerability/MAL-2023-3725
 httpcraft	*	MAL-2023-3726	https://osv.dev/vulnerability/MAL-2023-3726
 httpcv	*	MAL-2023-3727	https://osv.dev/vulnerability/MAL-2023-3727
 httpfetch	1.0.0	MAL-2026-22358	https://osv.dev/vulnerability/MAL-2026-22358
+httpfetch	1.1.0	MAL-0000-amazon-inspector-22fa3f2408a2da1d	https://github.com/ossf/malicious-packages/blob/caee01a32bce773b32c3d1b63360100cc63e9cd5/osv/malicious/pypi/httpfetch/MAL-0000-amazon-inspector-22fa3f2408a2da1d.json
 httpfetch	1.1.0	MAL-2026-22358	https://osv.dev/vulnerability/MAL-2026-22358
 httpfetch	2.0.0	MAL-2026-22358	https://osv.dev/vulnerability/MAL-2026-22358
+httpfetch	2.1.0	MAL-0000-amazon-inspector-28db34fb60222cd8	https://github.com/ossf/malicious-packages/blob/caee01a32bce773b32c3d1b63360100cc63e9cd5/osv/malicious/pypi/httpfetch/MAL-0000-amazon-inspector-28db34fb60222cd8.json
 httpfetch	2.1.0	MAL-2026-22358	https://osv.dev/vulnerability/MAL-2026-22358
 httpfluent	0.1	MAL-2025-933	https://osv.dev/vulnerability/MAL-2025-933
 httpgame	*	MAL-2023-3728	https://osv.dev/vulnerability/MAL-2023-3728
