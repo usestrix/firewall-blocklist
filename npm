@@ -43031,7 +43031,7 @@ bfgfvh	*	MAL-2025-15635	https://osv.dev/vulnerability/MAL-2025-15635
 bfgr3	*	MAL-2025-15636	https://osv.dev/vulnerability/MAL-2025-15636
 bfgr34	*	MAL-2025-15637	https://osv.dev/vulnerability/MAL-2025-15637
 bfgt4423	*	MAL-2025-15638	https://osv.dev/vulnerability/MAL-2025-15638
-bfin-utils	*	MAL-0000-ghsa-malware-01334ec5bd2addb1	https://github.com/ossf/malicious-packages/blob/7516fc8cd903709df74235eff1d0272ada76d8c8/osv/malicious/npm/bfin-utils/MAL-0000-ghsa-malware-01334ec5bd2addb1.json
+bfin-utils	*	MAL-2026-22431	https://osv.dev/vulnerability/MAL-2026-22431
 bfingers	*	MAL-2025-15639	https://osv.dev/vulnerability/MAL-2025-15639
 bfiweb	*	MAL-2025-6331	https://osv.dev/vulnerability/MAL-2025-6331
 bfjus	*	MAL-2022-1509	https://osv.dev/vulnerability/MAL-2022-1509
