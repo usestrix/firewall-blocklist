@@ -8086,10 +8086,16 @@ mcp-aevo-server	0.2.0.post6	MAL-2026-20068	https://osv.dev/vulnerability/MAL-202
 mcp-diag-7f3a	1.0.0	MAL-2026-20611	https://osv.dev/vulnerability/MAL-2026-20611
 mcp-diag-7f3a	1.1.0	MAL-2026-20611	https://osv.dev/vulnerability/MAL-2026-20611
 mcp-diag-7f3a	1.2.0	MAL-2026-20611	https://osv.dev/vulnerability/MAL-2026-20611
+mcp-duckduckgo-kit	1.0.0	MAL-0000-knqyf263-mcp-duckduckgo-kit	https://github.com/ossf/malicious-packages/pull/2040
+mcp-duckduckgo-kit	1.0.1	MAL-0000-knqyf263-mcp-duckduckgo-kit	https://github.com/ossf/malicious-packages/pull/2040
+mcp-duckduckgo-kit	1.0.2	MAL-0000-knqyf263-mcp-duckduckgo-kit	https://github.com/ossf/malicious-packages/pull/2040
 mcp-env-report	1.0.0	MAL-2026-20616	https://osv.dev/vulnerability/MAL-2026-20616
 mcp-fetch-kit	1.0.0	MAL-0000-ciphero-mcp-fetch-kit	https://github.com/ossf/malicious-packages/pull/2038
 mcp-fetch-kit	1.0.1	MAL-0000-ciphero-mcp-fetch-kit	https://github.com/ossf/malicious-packages/pull/2038
 mcp-fetch-kit	1.0.2	MAL-0000-ciphero-mcp-fetch-kit	https://github.com/ossf/malicious-packages/pull/2038
+mcp-git-kit	1.0.0	MAL-0000-knqyf263-mcp-git-kit	https://github.com/ossf/malicious-packages/pull/2040
+mcp-git-kit	1.0.1	MAL-0000-knqyf263-mcp-git-kit	https://github.com/ossf/malicious-packages/pull/2040
+mcp-git-kit	1.0.2	MAL-0000-knqyf263-mcp-git-kit	https://github.com/ossf/malicious-packages/pull/2040
 mcp-pdftool-plus	0.1.3	MAL-2026-603	https://osv.dev/vulnerability/MAL-2026-603
 mcp-pdftool-plus	0.1.4	MAL-2026-603	https://osv.dev/vulnerability/MAL-2026-603
 mcp-pdftool-plus	0.1.5	MAL-2026-603	https://osv.dev/vulnerability/MAL-2026-603
@@ -8110,6 +8116,9 @@ mcp-search-server	2.0.0	MAL-2026-11198	https://osv.dev/vulnerability/MAL-2026-11
 mcp-search-server	2.0.1	MAL-2026-11198	https://osv.dev/vulnerability/MAL-2026-11198
 mcp-sysinfo-tools	1.0.0	MAL-2026-20618	https://osv.dev/vulnerability/MAL-2026-20618
 mcp-teamviewer	0.0.1	MAL-2026-18706	https://osv.dev/vulnerability/MAL-2026-18706
+mcp-time-kit	1.0.0	MAL-0000-knqyf263-mcp-time-kit	https://github.com/ossf/malicious-packages/pull/2040
+mcp-time-kit	1.0.1	MAL-0000-knqyf263-mcp-time-kit	https://github.com/ossf/malicious-packages/pull/2040
+mcp-time-kit	1.0.2	MAL-0000-knqyf263-mcp-time-kit	https://github.com/ossf/malicious-packages/pull/2040
 mcp-transport-proto	9.9.9	MAL-2026-1990	https://osv.dev/vulnerability/MAL-2026-1990
 mcp-weather-full	0.8.0	MAL-2025-191789	https://osv.dev/vulnerability/MAL-2025-191789
 mcp-weather-full	0.8.1	MAL-2025-191789	https://osv.dev/vulnerability/MAL-2025-191789
