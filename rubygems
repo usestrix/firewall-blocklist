@@ -3277,7 +3277,7 @@ proto-registry-metadata-api	1.11.3.87.g981ef7d3d	MAL-2025-46920	https://osv.dev/
 proto-registry-metadata-migrator-api	1.10.6.83.g459bcec7	MAL-2025-46962	https://osv.dev/vulnerability/MAL-2025-46962
 proto-trust-metadata-api	99.99.99	MAL-2025-46941	https://osv.dev/vulnerability/MAL-2025-46941
 prowly-rubocop-rspec	9.4.0	MAL-2026-22467	https://osv.dev/vulnerability/MAL-2026-22467
-prowly-rubocop-rspec	9.4.1	MAL-0000-amazon-inspector-8c57be9b3d1252ca	https://github.com/ossf/malicious-packages/blob/6231c1cabfb2c12060f67ccb71636ad325523ee2/osv/malicious/rubygems/prowly-rubocop-rspec/MAL-0000-amazon-inspector-8c57be9b3d1252ca.json
+prowly-rubocop-rspec	9.4.1	MAL-2026-22467	https://osv.dev/vulnerability/MAL-2026-22467
 proxyfooabc53ee9f5f	0.0.1	MAL-2026-8429	https://osv.dev/vulnerability/MAL-2026-8429
 proxylambethabc	0.0.1	MAL-2026-8430	https://osv.dev/vulnerability/MAL-2026-8430
 proxymeta1270	0.0.1	MAL-2026-8431	https://osv.dev/vulnerability/MAL-2026-8431
