@@ -88486,9 +88486,7 @@ forever-webpack-whitedwarf-nextjs	*	MAL-2025-187015	https://osv.dev/vulnerabilit
 forever-zephyr-pavo-slides	*	MAL-2025-187016	https://osv.dev/vulnerability/MAL-2025-187016
 forge-app-bones	*	MAL-2022-3104	https://osv.dev/vulnerability/MAL-2022-3104
 forge-extended	*	MAL-2026-12040	https://osv.dev/vulnerability/MAL-2026-12040
-forge-gas-diff	*	MAL-0000-ghsa-malware-97ec43662d332c66	https://github.com/ossf/malicious-packages/blob/c1b8159765ecfafb2ea9960748461f7da68f6ed0/osv/malicious/npm/forge-gas-diff/MAL-0000-ghsa-malware-97ec43662d332c66.json
-forge-gas-diff	1.0.0	MAL-2026-13516	https://osv.dev/vulnerability/MAL-2026-13516
-forge-gas-diff	1.0.1	MAL-2026-13516	https://osv.dev/vulnerability/MAL-2026-13516
+forge-gas-diff	*	MAL-2026-13516	https://osv.dev/vulnerability/MAL-2026-13516
 forge-jsx	*	MAL-2026-2884	https://osv.dev/vulnerability/MAL-2026-2884
 forge-jsx2	*	MAL-2026-5568	https://osv.dev/vulnerability/MAL-2026-5568
 forge-jsx4	*	MAL-2026-6279	https://osv.dev/vulnerability/MAL-2026-6279
@@ -91184,8 +91182,7 @@ garimaprasad	*	MAL-2025-171257	https://osv.dev/vulnerability/MAL-2025-171257
 garretts	*	MAL-2025-21194	https://osv.dev/vulnerability/MAL-2025-21194
 gartcl	*	MAL-2025-21195	https://osv.dev/vulnerability/MAL-2025-21195
 garud-production	*	MAL-2025-48684	https://osv.dev/vulnerability/MAL-2025-48684
-gas-diff-core	*	MAL-0000-ghsa-malware-c7785584e5fc2356	https://github.com/ossf/malicious-packages/blob/c1b8159765ecfafb2ea9960748461f7da68f6ed0/osv/malicious/npm/gas-diff-core/MAL-0000-ghsa-malware-c7785584e5fc2356.json
-gas-diff-core	1.0.0	MAL-2026-13517	https://osv.dev/vulnerability/MAL-2026-13517
+gas-diff-core	*	MAL-2026-13517	https://osv.dev/vulnerability/MAL-2026-13517
 gas-fee-saver	*	MAL-2025-2104	https://osv.dev/vulnerability/MAL-2025-2104
 gas-log	*	MAL-2026-6962	https://osv.dev/vulnerability/MAL-2026-6962
 gas-monitor	1.1.0	MAL-2026-15621	https://osv.dev/vulnerability/MAL-2026-15621
@@ -210799,7 +210796,7 @@ tobrut-naughty-nubliesp	*	MAL-2025-169128	https://osv.dev/vulnerability/MAL-2025
 tobyweb	*	MAL-2025-37006	https://osv.dev/vulnerability/MAL-2025-37006
 toc-generator-markdown	*	MAL-2025-2790	https://osv.dev/vulnerability/MAL-2025-2790
 tochka-cyclops-api	*	MAL-2022-6598	https://osv.dev/vulnerability/MAL-2022-6598
-today-init	*	MAL-0000-ghsa-malware-1d88efcc888ac32b	https://github.com/ossf/malicious-packages/blob/c1b8159765ecfafb2ea9960748461f7da68f6ed0/osv/malicious/npm/today-init/MAL-0000-ghsa-malware-1d88efcc888ac32b.json
+today-init	*	MAL-2026-22468	https://osv.dev/vulnerability/MAL-2026-22468
 today-only-free-coin-master-spins-working-dzdkzs	*	MAL-2025-46347	https://osv.dev/vulnerability/MAL-2025-46347
 todayistheday123	*	MAL-2025-42101	https://osv.dev/vulnerability/MAL-2025-42101
 todlib	*	MAL-2025-37007	https://osv.dev/vulnerability/MAL-2025-37007
