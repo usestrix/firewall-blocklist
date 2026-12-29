@@ -8857,6 +8857,7 @@
 @lendkzn/baileys	*	MAL-0000-lendkzn-baileys	https://github.com/ossf/malicious-packages/pull/1784
 @lendkzn/baileys	*	MAL-2026-19963	https://osv.dev/vulnerability/MAL-2026-19963
 @lendkzn/xntaabail	*	MAL-2026-17364	https://osv.dev/vulnerability/MAL-2026-17364
+@lendofficial/baileys	0.1.1	MAL-0000-lendofficial-baileys	https://github.com/ossf/malicious-packages/pull/2037
 @lendxntaa/baileys	*	MAL-2026-17365	https://osv.dev/vulnerability/MAL-2026-17365
 @lensapp/eslint-config	*	MAL-2025-5835	https://osv.dev/vulnerability/MAL-2025-5835
 @leofinzelik/rainbowkit	*	MAL-2025-8424	https://osv.dev/vulnerability/MAL-2025-8424
