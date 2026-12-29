@@ -28360,7 +28360,6 @@ agentmono	*	MAL-2025-48912	https://osv.dev/vulnerability/MAL-2025-48912
 agentpost-cache-check	*	MAL-2026-22471	https://osv.dev/vulnerability/MAL-2026-22471
 agentpost-cache-check	0.0.1	MAL-0000-metaforensics-agentpost-cache-check	https://github.com/ossf/malicious-packages/pull/2003
 agentpost-review-cache	*	MAL-2026-22473	https://osv.dev/vulnerability/MAL-2026-22473
-agentpost-review-cache	0.0.1	MAL-0000-amazon-inspector-b1522de931e4eb19	https://github.com/ossf/malicious-packages/blob/471eda7c012a1cd15237c09105dc5b8ec5060a31/osv/malicious/npm/agentpost-review-cache/MAL-0000-amazon-inspector-b1522de931e4eb19.json
 agentpost-review-cache	0.0.1	MAL-0000-metaforensics-agentpost-review-cache	https://github.com/ossf/malicious-packages/pull/2003
 agentrc-security-poc-policy	1.0.0	MAL-2026-16005	https://osv.dev/vulnerability/MAL-2026-16005
 agents-a365-runtime	*	MAL-2026-3149	https://osv.dev/vulnerability/MAL-2026-3149
@@ -219918,7 +219917,7 @@ user-journey-tracker	9.9.9	MAL-2025-3424	https://osv.dev/vulnerability/MAL-2025-
 user-lambda-decompress-benchmark-omega	*	MAL-2025-190125	https://osv.dev/vulnerability/MAL-2025-190125
 user-mgmt	*	MAL-2025-37966	https://osv.dev/vulnerability/MAL-2025-37966
 user-paypal	*	MAL-2025-2429	https://osv.dev/vulnerability/MAL-2025-2429
-user-profile-api-client	1.0.0	MAL-0000-amazon-inspector-e0d4e3579ebdf071	https://github.com/ossf/malicious-packages/blob/471eda7c012a1cd15237c09105dc5b8ec5060a31/osv/malicious/npm/user-profile-api-client/MAL-0000-amazon-inspector-e0d4e3579ebdf071.json
+user-profile-api-client	1.0.0	MAL-2026-22480	https://osv.dev/vulnerability/MAL-2026-22480
 user-refactor-cluster-transpile-eta	*	MAL-2025-190126	https://osv.dev/vulnerability/MAL-2025-190126
 user-reject-good-code-sed	*	MAL-2025-190127	https://osv.dev/vulnerability/MAL-2025-190127
 user-root-node-transpile-class	*	MAL-2025-190128	https://osv.dev/vulnerability/MAL-2025-190128
