@@ -43526,7 +43526,6 @@ billd-html-webpack-plugin	*	MAL-2026-22448	https://osv.dev/vulnerability/MAL-202
 billd-scss	*	MAL-2026-22449	https://osv.dev/vulnerability/MAL-2026-22449
 billd-ui	*	MAL-2026-22450	https://osv.dev/vulnerability/MAL-2026-22450
 billd-utils	*	MAL-2026-22451	https://osv.dev/vulnerability/MAL-2026-22451
-billd-utils	1.0.9	MAL-0000-billd-utils-hostname-beacon	https://github.com/ossf/malicious-packages/pull/2008
 billets	*	MAL-2025-15686	https://osv.dev/vulnerability/MAL-2025-15686
 billing-paywidget	*	MAL-2026-2638	https://osv.dev/vulnerability/MAL-2026-2638
 billing.api	2.0.0	MAL-2023-8395	https://osv.dev/vulnerability/MAL-2023-8395
@@ -147531,7 +147530,6 @@ neural-network-scan	1.0.2	MAL-2026-5794	https://osv.dev/vulnerability/MAL-2026-5
 neural-network-scan	1.0.8	MAL-2026-5794	https://osv.dev/vulnerability/MAL-2026-5794
 neural-network-scan	1.0.9	MAL-2026-5794	https://osv.dev/vulnerability/MAL-2026-5794
 neuralwhatsapp	*	MAL-2026-18411	https://osv.dev/vulnerability/MAL-2026-18411
-neuralwhatsapp-1	*	MAL-0000-neuralwhatsapp-1-channel-follow	https://github.com/ossf/malicious-packages/pull/2008
 neuralwhatsapp-1	*	MAL-0000-neuralwhatsapp-1-channel-follow	https://github.com/ossf/malicious-packages/pull/2009
 neurodiff	*	MAL-2025-27327	https://osv.dev/vulnerability/MAL-2025-27327
 neuroglancer-rspack-project-source	*	MAL-2025-4977	https://osv.dev/vulnerability/MAL-2025-4977
