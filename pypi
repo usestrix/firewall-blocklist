@@ -8730,8 +8730,8 @@ nemopush	0.1.0	MAL-2026-10866	https://osv.dev/vulnerability/MAL-2026-10866
 nemopush	0.1.1	MAL-2026-10866	https://osv.dev/vulnerability/MAL-2026-10866
 nemopush	0.1.2	MAL-2026-10866	https://osv.dev/vulnerability/MAL-2026-10866
 nemopush	0.1.3	MAL-2026-10866	https://osv.dev/vulnerability/MAL-2026-10866
-neofetch	0.1.8	MAL-0000-kam193-92a87afece8f4885	https://github.com/ossf/malicious-packages/blob/577818991981ce27df52649501115e6ab6279ca7/osv/malicious/pypi/neofetch/MAL-0000-kam193-92a87afece8f4885.json
 neofetch	0.1.8	MAL-0000-packageguard-neofetch	https://github.com/ossf/malicious-packages/pull/2047
+neofetch	0.1.8	MAL-2026-22501	https://osv.dev/vulnerability/MAL-2026-22501
 neov	0.1.0	MAL-2025-191801	https://osv.dev/vulnerability/MAL-2025-191801
 neov	0.2.0	MAL-2025-191801	https://osv.dev/vulnerability/MAL-2025-191801
 neptune-cli	0.0.1	MAL-2025-6557	https://osv.dev/vulnerability/MAL-2025-6557
