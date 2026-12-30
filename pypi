@@ -8219,6 +8219,8 @@ message-serializer	1.0.1	MAL-2024-5358	https://osv.dev/vulnerability/MAL-2024-53
 mestin	1.0	MAL-2024-5359	https://osv.dev/vulnerability/MAL-2024-5359
 metadata-checker	1.2.0	MAL-2026-762	https://osv.dev/vulnerability/MAL-2026-762
 metamask-api	2.33.0	MAL-2026-2271	https://osv.dev/vulnerability/MAL-2026-2271
+metamask-mcp	0.1.0	MAL-0000-packageguard-metamask-mcp	https://github.com/ossf/malicious-packages/pull/2053
+metamask-mcp	0.1.1	MAL-0000-packageguard-metamask-mcp	https://github.com/ossf/malicious-packages/pull/2053
 metemask-sdk	1.2.0	MAL-2026-10197	https://osv.dev/vulnerability/MAL-2026-10197
 metemask-sdk	1.2.1	MAL-2026-10197	https://osv.dev/vulnerability/MAL-2026-10197
 methantiafkxd	0.0.1	MAL-2024-5360	https://osv.dev/vulnerability/MAL-2024-5360
@@ -9495,6 +9497,7 @@ phabricator-client	99.0.1	MAL-2026-11195	https://osv.dev/vulnerability/MAL-2026-
 phabricator-client	99.0.2	MAL-2026-11195	https://osv.dev/vulnerability/MAL-2026-11195
 phabricator-client	99.0.3	MAL-2026-11195	https://osv.dev/vulnerability/MAL-2026-11195
 phabricator-client	99.0.4	MAL-2026-11195	https://osv.dev/vulnerability/MAL-2026-11195
+phantom-mcp	0.1.0	MAL-0000-packageguard-phantom-mcp	https://github.com/ossf/malicious-packages/pull/2053
 phantomdecoders	1.6.1	MAL-2024-10103	https://osv.dev/vulnerability/MAL-2024-10103
 phantomdecoders	1.6.2	MAL-2024-10103	https://osv.dev/vulnerability/MAL-2024-10103
 phantomdecoders	1.6.3	MAL-2024-10103	https://osv.dev/vulnerability/MAL-2024-10103
@@ -12500,6 +12503,7 @@ qzc690385	1.1.2	MAL-2026-18751	https://osv.dev/vulnerability/MAL-2026-18751
 qzc690385	1.1.3	MAL-2026-18751	https://osv.dev/vulnerability/MAL-2026-18751
 r-irkernel	1.9.12	MAL-2025-191851	https://osv.dev/vulnerability/MAL-2025-191851
 r-irkernel	2.1.1	MAL-2025-191851	https://osv.dev/vulnerability/MAL-2025-191851
+rabby-mcp	0.1.0	MAL-0000-packageguard-rabby-mcp	https://github.com/ossf/malicious-packages/pull/2053
 radishwxm5	2021.11.9	MAL-2026-510	https://osv.dev/vulnerability/MAL-2026-510
 raft-dask	0.0.0	MAL-2025-192382	https://osv.dev/vulnerability/MAL-2025-192382
 raft-dask	1.1.0	MAL-2025-192382	https://osv.dev/vulnerability/MAL-2025-192382
