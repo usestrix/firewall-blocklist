@@ -31463,8 +31463,8 @@ amber-jewel-kov220-project	*	MAL-2025-14438	https://osv.dev/vulnerability/MAL-20
 amber-kbnjp-iif76-ice-project	*	MAL-2025-14439	https://osv.dev/vulnerability/MAL-2025-14439
 amber-mountain-gab870-project	*	MAL-2025-14440	https://osv.dev/vulnerability/MAL-2025-14440
 amber-nugget-uvx187-project	*	MAL-2025-14441	https://osv.dev/vulnerability/MAL-2025-14441
-amber-otter-helper	*	MAL-0000-ghsa-malware-440443c02583e636	https://github.com/ossf/malicious-packages/blob/557ed4d1906dabbdfd64781245327175915e1f7f/osv/malicious/npm/amber-otter-helper/MAL-0000-ghsa-malware-440443c02583e636.json
-amber-otter-helper.remote	*	MAL-0000-ghsa-malware-129a312ee2016a38	https://github.com/ossf/malicious-packages/blob/557ed4d1906dabbdfd64781245327175915e1f7f/osv/malicious/npm/amber-otter-helper.remote/MAL-0000-ghsa-malware-129a312ee2016a38.json
+amber-otter-helper	*	MAL-2026-22502	https://osv.dev/vulnerability/MAL-2026-22502
+amber-otter-helper.remote	*	MAL-2026-22503	https://osv.dev/vulnerability/MAL-2026-22503
 amber-pinnacle-xei075-project	*	MAL-2025-14442	https://osv.dev/vulnerability/MAL-2025-14442
 amber-pulse-olu886-project	*	MAL-2025-14443	https://osv.dev/vulnerability/MAL-2025-14443
 amber-qx1i3-7cfzu-ultra-project	*	MAL-2025-14444	https://osv.dev/vulnerability/MAL-2025-14444
@@ -174191,8 +174191,8 @@ quiet-lantern-b4f6	*	MAL-2026-21745	https://osv.dev/vulnerability/MAL-2026-21745
 quiet-lantern-e9db	*	MAL-2026-21746	https://osv.dev/vulnerability/MAL-2026-21746
 quiet-maroon-narwhal	*	MAL-2025-70141	https://osv.dev/vulnerability/MAL-2025-70141
 quiet-maroon-salamander	*	MAL-2025-70142	https://osv.dev/vulnerability/MAL-2025-70142
-quiet-pine-helper	*	MAL-0000-ghsa-malware-11ef95d9d9e354c7	https://github.com/ossf/malicious-packages/blob/557ed4d1906dabbdfd64781245327175915e1f7f/osv/malicious/npm/quiet-pine-helper/MAL-0000-ghsa-malware-11ef95d9d9e354c7.json
-quiet-pine-helper.remote	*	MAL-0000-ghsa-malware-083d5bf3ba0ade25	https://github.com/ossf/malicious-packages/blob/557ed4d1906dabbdfd64781245327175915e1f7f/osv/malicious/npm/quiet-pine-helper.remote/MAL-0000-ghsa-malware-083d5bf3ba0ade25.json
+quiet-pine-helper	*	MAL-2026-22504	https://osv.dev/vulnerability/MAL-2026-22504
+quiet-pine-helper.remote	*	MAL-2026-22505	https://osv.dev/vulnerability/MAL-2026-22505
 quiet-silver-goat	*	MAL-2025-70143	https://osv.dev/vulnerability/MAL-2025-70143
 quiet_antelope_z3n	*	MAL-2025-129673	https://osv.dev/vulnerability/MAL-2025-129673
 quiet_basilisk_z3n	*	MAL-2025-89887	https://osv.dev/vulnerability/MAL-2025-89887
