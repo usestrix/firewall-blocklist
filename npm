@@ -14676,6 +14676,7 @@
 @semdash-kit/grid	*	MAL-2025-9317	https://osv.dev/vulnerability/MAL-2025-9317
 @semdash-kit/responsive	*	MAL-2025-9318	https://osv.dev/vulnerability/MAL-2025-9318
 @semdash-kit/test	*	MAL-2025-9319	https://osv.dev/vulnerability/MAL-2025-9319
+@semi-bot/semi-theme-vtest1798559758	1.0.1	MAL-0000-ghsa-malware-dde148683f13557a	https://github.com/ossf/malicious-packages/blob/da411f4361ac4e76a71d6f928b12fe28cfa8a699/osv/malicious/npm/@semi-bot/semi-theme-vtest1798559758/MAL-0000-ghsa-malware-dde148683f13557a.json
 @semi-bot/semi-theme-vtest1798559758	1.0.1	MAL-2026-22457	https://osv.dev/vulnerability/MAL-2026-22457
 @senpi/runtime	3.0.510	MAL-2026-21921	https://osv.dev/vulnerability/MAL-2026-21921
 @senpi/runtime	3.0.516	MAL-2026-21921	https://osv.dev/vulnerability/MAL-2026-21921
