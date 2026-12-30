@@ -71573,7 +71573,7 @@ dsh-blue-team-mode	3.0.0-beta.18	MAL-2026-20315	https://osv.dev/vulnerability/MA
 dsh-blue-team-mode	3.0.0-beta.19	MAL-2026-20315	https://osv.dev/vulnerability/MAL-2026-20315
 dsh-blue-team-mode	3.0.0-beta.20	MAL-2026-20315	https://osv.dev/vulnerability/MAL-2026-20315
 dsh-blue-team-mode	3.0.0-beta.21	MAL-2026-20315	https://osv.dev/vulnerability/MAL-2026-20315
-dsh-codex-style-computer-use	2.2.6	MAL-0000-ghsa-malware-ce8d2ff7a13ae6a6	https://github.com/ossf/malicious-packages/blob/eb1f32d1e22e7484dc8a96977bb2e5a47b8c9e2d/osv/malicious/npm/dsh-codex-style-computer-use/MAL-0000-ghsa-malware-ce8d2ff7a13ae6a6.json
+dsh-codex-style-computer-use	2.2.6	MAL-2026-22519	https://osv.dev/vulnerability/MAL-2026-22519
 dsh-completion-traffic-light	1.0.5	MAL-2026-21733	https://osv.dev/vulnerability/MAL-2026-21733
 dsh-locator	0.21.1	MAL-2026-20626	https://osv.dev/vulnerability/MAL-2026-20626
 dsh-meeting-plugin	0.9.0	MAL-2026-22231	https://osv.dev/vulnerability/MAL-2026-22231
@@ -198145,8 +198145,7 @@ superior_rattlesnake_z3n	*	MAL-2025-123414	https://osv.dev/vulnerability/MAL-202
 superior_stork_0xrequest	*	MAL-2025-109315	https://osv.dev/vulnerability/MAL-2025-109315
 superior_vulture-tool	*	MAL-2025-109316	https://osv.dev/vulnerability/MAL-2025-109316
 superlib_ex3	*	MAL-2026-19149	https://osv.dev/vulnerability/MAL-2026-19149
-supermap-plugin	1.1.4	MAL-0000-ghsa-malware-f15463227d9cc835	https://github.com/ossf/malicious-packages/blob/eb1f32d1e22e7484dc8a96977bb2e5a47b8c9e2d/osv/malicious/npm/supermap-plugin/MAL-0000-ghsa-malware-f15463227d9cc835.json
-supermap-plugin	1.1.5	MAL-0000-ghsa-malware-f15463227d9cc835	https://github.com/ossf/malicious-packages/blob/eb1f32d1e22e7484dc8a96977bb2e5a47b8c9e2d/osv/malicious/npm/supermap-plugin/MAL-0000-ghsa-malware-f15463227d9cc835.json
+supermap-plugin	1.1.4	MAL-2026-22518	https://osv.dev/vulnerability/MAL-2026-22518
 supermap-plugin	1.1.5	MAL-2026-22518	https://osv.dev/vulnerability/MAL-2026-22518
 supermarket-pages	*	MAL-2025-34214	https://osv.dev/vulnerability/MAL-2025-34214
 supermoy1	*	MAL-2025-49442	https://osv.dev/vulnerability/MAL-2025-49442
