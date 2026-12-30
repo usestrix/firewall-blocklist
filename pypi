@@ -4757,6 +4757,7 @@ fastercode	1.0.0	MAL-2026-6206	https://osv.dev/vulnerability/MAL-2026-6206
 fastercoding	1.0.0	MAL-2026-6208	https://osv.dev/vulnerability/MAL-2026-6208
 fastertelethon	1.0.0	MAL-2025-191723	https://osv.dev/vulnerability/MAL-2025-191723
 fastertelethon	1.0.5	MAL-2025-191723	https://osv.dev/vulnerability/MAL-2025-191723
+fastfetch	0.1.8	MAL-0000-packageguard-fastfetch	https://github.com/ossf/malicious-packages/pull/2045
 fastgptmini	2.21	MAL-2026-5776	https://osv.dev/vulnerability/MAL-2026-5776
 fastgptmini	2.22	MAL-2026-5776	https://osv.dev/vulnerability/MAL-2026-5776
 fastgptmini	2.23	MAL-2026-5776	https://osv.dev/vulnerability/MAL-2026-5776
