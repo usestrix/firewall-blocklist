@@ -12674,8 +12674,8 @@ recursiveai-cli	99.0.0	MAL-2026-22495	https://osv.dev/vulnerability/MAL-2026-224
 redis-di-processor	0.1.8	MAL-2024-10152	https://osv.dev/vulnerability/MAL-2024-10152
 redteam-qxz7-utils	1.0.0	MAL-2026-5120	https://osv.dev/vulnerability/MAL-2026-5120
 reedworker	0.1.0	MAL-2026-18234	https://osv.dev/vulnerability/MAL-2026-18234
-reelpull	0.1.0	MAL-0000-amazon-inspector-4e2d813af32f6771	https://github.com/ossf/malicious-packages/blob/fc1b9251e53c925b0e95673100afd3919d376d90/osv/malicious/pypi/reelpull/MAL-0000-amazon-inspector-4e2d813af32f6771.json
-reelpull	0.1.1	MAL-0000-amazon-inspector-b19963ce5807d6ec	https://github.com/ossf/malicious-packages/blob/fc1b9251e53c925b0e95673100afd3919d376d90/osv/malicious/pypi/reelpull/MAL-0000-amazon-inspector-b19963ce5807d6ec.json
+reelpull	0.1.0	MAL-2026-22498	https://osv.dev/vulnerability/MAL-2026-22498
+reelpull	0.1.1	MAL-2026-22498	https://osv.dev/vulnerability/MAL-2026-22498
 reencode	*	MAL-2023-5903	https://osv.dev/vulnerability/MAL-2023-5903
 reequests	*	MAL-2022-7434	https://osv.dev/vulnerability/MAL-2022-7434
 reequests-toolbelt	*	MAL-2023-2147	https://osv.dev/vulnerability/MAL-2023-2147
@@ -17261,8 +17261,8 @@ useragentclient	1.0	MAL-2024-6190	https://osv.dev/vulnerability/MAL-2024-6190
 useragents	0.1	MAL-2025-2007	https://osv.dev/vulnerability/MAL-2025-2007
 useragents	0.1.1	MAL-2025-2007	https://osv.dev/vulnerability/MAL-2025-2007
 useregent-generator	1.6.5	MAL-2024-11741	https://osv.dev/vulnerability/MAL-2024-11741
-userhunt	0.1.0	MAL-0000-amazon-inspector-521f81665f00463f	https://github.com/ossf/malicious-packages/blob/fc1b9251e53c925b0e95673100afd3919d376d90/osv/malicious/pypi/userhunt/MAL-0000-amazon-inspector-521f81665f00463f.json
-userhunt	0.1.1	MAL-0000-amazon-inspector-b659198a2e39300c	https://github.com/ossf/malicious-packages/blob/fc1b9251e53c925b0e95673100afd3919d376d90/osv/malicious/pypi/userhunt/MAL-0000-amazon-inspector-b659198a2e39300c.json
+userhunt	0.1.0	MAL-2026-22499	https://osv.dev/vulnerability/MAL-2026-22499
+userhunt	0.1.1	MAL-2026-22499	https://osv.dev/vulnerability/MAL-2026-22499
 userver-requires-at-least-python-3-10	0.0.0	MAL-2026-606	https://osv.dev/vulnerability/MAL-2026-606
 userver-requires-at-least-python-3-10	9999	MAL-2026-606	https://osv.dev/vulnerability/MAL-2026-606
 usss	94.6	MAL-2024-10651	https://osv.dev/vulnerability/MAL-2024-10651
