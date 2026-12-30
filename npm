@@ -212944,6 +212944,9 @@ trochilus	50.0.0	MAL-2023-1323	https://osv.dev/vulnerability/MAL-2023-1323
 trollshell	*	MAL-2025-37221	https://osv.dev/vulnerability/MAL-2025-37221
 tromke	*	MAL-2025-37222	https://osv.dev/vulnerability/MAL-2025-37222
 tromolo	*	MAL-2025-37223	https://osv.dev/vulnerability/MAL-2025-37223
+tron-api	5.4.0	MAL-0000-tron-api	https://github.com/ossf/malicious-packages/pull/2055
+tronewb	6.0.0	MAL-0000-tronewb	https://github.com/ossf/malicious-packages/pull/2055
+tronwb	6.0.0	MAL-0000-tronwb	https://github.com/ossf/malicious-packages/pull/2055
 tronweb-tool	*	MAL-2026-333	https://osv.dev/vulnerability/MAL-2026-333
 trophyjs	*	MAL-2025-37224	https://osv.dev/vulnerability/MAL-2025-37224
 tropical-amaranth-cheetah	*	MAL-2025-71192	https://osv.dev/vulnerability/MAL-2025-71192
@@ -234049,6 +234052,8 @@ xterm-addon-clipboard	6.0.7	MAL-2023-8444	https://osv.dev/vulnerability/MAL-2023
 xterm-addon-unicode-graphemes	6.0.6	MAL-2023-8413	https://osv.dev/vulnerability/MAL-2023-8413
 xtjecifpdbkwqrnm	*	MAL-2025-40000	https://osv.dev/vulnerability/MAL-2025-40000
 xto10x	*	MAL-2024-9064	https://osv.dev/vulnerability/MAL-2024-9064
+xtronweb	5.3.0	MAL-0000-xtronweb	https://github.com/ossf/malicious-packages/pull/2055
+xtronweb	5.4.0	MAL-0000-xtronweb	https://github.com/ossf/malicious-packages/pull/2055
 xttrian-notthedevs	*	MAL-2025-111134	https://osv.dev/vulnerability/MAL-2025-111134
 xturebase	*	MAL-2025-40001	https://osv.dev/vulnerability/MAL-2025-40001
 xuanxue-jinnang-xingmingpian	*	MAL-2025-40002	https://osv.dev/vulnerability/MAL-2025-40002
