@@ -12665,6 +12665,9 @@ recontrol	*	MAL-2023-5900	https://osv.dev/vulnerability/MAL-2023-5900
 recpu	*	MAL-2023-5901	https://osv.dev/vulnerability/MAL-2023-5901
 recraft	*	MAL-2023-5902	https://osv.dev/vulnerability/MAL-2023-5902
 rectutils	1.1	MAL-2024-10151	https://osv.dev/vulnerability/MAL-2024-10151
+recursive-common	99.0.0	MAL-0000-packageguard-recursive-common	https://github.com/ossf/malicious-packages/pull/2044
+recursiveai	99.0.0	MAL-0000-packageguard-recursiveai	https://github.com/ossf/malicious-packages/pull/2044
+recursiveai-cli	99.0.0	MAL-0000-packageguard-recursiveai-cli	https://github.com/ossf/malicious-packages/pull/2044
 redis-di-processor	0.1.8	MAL-2024-10152	https://osv.dev/vulnerability/MAL-2024-10152
 redteam-qxz7-utils	1.0.0	MAL-2026-5120	https://osv.dev/vulnerability/MAL-2026-5120
 reedworker	0.1.0	MAL-2026-18234	https://osv.dev/vulnerability/MAL-2026-18234
@@ -15485,6 +15488,7 @@ tennacity	1.2.2	MAL-2026-10576	https://osv.dev/vulnerability/MAL-2026-10576
 tennsorflow	*	MAL-2023-2294	https://osv.dev/vulnerability/MAL-2023-2294
 tenorflow	*	MAL-2023-2295	https://osv.dev/vulnerability/MAL-2023-2295
 tenosrflow	*	MAL-2023-2296	https://osv.dev/vulnerability/MAL-2023-2296
+tenpureto	99.0.0	MAL-0000-packageguard-tenpureto	https://github.com/ossf/malicious-packages/pull/2044
 tensofliw	1.0.0	MAL-2024-6100	https://osv.dev/vulnerability/MAL-2024-6100
 tensofrlow	*	MAL-2023-2297	https://osv.dev/vulnerability/MAL-2023-2297
 tensoorflow	*	MAL-2023-2298	https://osv.dev/vulnerability/MAL-2023-2298
