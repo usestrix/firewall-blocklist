@@ -6321,19 +6321,17 @@ iscc-flag	0.0.1	MAL-2025-6527	https://osv.dev/vulnerability/MAL-2025-6527
 iscord-py	*	MAL-2023-1884	https://osv.dev/vulnerability/MAL-2023-1884
 iscord-webhook	*	MAL-2023-1885	https://osv.dev/vulnerability/MAL-2023-1885
 ishanx-helper	1.0.0	MAL-0000-ciphero-ishanx-helper	https://github.com/ossf/malicious-packages/pull/2052
-ishanx-helper	1.0.0	MAL-0000-kam193-4576573bb4b618cd	https://github.com/ossf/malicious-packages/blob/ccc9d49049efa0a859a947417993a9b71f4bc921/osv/malicious/pypi/ishanx-helper/MAL-0000-kam193-4576573bb4b618cd.json
 ishanx-helper	1.0.0	MAL-0000-packageguard-ishanx-helper	https://github.com/ossf/malicious-packages/pull/2051
 ishanx-helper	1.0.0	MAL-2026-22513	https://osv.dev/vulnerability/MAL-2026-22513
 ishanx-helper	1.0.1	MAL-0000-ciphero-ishanx-helper	https://github.com/ossf/malicious-packages/pull/2052
-ishanx-helper	1.0.1	MAL-0000-kam193-4576573bb4b618cd	https://github.com/ossf/malicious-packages/blob/ccc9d49049efa0a859a947417993a9b71f4bc921/osv/malicious/pypi/ishanx-helper/MAL-0000-kam193-4576573bb4b618cd.json
 ishanx-helper	1.0.1	MAL-0000-packageguard-ishanx-helper	https://github.com/ossf/malicious-packages/pull/2051
 ishanx-helper	1.0.1	MAL-2026-22513	https://osv.dev/vulnerability/MAL-2026-22513
 ishanx-helper	1.0.2	MAL-0000-ciphero-ishanx-helper	https://github.com/ossf/malicious-packages/pull/2052
-ishanx-helper	1.0.2	MAL-0000-kam193-4576573bb4b618cd	https://github.com/ossf/malicious-packages/blob/ccc9d49049efa0a859a947417993a9b71f4bc921/osv/malicious/pypi/ishanx-helper/MAL-0000-kam193-4576573bb4b618cd.json
 ishanx-helper	1.0.2	MAL-0000-packageguard-ishanx-helper	https://github.com/ossf/malicious-packages/pull/2051
+ishanx-helper	1.0.2	MAL-2026-22513	https://osv.dev/vulnerability/MAL-2026-22513
 ishanx-helper	1.0.3	MAL-0000-ciphero-ishanx-helper	https://github.com/ossf/malicious-packages/pull/2052
-ishanx-helper	1.0.3	MAL-0000-kam193-4576573bb4b618cd	https://github.com/ossf/malicious-packages/blob/ccc9d49049efa0a859a947417993a9b71f4bc921/osv/malicious/pypi/ishanx-helper/MAL-0000-kam193-4576573bb4b618cd.json
 ishanx-helper	1.0.3	MAL-0000-packageguard-ishanx-helper	https://github.com/ossf/malicious-packages/pull/2051
+ishanx-helper	1.0.3	MAL-2026-22513	https://osv.dev/vulnerability/MAL-2026-22513
 ismplejson	*	MAL-2023-1886	https://osv.dev/vulnerability/MAL-2023-1886
 isred	4.1.1	MAL-2024-5275	https://osv.dev/vulnerability/MAL-2024-5275
 isred	4.1.3	MAL-2024-5275	https://osv.dev/vulnerability/MAL-2024-5275
@@ -8226,11 +8224,9 @@ mestin	1.0	MAL-2024-5359	https://osv.dev/vulnerability/MAL-2024-5359
 metadata-checker	1.2.0	MAL-2026-762	https://osv.dev/vulnerability/MAL-2026-762
 metamask-api	2.33.0	MAL-2026-2271	https://osv.dev/vulnerability/MAL-2026-2271
 metamask-mcp	0.1.0	MAL-0000-ciphero-metamask-mcp	https://github.com/ossf/malicious-packages/pull/2013
-metamask-mcp	0.1.0	MAL-0000-kam193-22143136de76cf28	https://github.com/ossf/malicious-packages/blob/ccc9d49049efa0a859a947417993a9b71f4bc921/osv/malicious/pypi/metamask-mcp/MAL-0000-kam193-22143136de76cf28.json
 metamask-mcp	0.1.0	MAL-0000-packageguard-metamask-mcp	https://github.com/ossf/malicious-packages/pull/2053
 metamask-mcp	0.1.0	MAL-2026-22514	https://osv.dev/vulnerability/MAL-2026-22514
 metamask-mcp	0.1.1	MAL-0000-ciphero-metamask-mcp	https://github.com/ossf/malicious-packages/pull/2013
-metamask-mcp	0.1.1	MAL-0000-kam193-22143136de76cf28	https://github.com/ossf/malicious-packages/blob/ccc9d49049efa0a859a947417993a9b71f4bc921/osv/malicious/pypi/metamask-mcp/MAL-0000-kam193-22143136de76cf28.json
 metamask-mcp	0.1.1	MAL-0000-packageguard-metamask-mcp	https://github.com/ossf/malicious-packages/pull/2053
 metamask-mcp	0.1.1	MAL-2026-22514	https://osv.dev/vulnerability/MAL-2026-22514
 metemask-sdk	1.2.0	MAL-2026-10197	https://osv.dev/vulnerability/MAL-2026-10197
@@ -9161,7 +9157,6 @@ okinalek	0.0.0	MAL-2024-5434	https://osv.dev/vulnerability/MAL-2024-5434
 okite	0.0.7	MAL-2026-5283	https://osv.dev/vulnerability/MAL-2026-5283
 okite	0.0.8	MAL-2026-5283	https://osv.dev/vulnerability/MAL-2026-5283
 okx-mcp	0.1.0	MAL-0000-ciphero-okx-mcp	https://github.com/ossf/malicious-packages/pull/2013
-okx-mcp	0.1.0	MAL-0000-kam193-6e3d26145f9e277b	https://github.com/ossf/malicious-packages/blob/ccc9d49049efa0a859a947417993a9b71f4bc921/osv/malicious/pypi/okx-mcp/MAL-0000-kam193-6e3d26145f9e277b.json
 okx-mcp	0.1.0	MAL-2026-22515	https://osv.dev/vulnerability/MAL-2026-22515
 olana	*	MAL-2023-1917	https://osv.dev/vulnerability/MAL-2023-1917
 ollamaa	0.4.2	MAL-2026-16134	https://osv.dev/vulnerability/MAL-2026-16134
@@ -9513,7 +9508,6 @@ phabricator-client	99.0.2	MAL-2026-11195	https://osv.dev/vulnerability/MAL-2026-
 phabricator-client	99.0.3	MAL-2026-11195	https://osv.dev/vulnerability/MAL-2026-11195
 phabricator-client	99.0.4	MAL-2026-11195	https://osv.dev/vulnerability/MAL-2026-11195
 phantom-mcp	0.1.0	MAL-0000-ciphero-phantom-mcp	https://github.com/ossf/malicious-packages/pull/2013
-phantom-mcp	0.1.0	MAL-0000-kam193-a3020bdc11f5b1ce	https://github.com/ossf/malicious-packages/blob/ccc9d49049efa0a859a947417993a9b71f4bc921/osv/malicious/pypi/phantom-mcp/MAL-0000-kam193-a3020bdc11f5b1ce.json
 phantom-mcp	0.1.0	MAL-0000-packageguard-phantom-mcp	https://github.com/ossf/malicious-packages/pull/2053
 phantom-mcp	0.1.0	MAL-2026-22516	https://osv.dev/vulnerability/MAL-2026-22516
 phantomdecoders	1.6.1	MAL-2024-10103	https://osv.dev/vulnerability/MAL-2024-10103
@@ -12522,7 +12516,6 @@ qzc690385	1.1.3	MAL-2026-18751	https://osv.dev/vulnerability/MAL-2026-18751
 r-irkernel	1.9.12	MAL-2025-191851	https://osv.dev/vulnerability/MAL-2025-191851
 r-irkernel	2.1.1	MAL-2025-191851	https://osv.dev/vulnerability/MAL-2025-191851
 rabby-mcp	0.1.0	MAL-0000-ciphero-rabby-mcp	https://github.com/ossf/malicious-packages/pull/2013
-rabby-mcp	0.1.0	MAL-0000-kam193-6848c3fd2e8c535a	https://github.com/ossf/malicious-packages/blob/ccc9d49049efa0a859a947417993a9b71f4bc921/osv/malicious/pypi/rabby-mcp/MAL-0000-kam193-6848c3fd2e8c535a.json
 rabby-mcp	0.1.0	MAL-0000-packageguard-rabby-mcp	https://github.com/ossf/malicious-packages/pull/2053
 rabby-mcp	0.1.0	MAL-2026-22517	https://osv.dev/vulnerability/MAL-2026-22517
 radishwxm5	2021.11.9	MAL-2026-510	https://osv.dev/vulnerability/MAL-2026-510
