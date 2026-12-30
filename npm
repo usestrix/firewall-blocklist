@@ -48159,6 +48159,7 @@ bx-ui-view	1.0.0	MAL-2026-16064	https://osv.dev/vulnerability/MAL-2026-16064
 bxewcnthkvofspag	*	MAL-2022-1740	https://osv.dev/vulnerability/MAL-2022-1740
 bxone-test-flowflowts	1.1.1	MAL-2024-1850	https://osv.dev/vulnerability/MAL-2024-1850
 bxroccoli-funnqel	*	MAL-2022-1741	https://osv.dev/vulnerability/MAL-2022-1741
+by-browser-detector	*	MAL-0000-ghsa-malware-b0d16097072397e3	https://github.com/ossf/malicious-packages/blob/3b7a725388882472b7ff5a7c6f48e9e8a1e7aa5b/osv/malicious/npm/by-browser-detector/MAL-0000-ghsa-malware-b0d16097072397e3.json
 by-browser-detector	1.0.0	MAL-0000-louai-by-browser-detector	https://github.com/ossf/malicious-packages/pull/2032
 by-browser-detector	1.9.9	MAL-0000-louai-by-browser-detector	https://github.com/ossf/malicious-packages/pull/2032
 by-browser-detector	10.9.9	MAL-0000-louai-by-browser-detector	https://github.com/ossf/malicious-packages/pull/2032
@@ -48184,6 +48185,7 @@ by-gtm	12.5.1	MAL-2024-1851	https://osv.dev/vulnerability/MAL-2024-1851
 by-gtm	12.6.0	MAL-2024-1851	https://osv.dev/vulnerability/MAL-2024-1851
 by-gtm	12.6.1	MAL-2024-1851	https://osv.dev/vulnerability/MAL-2024-1851
 by-helpers	*	MAL-2023-8374	https://osv.dev/vulnerability/MAL-2023-8374
+by-idb	*	MAL-0000-ghsa-malware-168622abd896a49f	https://github.com/ossf/malicious-packages/blob/3b7a725388882472b7ff5a7c6f48e9e8a1e7aa5b/osv/malicious/npm/by-idb/MAL-0000-ghsa-malware-168622abd896a49f.json
 by-idb	1.0.0	MAL-0000-louai-by-idb	https://github.com/ossf/malicious-packages/pull/2032
 by-idb	1.9.9	MAL-0000-louai-by-idb	https://github.com/ossf/malicious-packages/pull/2032
 by-idb	10.9.9	MAL-0000-louai-by-idb	https://github.com/ossf/malicious-packages/pull/2032
@@ -48207,6 +48209,7 @@ by-network	12.2.1	MAL-2024-1852	https://osv.dev/vulnerability/MAL-2024-1852
 by-network	12.5.1	MAL-2024-1852	https://osv.dev/vulnerability/MAL-2024-1852
 by-network	12.6.0	MAL-2024-1852	https://osv.dev/vulnerability/MAL-2024-1852
 by-network	12.6.1	MAL-2024-1852	https://osv.dev/vulnerability/MAL-2024-1852
+by-sensors	*	MAL-0000-ghsa-malware-8c2331ae553bf292	https://github.com/ossf/malicious-packages/blob/3b7a725388882472b7ff5a7c6f48e9e8a1e7aa5b/osv/malicious/npm/by-sensors/MAL-0000-ghsa-malware-8c2331ae553bf292.json
 by-sensors	1.0.0	MAL-0000-louai-by-sensors	https://github.com/ossf/malicious-packages/pull/2032
 by-sensors	1.9.9	MAL-0000-louai-by-sensors	https://github.com/ossf/malicious-packages/pull/2032
 by-sensors	10.9.9	MAL-0000-louai-by-sensors	https://github.com/ossf/malicious-packages/pull/2032
@@ -85428,6 +85431,7 @@ fcogvspgigatanzcydfyvgtjhvxibyau	*	MAL-2026-11310	https://osv.dev/vulnerability/
 fcrxzymdnlaviqeu	*	MAL-2025-20327	https://osv.dev/vulnerability/MAL-2025-20327
 fcskuqoiemhdkwra	*	MAL-2022-2983	https://osv.dev/vulnerability/MAL-2022-2983
 fcsquare	*	MAL-2025-20328	https://osv.dev/vulnerability/MAL-2025-20328
+fcw-dashboard-components	*	MAL-0000-ghsa-malware-038227ee90b4b22c	https://github.com/ossf/malicious-packages/blob/3b7a725388882472b7ff5a7c6f48e9e8a1e7aa5b/osv/malicious/npm/fcw-dashboard-components/MAL-0000-ghsa-malware-038227ee90b4b22c.json
 fcw-dashboard-components	1.0.0	MAL-2025-3398	https://osv.dev/vulnerability/MAL-2025-3398
 fcw-dashboard-components	1.0.1	MAL-0000-louai-fcw-dashboard-components	https://github.com/ossf/malicious-packages/pull/2032
 fcw-dashboard-components	1.9.10	MAL-0000-louai-fcw-dashboard-components	https://github.com/ossf/malicious-packages/pull/2032
@@ -160354,6 +160358,7 @@ pa-mojs	1.3.8	MAL-2024-2822	https://osv.dev/vulnerability/MAL-2024-2822
 pa-scout	*	MAL-2025-28640	https://osv.dev/vulnerability/MAL-2025-28640
 paala	1.2.2	MAL-2024-2823	https://osv.dev/vulnerability/MAL-2024-2823
 paalni	*	MAL-2023-8709	https://osv.dev/vulnerability/MAL-2023-8709
+paasprint-sdk	*	MAL-0000-ghsa-malware-a19c727d3fc352a9	https://github.com/ossf/malicious-packages/blob/3b7a725388882472b7ff5a7c6f48e9e8a1e7aa5b/osv/malicious/npm/paasprint-sdk/MAL-0000-ghsa-malware-a19c727d3fc352a9.json
 paasprint-sdk	0.0.1	MAL-0000-louai-paasprint-sdk	https://github.com/ossf/malicious-packages/pull/2032
 paasprint-sdk	1.9.10	MAL-0000-louai-paasprint-sdk	https://github.com/ossf/malicious-packages/pull/2032
 paasprint-sdk	1.9.9	MAL-0000-louai-paasprint-sdk	https://github.com/ossf/malicious-packages/pull/2032
@@ -188786,6 +188791,7 @@ sfly-web-vitals	*	MAL-2025-46000	https://osv.dev/vulnerability/MAL-2025-46000
 sforce	*	MAL-2025-3934	https://osv.dev/vulnerability/MAL-2025-3934
 sfos-ui	*	MAL-2022-6065	https://osv.dev/vulnerability/MAL-2022-6065
 sfrewe23	*	MAL-2025-33037	https://osv.dev/vulnerability/MAL-2025-33037
+sftc-advance-components	*	MAL-0000-ghsa-malware-3148431f53c9dfd9	https://github.com/ossf/malicious-packages/blob/3b7a725388882472b7ff5a7c6f48e9e8a1e7aa5b/osv/malicious/npm/sftc-advance-components/MAL-0000-ghsa-malware-3148431f53c9dfd9.json
 sftc-advance-components	0.0.2	MAL-0000-louai-sftc-advance-components	https://github.com/ossf/malicious-packages/pull/2032
 sftc-advance-components	0.9.9	MAL-0000-louai-sftc-advance-components	https://github.com/ossf/malicious-packages/pull/2032
 sftc-advance-components	1.9.10	MAL-0000-louai-sftc-advance-components	https://github.com/ossf/malicious-packages/pull/2032
@@ -201678,6 +201684,7 @@ tddzs1tg06	*	MAL-2025-34608	https://osv.dev/vulnerability/MAL-2025-34608
 tddzs1tg206	*	MAL-2025-34609	https://osv.dev/vulnerability/MAL-2025-34609
 tdesign-flutter	10.0.0	MAL-2025-6766	https://osv.dev/vulnerability/MAL-2025-6766
 tdfsfr-devapptea	*	MAL-2025-109519	https://osv.dev/vulnerability/MAL-2025-109519
+tdhg-demp	*	MAL-0000-ghsa-malware-89275885f5fc6f9e	https://github.com/ossf/malicious-packages/blob/3b7a725388882472b7ff5a7c6f48e9e8a1e7aa5b/osv/malicious/npm/tdhg-demp/MAL-0000-ghsa-malware-89275885f5fc6f9e.json
 tdhg-demp	1.0.0	MAL-0000-louai-tdhg-demp	https://github.com/ossf/malicious-packages/pull/2032
 tdjrgu-devapptea	*	MAL-2025-109520	https://osv.dev/vulnerability/MAL-2025-109520
 tdm-react	2.9.0	MAL-2025-192877	https://osv.dev/vulnerability/MAL-2025-192877
@@ -215749,6 +215756,7 @@ ufx-lib-wrk-state	*	MAL-2022-6739	https://osv.dev/vulnerability/MAL-2022-6739
 ufx-ui-root	*	MAL-2022-6740	https://osv.dev/vulnerability/MAL-2022-6740
 ug-deep	*	MAL-2025-37514	https://osv.dev/vulnerability/MAL-2025-37514
 ug-deep-alt	*	MAL-2025-37515	https://osv.dev/vulnerability/MAL-2025-37515
+ug-env-switch-ball	*	MAL-0000-ghsa-malware-bc6d1ad3ffe90044	https://github.com/ossf/malicious-packages/blob/3b7a725388882472b7ff5a7c6f48e9e8a1e7aa5b/osv/malicious/npm/ug-env-switch-ball/MAL-0000-ghsa-malware-bc6d1ad3ffe90044.json
 ug-env-switch-ball	0.1.1	MAL-0000-louai-ug-env-switch-ball	https://github.com/ossf/malicious-packages/pull/2032
 ug-env-switch-ball	0.9.9	MAL-0000-louai-ug-env-switch-ball	https://github.com/ossf/malicious-packages/pull/2032
 ug-env-switch-ball	1.9.10	MAL-0000-louai-ug-env-switch-ball	https://github.com/ossf/malicious-packages/pull/2032
@@ -219898,6 +219906,7 @@ user-double-signal-node-upsilon	*	MAL-2025-190124	https://osv.dev/vulnerability/
 user-event-13	*	MAL-2025-42106	https://osv.dev/vulnerability/MAL-2025-42106
 user-interaction-service	*	MAL-2025-6204	https://osv.dev/vulnerability/MAL-2025-6204
 user-interface-kit	*	MAL-2022-6864	https://osv.dev/vulnerability/MAL-2022-6864
+user-journey-tracker	*	MAL-0000-ghsa-malware-7ab7980e080b756f	https://github.com/ossf/malicious-packages/blob/3b7a725388882472b7ff5a7c6f48e9e8a1e7aa5b/osv/malicious/npm/user-journey-tracker/MAL-0000-ghsa-malware-7ab7980e080b756f.json
 user-journey-tracker	1.0.0	MAL-2025-3424	https://osv.dev/vulnerability/MAL-2025-3424
 user-journey-tracker	1.0.1	MAL-0000-louai-user-journey-tracker	https://github.com/ossf/malicious-packages/pull/2032
 user-journey-tracker	1.9.10	MAL-0000-louai-user-journey-tracker	https://github.com/ossf/malicious-packages/pull/2032
