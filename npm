@@ -85391,8 +85391,8 @@ fca-zera-remaster	*	MAL-2023-433	https://osv.dev/vulnerability/MAL-2023-433
 fca-zeus-tan	*	MAL-2025-20317	https://osv.dev/vulnerability/MAL-2025-20317
 fca-zour	*	MAL-2025-20318	https://osv.dev/vulnerability/MAL-2025-20318
 fca-zour-qlam	*	MAL-2025-20319	https://osv.dev/vulnerability/MAL-2025-20319
-fca-zynx	1.0.0	MAL-0000-amazon-inspector-248eacc388835074	https://github.com/ossf/malicious-packages/blob/d7d45f7fdc4d392f37da08ed7745c06778c498f8/osv/malicious/npm/fca-zynx/MAL-0000-amazon-inspector-248eacc388835074.json
-fca-zynx	1.0.1	MAL-0000-amazon-inspector-4c3fbecf035584ac	https://github.com/ossf/malicious-packages/blob/d7d45f7fdc4d392f37da08ed7745c06778c498f8/osv/malicious/npm/fca-zynx/MAL-0000-amazon-inspector-4c3fbecf035584ac.json
+fca-zynx	1.0.0	MAL-2026-22492	https://osv.dev/vulnerability/MAL-2026-22492
+fca-zynx	1.0.1	MAL-2026-22492	https://osv.dev/vulnerability/MAL-2026-22492
 fca-zyx	*	MAL-2025-20320	https://osv.dev/vulnerability/MAL-2025-20320
 fca_ivan	*	MAL-2023-434	https://osv.dev/vulnerability/MAL-2023-434
 fca_kaizen	*	MAL-2023-8135	https://osv.dev/vulnerability/MAL-2023-8135
