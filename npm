@@ -42745,7 +42745,7 @@ benchmark-epsilon-runtime-authenticate-slow	*	MAL-2025-15596	https://osv.dev/vul
 benchmark-refactor-secure-scale-array	*	MAL-2025-185777	https://osv.dev/vulnerability/MAL-2025-185777
 benchmark-view-mu-cat-virtualize	*	MAL-2025-185778	https://osv.dev/vulnerability/MAL-2025-185778
 bender-event-definition-loader	*	MAL-2022-1500	https://osv.dev/vulnerability/MAL-2022-1500
-bender-i2l-loader	*	MAL-0000-ghsa-malware-84f48447474d370f	https://github.com/ossf/malicious-packages/blob/49c1f01a98d1674300b40a3030648b21d75a668f/osv/malicious/npm/bender-i2l-loader/MAL-0000-ghsa-malware-84f48447474d370f.json
+bender-i2l-loader	*	MAL-2026-22483	https://osv.dev/vulnerability/MAL-2026-22483
 bender-i2l-loader	1.0.0	MAL-0000-louai-bender-i2l-loader	https://github.com/ossf/malicious-packages/pull/2032
 bender-i2l-loader	1.9.10	MAL-0000-louai-bender-i2l-loader	https://github.com/ossf/malicious-packages/pull/2032
 bender-i2l-loader	1.9.9	MAL-0000-louai-bender-i2l-loader	https://github.com/ossf/malicious-packages/pull/2032
@@ -152740,9 +152740,9 @@ npmkekw	2.0.0	MAL-2026-6363	https://osv.dev/vulnerability/MAL-2026-6363
 npmkekw	2.0.1	MAL-2026-6363	https://osv.dev/vulnerability/MAL-2026-6363
 npmkekw	2.0.3	MAL-2026-6363	https://osv.dev/vulnerability/MAL-2026-6363
 npmkekw	2.0.5	MAL-2026-6363	https://osv.dev/vulnerability/MAL-2026-6363
-npmkoopwwww	*	MAL-0000-ghsa-malware-c428e1a07bbcd919	https://github.com/ossf/malicious-packages/blob/49c1f01a98d1674300b40a3030648b21d75a668f/osv/malicious/npm/npmkoopwwww/MAL-0000-ghsa-malware-c428e1a07bbcd919.json
-npmkoopxxx	*	MAL-0000-ghsa-malware-56224816a4110142	https://github.com/ossf/malicious-packages/blob/49c1f01a98d1674300b40a3030648b21d75a668f/osv/malicious/npm/npmkoopxxx/MAL-0000-ghsa-malware-56224816a4110142.json
-npmkoopxxxz	*	MAL-0000-ghsa-malware-2ab1f9d6f73ca253	https://github.com/ossf/malicious-packages/blob/49c1f01a98d1674300b40a3030648b21d75a668f/osv/malicious/npm/npmkoopxxxz/MAL-0000-ghsa-malware-2ab1f9d6f73ca253.json
+npmkoopwwww	*	MAL-2026-22484	https://osv.dev/vulnerability/MAL-2026-22484
+npmkoopxxx	*	MAL-2026-22485	https://osv.dev/vulnerability/MAL-2026-22485
+npmkoopxxxz	*	MAL-2026-22486	https://osv.dev/vulnerability/MAL-2026-22486
 npmnewtest-avisheknayal	*	MAL-2024-1517	https://osv.dev/vulnerability/MAL-2024-1517
 npmnewtest-avisheknayal1	*	MAL-2024-1518	https://osv.dev/vulnerability/MAL-2024-1518
 npmnewtest-avisheknayal122	*	MAL-2024-1519	https://osv.dev/vulnerability/MAL-2024-1519
@@ -159038,10 +159038,10 @@ opinion-massage-ten	*	MAL-2025-45468	https://osv.dev/vulnerability/MAL-2025-4546
 opium-contracts	*	MAL-2023-656	https://osv.dev/vulnerability/MAL-2023-656
 opiumbest	*	MAL-2026-15575	https://osv.dev/vulnerability/MAL-2026-15575
 opiumoee	*	MAL-2025-69724	https://osv.dev/vulnerability/MAL-2025-69724
-opnqqqqqq	*	MAL-0000-ghsa-malware-c5489a994fc321e2	https://github.com/ossf/malicious-packages/blob/49c1f01a98d1674300b40a3030648b21d75a668f/osv/malicious/npm/opnqqqqqq/MAL-0000-ghsa-malware-c5489a994fc321e2.json
-opnqsqqq	*	MAL-0000-ghsa-malware-9938d510be67350e	https://github.com/ossf/malicious-packages/blob/49c1f01a98d1674300b40a3030648b21d75a668f/osv/malicious/npm/opnqsqqq/MAL-0000-ghsa-malware-9938d510be67350e.json
-opnqxxxxq	*	MAL-0000-ghsa-malware-c0bdcc8af5e6fc8d	https://github.com/ossf/malicious-packages/blob/49c1f01a98d1674300b40a3030648b21d75a668f/osv/malicious/npm/opnqxxxxq/MAL-0000-ghsa-malware-c0bdcc8af5e6fc8d.json
-opnxxxxxxxxxxxxxxx	*	MAL-0000-ghsa-malware-e35fdddcf6a895c6	https://github.com/ossf/malicious-packages/blob/49c1f01a98d1674300b40a3030648b21d75a668f/osv/malicious/npm/opnxxxxxxxxxxxxxxx/MAL-0000-ghsa-malware-e35fdddcf6a895c6.json
+opnqqqqqq	*	MAL-2026-22487	https://osv.dev/vulnerability/MAL-2026-22487
+opnqsqqq	*	MAL-2026-22488	https://osv.dev/vulnerability/MAL-2026-22488
+opnqxxxxq	*	MAL-2026-22489	https://osv.dev/vulnerability/MAL-2026-22489
+opnxxxxxxxxxxxxxxx	*	MAL-2026-22490	https://osv.dev/vulnerability/MAL-2026-22490
 oppo_web_app	*	MAL-2022-5106	https://osv.dev/vulnerability/MAL-2022-5106
 opportunity-pain-bat	*	MAL-2025-45469	https://osv.dev/vulnerability/MAL-2025-45469
 opposite-beige-ptarmigan	*	MAL-2025-138913	https://osv.dev/vulnerability/MAL-2025-138913
