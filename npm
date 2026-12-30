@@ -198144,6 +198144,7 @@ superior_rattlesnake_z3n	*	MAL-2025-123414	https://osv.dev/vulnerability/MAL-202
 superior_stork_0xrequest	*	MAL-2025-109315	https://osv.dev/vulnerability/MAL-2025-109315
 superior_vulture-tool	*	MAL-2025-109316	https://osv.dev/vulnerability/MAL-2025-109316
 superlib_ex3	*	MAL-2026-19149	https://osv.dev/vulnerability/MAL-2026-19149
+supermap-plugin	1.1.5	MAL-0000-ghsa-malware-23442978875c042e	https://github.com/ossf/malicious-packages/blob/0e44fd8057f9e3113f902217dd54fd8cae115b01/osv/malicious/npm/supermap-plugin/MAL-0000-ghsa-malware-23442978875c042e.json
 supermarket-pages	*	MAL-2025-34214	https://osv.dev/vulnerability/MAL-2025-34214
 supermoy1	*	MAL-2025-49442	https://osv.dev/vulnerability/MAL-2025-49442
 supernova-apex-brane-callback	*	MAL-2025-189759	https://osv.dev/vulnerability/MAL-2025-189759
