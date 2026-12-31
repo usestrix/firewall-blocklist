@@ -4762,7 +4762,6 @@ fastercoding	1.0.0	MAL-2026-6208	https://osv.dev/vulnerability/MAL-2026-6208
 fastertelethon	1.0.0	MAL-2025-191723	https://osv.dev/vulnerability/MAL-2025-191723
 fastertelethon	1.0.5	MAL-2025-191723	https://osv.dev/vulnerability/MAL-2025-191723
 fastfetch	0.1.3	MAL-2026-22500	https://osv.dev/vulnerability/MAL-2026-22500
-fastfetch	0.1.8	MAL-0000-amazon-inspector-5bea40fb16867c81	https://github.com/ossf/malicious-packages/blob/b4ee39b989734d1b40cd0dc57a09b00603e61916/osv/malicious/pypi/fastfetch/MAL-0000-amazon-inspector-5bea40fb16867c81.json
 fastfetch	0.1.8	MAL-0000-packageguard-fastfetch	https://github.com/ossf/malicious-packages/pull/2047
 fastfetch	0.1.8	MAL-2026-22500	https://osv.dev/vulnerability/MAL-2026-22500
 fastgptmini	2.21	MAL-2026-5776	https://osv.dev/vulnerability/MAL-2026-5776
