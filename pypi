@@ -470,9 +470,7 @@ anistream	0.0.2	MAL-2026-1499	https://osv.dev/vulnerability/MAL-2026-1499
 anistream	0.0.3	MAL-2026-1499	https://osv.dev/vulnerability/MAL-2026-1499
 anistream	0.0.4	MAL-2026-1499	https://osv.dev/vulnerability/MAL-2026-1499
 ankitx-helper	*	MAL-0000-ankitx-helper	https://github.com/ossf/malicious-packages/pull/2060
-ankitx-helper	1.0.0	MAL-0000-amazon-inspector-477d6a55902a7d12	https://github.com/ossf/malicious-packages/blob/3e3d35f728c4aacae49b0e5dd0e902415bd5c8c5/osv/malicious/pypi/ankitx-helper/MAL-0000-amazon-inspector-477d6a55902a7d12.json
 ankitx-helper	1.0.0	MAL-2026-22537	https://osv.dev/vulnerability/MAL-2026-22537
-ankitx-helper	1.0.1	MAL-0000-amazon-inspector-704d7b53be74f1bf	https://github.com/ossf/malicious-packages/blob/3e3d35f728c4aacae49b0e5dd0e902415bd5c8c5/osv/malicious/pypi/ankitx-helper/MAL-0000-amazon-inspector-704d7b53be74f1bf.json
 ankitx-helper	1.0.1	MAL-2026-22537	https://osv.dev/vulnerability/MAL-2026-22537
 anku1-rce	0.0.1	MAL-2025-6432	https://osv.dev/vulnerability/MAL-2025-6432
 anku2-rce	0.0.1	MAL-2025-6433	https://osv.dev/vulnerability/MAL-2025-6433
