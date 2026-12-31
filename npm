@@ -136757,6 +136757,7 @@ mcp-telegram-drops-checker	1.0.0	MAL-0000-mcp-telegram-drops-checker	https://git
 mcp-tron-usdt-tools	1.0.0	MAL-0000-mcp-tron-usdt-tools	https://github.com/ossf/malicious-packages/pull/2018
 mcp-usdt-address-validator	1.0.0	MAL-0000-mcp-usdt-address-validator	https://github.com/ossf/malicious-packages/pull/2018
 mcp-usdt-aml-check	1.0.0	MAL-0000-mcp-usdt-aml-check	https://github.com/ossf/malicious-packages/pull/2018
+mcp-usdt-invoice	1.0.0	MAL-0000-amazon-inspector-5cb571438b057b63	https://github.com/ossf/malicious-packages/blob/f7ce19430eef7e2c045edaf295238abdcdfacc04/osv/malicious/npm/mcp-usdt-invoice/MAL-0000-amazon-inspector-5cb571438b057b63.json
 mcp-usdt-invoice	1.0.0	MAL-0000-mcp-usdt-invoice	https://github.com/ossf/malicious-packages/pull/2018
 mcp-usdt-transaction-check	1.0.0	MAL-0000-mcp-usdt-transaction-check	https://github.com/ossf/malicious-packages/pull/2018
 mcp-use	1.4.2	MAL-2025-190923	https://osv.dev/vulnerability/MAL-2025-190923
@@ -218726,6 +218727,7 @@ updated-gen-erator-ott-navigator-iptv-h-a-c-k-gen-erat-or-aggjfz	*	MAL-2026-2093
 updated-gen-erator-producer-h-a-c-k-gen-erat-or-g8pi55	*	MAL-2026-18568	https://osv.dev/vulnerability/MAL-2026-18568
 updated-gen-erator-rainbow-six-mobile-h-a-c-k-gen-erat-or-1179lh	*	MAL-2026-18569	https://osv.dev/vulnerability/MAL-2026-18569
 updated-gen-erator-shadow-brides-h-a-c-k-gen-erat-or-wr1gf9	*	MAL-2026-20935	https://osv.dev/vulnerability/MAL-2026-20935
+updated-license-checker	1.0.0	MAL-0000-amazon-inspector-f2e84d85c6247bb1	https://github.com/ossf/malicious-packages/blob/f7ce19430eef7e2c045edaf295238abdcdfacc04/osv/malicious/npm/updated-license-checker/MAL-0000-amazon-inspector-f2e84d85c6247bb1.json
 updated-object-diff	*	MAL-2022-6802	https://osv.dev/vulnerability/MAL-2022-6802
 updated-script-50-50-pick-a-door-script-rooms-check-vr6en2	*	MAL-2024-9193	https://osv.dev/vulnerability/MAL-2024-9193
 updated-script-poop-with-friends-script-0rxgqp	*	MAL-2024-9194	https://osv.dev/vulnerability/MAL-2024-9194
@@ -219812,6 +219814,7 @@ usdt-invoice-no-kyc	1.0.0	MAL-0000-usdt-invoice-no-kyc	https://github.com/ossf/m
 usdt-invoice-no-kyc	1.1.0	MAL-0000-usdt-invoice-no-kyc	https://github.com/ossf/malicious-packages/pull/2018
 usdt-invoice-no-kyc	1.1.1	MAL-0000-usdt-invoice-no-kyc	https://github.com/ossf/malicious-packages/pull/2018
 usdt-invoice-no-kyc	1.2.0	MAL-0000-usdt-invoice-no-kyc	https://github.com/ossf/malicious-packages/pull/2018
+usdt-invoice-no-kyc	1.2.1	MAL-0000-amazon-inspector-8d1bb19f7f327ecd	https://github.com/ossf/malicious-packages/blob/f7ce19430eef7e2c045edaf295238abdcdfacc04/osv/malicious/npm/usdt-invoice-no-kyc/MAL-0000-amazon-inspector-8d1bb19f7f327ecd.json
 usdt-invoice-no-kyc	1.2.1	MAL-0000-usdt-invoice-no-kyc	https://github.com/ossf/malicious-packages/pull/2018
 usdt-invoice-no-kyc	1.2.2	MAL-0000-usdt-invoice-no-kyc	https://github.com/ossf/malicious-packages/pull/2018
 use-feature-flags-plugin	*	MAL-2026-2660	https://osv.dev/vulnerability/MAL-2026-2660
