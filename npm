@@ -14382,6 +14382,7 @@
 @rootenterprise/rootrename	1.0.9	MAL-2026-21757	https://osv.dev/vulnerability/MAL-2026-21757
 @rootenterprise/rootrework	1.0.1	MAL-2026-21758	https://osv.dev/vulnerability/MAL-2026-21758
 @rosyn/whats	0.1.10	MAL-2026-22481	https://osv.dev/vulnerability/MAL-2026-22481
+@rosyn/whats	0.1.12	MAL-0000-amazon-inspector-9b77b3126126ec9e	https://github.com/ossf/malicious-packages/blob/d816c35263e355c7081d4c7a18bc323747d0a8c9/osv/malicious/npm/@rosyn/whats/MAL-0000-amazon-inspector-9b77b3126126ec9e.json
 @rothaus/falcologgerinternalstate	*	MAL-2026-1303	https://osv.dev/vulnerability/MAL-2026-1303
 @row-components/pricing-embedded-sui	*	MAL-2026-526	https://osv.dev/vulnerability/MAL-2026-526
 @roxylabss/baileys	*	MAL-2026-21613	https://osv.dev/vulnerability/MAL-2026-21613
