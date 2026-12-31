@@ -471,7 +471,9 @@ anistream	0.0.3	MAL-2026-1499	https://osv.dev/vulnerability/MAL-2026-1499
 anistream	0.0.4	MAL-2026-1499	https://osv.dev/vulnerability/MAL-2026-1499
 ankitx-helper	*	MAL-0000-ankitx-helper	https://github.com/ossf/malicious-packages/pull/2060
 ankitx-helper	1.0.0	MAL-0000-ciphero-ankitx-helper	https://github.com/ossf/malicious-packages/pull/2013
+ankitx-helper	1.0.0	MAL-0000-kam193-28ca5d1a370aeb58	https://github.com/ossf/malicious-packages/blob/54b041359786710cf851a2b478db7a1f64892674/osv/malicious/pypi/ankitx-helper/MAL-0000-kam193-28ca5d1a370aeb58.json
 ankitx-helper	1.0.1	MAL-0000-ciphero-ankitx-helper	https://github.com/ossf/malicious-packages/pull/2013
+ankitx-helper	1.0.1	MAL-0000-kam193-28ca5d1a370aeb58	https://github.com/ossf/malicious-packages/blob/54b041359786710cf851a2b478db7a1f64892674/osv/malicious/pypi/ankitx-helper/MAL-0000-kam193-28ca5d1a370aeb58.json
 anku1-rce	0.0.1	MAL-2025-6432	https://osv.dev/vulnerability/MAL-2025-6432
 anku2-rce	0.0.1	MAL-2025-6433	https://osv.dev/vulnerability/MAL-2025-6433
 anku2-rce	0.0.2	MAL-2025-6433	https://osv.dev/vulnerability/MAL-2025-6433
@@ -6329,12 +6331,16 @@ isb	1.2.2	MAL-2026-1090	https://osv.dev/vulnerability/MAL-2026-1090
 iscc-flag	0.0.1	MAL-2025-6527	https://osv.dev/vulnerability/MAL-2025-6527
 iscord-py	*	MAL-2023-1884	https://osv.dev/vulnerability/MAL-2023-1884
 iscord-webhook	*	MAL-2023-1885	https://osv.dev/vulnerability/MAL-2023-1885
+ishanx-helper	1.0.0	MAL-0000-kam193-c96ed04190595cde	https://github.com/ossf/malicious-packages/blob/54b041359786710cf851a2b478db7a1f64892674/osv/malicious/pypi/ishanx-helper/MAL-0000-kam193-c96ed04190595cde.json
 ishanx-helper	1.0.0	MAL-0000-packageguard-ishanx-helper	https://github.com/ossf/malicious-packages/pull/2051
 ishanx-helper	1.0.0	MAL-2026-22513	https://osv.dev/vulnerability/MAL-2026-22513
+ishanx-helper	1.0.1	MAL-0000-kam193-c96ed04190595cde	https://github.com/ossf/malicious-packages/blob/54b041359786710cf851a2b478db7a1f64892674/osv/malicious/pypi/ishanx-helper/MAL-0000-kam193-c96ed04190595cde.json
 ishanx-helper	1.0.1	MAL-0000-packageguard-ishanx-helper	https://github.com/ossf/malicious-packages/pull/2051
 ishanx-helper	1.0.1	MAL-2026-22513	https://osv.dev/vulnerability/MAL-2026-22513
+ishanx-helper	1.0.2	MAL-0000-kam193-c96ed04190595cde	https://github.com/ossf/malicious-packages/blob/54b041359786710cf851a2b478db7a1f64892674/osv/malicious/pypi/ishanx-helper/MAL-0000-kam193-c96ed04190595cde.json
 ishanx-helper	1.0.2	MAL-0000-packageguard-ishanx-helper	https://github.com/ossf/malicious-packages/pull/2051
 ishanx-helper	1.0.2	MAL-2026-22513	https://osv.dev/vulnerability/MAL-2026-22513
+ishanx-helper	1.0.3	MAL-0000-kam193-c96ed04190595cde	https://github.com/ossf/malicious-packages/blob/54b041359786710cf851a2b478db7a1f64892674/osv/malicious/pypi/ishanx-helper/MAL-0000-kam193-c96ed04190595cde.json
 ishanx-helper	1.0.3	MAL-0000-packageguard-ishanx-helper	https://github.com/ossf/malicious-packages/pull/2051
 ishanx-helper	1.0.3	MAL-2026-22513	https://osv.dev/vulnerability/MAL-2026-22513
 ismplejson	*	MAL-2023-1886	https://osv.dev/vulnerability/MAL-2023-1886
