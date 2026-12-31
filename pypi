@@ -1872,6 +1872,7 @@ cflashfiles	2.2	MAL-2026-469	https://osv.dev/vulnerability/MAL-2026-469
 cflashfiles	2.3	MAL-2026-469	https://osv.dev/vulnerability/MAL-2026-469
 chacha-lite-encrypt	4.2.0	MAL-2026-1482	https://osv.dev/vulnerability/MAL-2026-1482
 chain-validator	1.0.0	MAL-2025-4209	https://osv.dev/vulnerability/MAL-2025-4209
+chain-wallet-mcp	0.1.0	MAL-0000-packageguard-chain-wallet-mcp	https://github.com/ossf/malicious-packages/pull/2053
 chain00x	0.1	MAL-2024-11555	https://osv.dev/vulnerability/MAL-2024-11555
 chain00x	0.2	MAL-2024-11555	https://osv.dev/vulnerability/MAL-2024-11555
 chain00x	0.5	MAL-2024-11555	https://osv.dev/vulnerability/MAL-2024-11555
