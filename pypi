@@ -7657,7 +7657,7 @@ linting	99.0.0	MAL-2026-2177	https://osv.dev/vulnerability/MAL-2026-2177
 litellm	1.107.0	MAL-2026-2144	https://osv.dev/vulnerability/MAL-2026-2144
 litellm	1.82.7	MAL-2026-2144	https://osv.dev/vulnerability/MAL-2026-2144
 litellm	1.82.8	MAL-2026-2144	https://osv.dev/vulnerability/MAL-2026-2144
-litespan	*	MAL-0000-litespan	https://github.com/ossf/malicious-packages/pull/2059
+litespan	2.4.7	MAL-0000-litespan	https://github.com/ossf/malicious-packages/pull/2059
 littelbitx0	1.1.0	MAL-2025-42	https://osv.dev/vulnerability/MAL-2025-42
 lium-4-96	0.0.3	MAL-2026-54	https://osv.dev/vulnerability/MAL-2026-54
 lium-io-gztensor	0.0.3	MAL-2026-55	https://osv.dev/vulnerability/MAL-2026-55
