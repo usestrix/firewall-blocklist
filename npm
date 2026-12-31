@@ -76076,6 +76076,7 @@ elm-combine	*	MAL-2022-2704	https://osv.dev/vulnerability/MAL-2022-2704
 elm-lang	*	MAL-2022-2705	https://osv.dev/vulnerability/MAL-2022-2705
 elm-lang-core	*	MAL-2025-2667	https://osv.dev/vulnerability/MAL-2025-2667
 elm-lang-http	*	MAL-2025-2668	https://osv.dev/vulnerability/MAL-2025-2668
+elmbrook-albite	1.0.0	MAL-0000-elmbrook-albite	https://github.com/ossf/malicious-packages/pull/1988
 elmquay-flint	1.0.0	MAL-0000-elmquay-flint	https://github.com/ossf/malicious-packages/pull/1988
 elmstead-beryl	1.0.0	MAL-2026-21971	https://osv.dev/vulnerability/MAL-2026-21971
 eloectron	*	MAL-2025-19536	https://osv.dev/vulnerability/MAL-2025-19536
