@@ -470,6 +470,7 @@ anistream	0.0.2	MAL-2026-1499	https://osv.dev/vulnerability/MAL-2026-1499
 anistream	0.0.3	MAL-2026-1499	https://osv.dev/vulnerability/MAL-2026-1499
 anistream	0.0.4	MAL-2026-1499	https://osv.dev/vulnerability/MAL-2026-1499
 ankitx-helper	1.0.0	MAL-0000-ciphero-ankitx-helper	https://github.com/ossf/malicious-packages/pull/2013
+ankitx-helper	1.0.1	MAL-0000-ciphero-ankitx-helper	https://github.com/ossf/malicious-packages/pull/2013
 anku1-rce	0.0.1	MAL-2025-6432	https://osv.dev/vulnerability/MAL-2025-6432
 anku2-rce	0.0.1	MAL-2025-6433	https://osv.dev/vulnerability/MAL-2025-6433
 anku2-rce	0.0.2	MAL-2025-6433	https://osv.dev/vulnerability/MAL-2025-6433
