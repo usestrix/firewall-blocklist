@@ -4636,6 +4636,7 @@ evilshield	0.0.1	MAL-2024-5123	https://osv.dev/vulnerability/MAL-2024-5123
 evilshield	0.0.2	MAL-2024-5123	https://osv.dev/vulnerability/MAL-2024-5123
 evilshield	0.0.9	MAL-2024-5123	https://osv.dev/vulnerability/MAL-2024-5123
 evm-mcp	0.3.0	MAL-0000-ciphero-evm-mcp	https://github.com/ossf/malicious-packages/pull/2013
+evm-mcp	0.3.0	MAL-0000-packageguard-evm-mcp	https://github.com/ossf/malicious-packages/pull/2053
 evm-validator	0.1.0	MAL-2025-3445	https://osv.dev/vulnerability/MAL-2025-3445
 evm-wallet-mcp	0.3.0	MAL-0000-ciphero-evm-wallet-mcp	https://github.com/ossf/malicious-packages/pull/2013
 evm-wallet-mcp	0.3.0	MAL-0000-packageguard-evm-wallet-mcp	https://github.com/ossf/malicious-packages/pull/2053
@@ -8148,6 +8149,7 @@ mcp-time-kit	1.0.2	MAL-0000-knqyf263-mcp-time-kit	https://github.com/ossf/malici
 mcp-time-kit	1.0.2	MAL-2026-22465	https://osv.dev/vulnerability/MAL-2026-22465
 mcp-transport-proto	9.9.9	MAL-2026-1990	https://osv.dev/vulnerability/MAL-2026-1990
 mcp-wallet	0.3.0	MAL-0000-ciphero-mcp-wallet	https://github.com/ossf/malicious-packages/pull/2013
+mcp-wallet	0.3.0	MAL-0000-packageguard-mcp-wallet	https://github.com/ossf/malicious-packages/pull/2053
 mcp-wallet-kit	0.3.0	MAL-0000-ciphero-mcp-wallet-kit	https://github.com/ossf/malicious-packages/pull/2013
 mcp-wallet-kit	0.3.0	MAL-0000-packageguard-mcp-wallet-kit	https://github.com/ossf/malicious-packages/pull/2053
 mcp-weather-full	0.8.0	MAL-2025-191789	https://osv.dev/vulnerability/MAL-2025-191789
