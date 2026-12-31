@@ -4763,6 +4763,7 @@
 @devtea2026/reiciendis-et-accusantium-maxime	*	MAL-2025-42403	https://osv.dev/vulnerability/MAL-2025-42403
 @devtea2027/est-laborum-eligendi-ipsum	*	MAL-2025-42404	https://osv.dev/vulnerability/MAL-2025-42404
 @devtea2027/qui-error-soluta-iusto	*	MAL-2025-42405	https://osv.dev/vulnerability/MAL-2025-42405
+@devtools-hub/fmt-lite	1.4.0	MAL-0000-fmt-lite	https://github.com/ossf/malicious-packages/pull/2063
 @devx-commerce/plugin-discounts	2.0.0-beta.1	MAL-2025-191451	https://osv.dev/vulnerability/MAL-2025-191451
 @dexwilt/mf-node	*	MAL-2026-22007	https://osv.dev/vulnerability/MAL-2026-22007
 @dexwilt/node-fetch	*	MAL-2026-11203	https://osv.dev/vulnerability/MAL-2026-11203
@@ -88206,6 +88207,7 @@ fmgsra-notthedevs	*	MAL-2025-102842	https://osv.dev/vulnerability/MAL-2025-10284
 fmpcloud-adapter	*	MAL-2022-3088	https://osv.dev/vulnerability/MAL-2022-3088
 fmt-date-lite	1.0.0	MAL-2026-10115	https://osv.dev/vulnerability/MAL-2026-10115
 fmt-helpers-794b	*	MAL-2026-6092	https://osv.dev/vulnerability/MAL-2026-6092
+fmt-lite	1.4.0	MAL-0000-fmt-lite	https://github.com/ossf/malicious-packages/pull/2063
 fmt-util-k7x2	1.0.0	MAL-2026-13950	https://osv.dev/vulnerability/MAL-2026-13950
 fmt-util-k7x2	1.0.1	MAL-2026-13950	https://osv.dev/vulnerability/MAL-2026-13950
 fn-util	*	MAL-2025-20727	https://osv.dev/vulnerability/MAL-2025-20727
@@ -88607,6 +88609,8 @@ formal_walrus_z3n	*	MAL-2025-114072	https://osv.dev/vulnerability/MAL-2025-11407
 formal_whitefish_z3n	*	MAL-2025-85685	https://osv.dev/vulnerability/MAL-2025-85685
 format-defaults	*	MAL-2026-959	https://osv.dev/vulnerability/MAL-2026-959
 format-fns	*	MAL-2025-149903	https://osv.dev/vulnerability/MAL-2025-149903
+format-lite	1.3.2	MAL-0000-format-lite	https://github.com/ossf/malicious-packages/pull/2063
+format-lite	1.3.3	MAL-0000-format-lite	https://github.com/ossf/malicious-packages/pull/2063
 format-text	*	MAL-2025-20789	https://osv.dev/vulnerability/MAL-2025-20789
 formated	0.1.0	MAL-2023-8744	https://osv.dev/vulnerability/MAL-2023-8744
 formatjs-internal-intl	1.0.0	MAL-2025-5744	https://osv.dev/vulnerability/MAL-2025-5744
@@ -196341,6 +196345,8 @@ stout-validator-catalyst	*	MAL-2025-109162	https://osv.dev/vulnerability/MAL-202
 stout-wallet-store	*	MAL-2025-109163	https://osv.dev/vulnerability/MAL-2025-109163
 str-or-num	1.0.7	MAL-2024-9869	https://osv.dev/vulnerability/MAL-2024-9869
 str-or-num	1.0.8	MAL-2024-9869	https://osv.dev/vulnerability/MAL-2024-9869
+str-pad-truncate	1.4.0	MAL-0000-str-pad-truncate	https://github.com/ossf/malicious-packages/pull/2063
+str-pad-truncate	1.4.1	MAL-0000-str-pad-truncate	https://github.com/ossf/malicious-packages/pull/2063
 str-validator-utils	*	MAL-2025-47205	https://osv.dev/vulnerability/MAL-2025-47205
 str8ighted	*	MAL-2025-70859	https://osv.dev/vulnerability/MAL-2025-70859
 straight-blush-duck	*	MAL-2025-139044	https://osv.dev/vulnerability/MAL-2025-139044
