@@ -5321,6 +5321,8 @@ ghraphy	1.0.2	MAL-2026-21038	https://osv.dev/vulnerability/MAL-2026-21038
 ghraphy	1.0.3	MAL-2026-21038	https://osv.dev/vulnerability/MAL-2026-21038
 ghraphy	1.0.5	MAL-2026-21038	https://osv.dev/vulnerability/MAL-2026-21038
 giantmidi-piano	912.6	MAL-2024-11601	https://osv.dev/vulnerability/MAL-2024-11601
+gifton	1.0.2	MAL-0000-knqyf263-gifton	https://github.com/ossf/malicious-packages/pull/2058
+gifton	1.0.3	MAL-0000-knqyf263-gifton	https://github.com/ossf/malicious-packages/pull/2058
 gigl-core	0.3.1	MAL-2026-5811	https://osv.dev/vulnerability/MAL-2026-5811
 giitpython	*	MAL-2023-1855	https://osv.dev/vulnerability/MAL-2023-1855
 giptython	*	MAL-2023-1856	https://osv.dev/vulnerability/MAL-2023-1856
@@ -8231,6 +8233,7 @@ metamask-mcp	0.1.0	MAL-2026-22514	https://osv.dev/vulnerability/MAL-2026-22514
 metamask-mcp	0.1.1	MAL-0000-packageguard-metamask-mcp	https://github.com/ossf/malicious-packages/pull/2053
 metamask-mcp	0.1.1	MAL-2026-22514	https://osv.dev/vulnerability/MAL-2026-22514
 metamask-wallet-mcp	0.2.0	MAL-2026-22520	https://osv.dev/vulnerability/MAL-2026-22520
+metapyt	1.0.9	MAL-0000-knqyf263-metapyt	https://github.com/ossf/malicious-packages/pull/2058
 metemask-sdk	1.2.0	MAL-2026-10197	https://osv.dev/vulnerability/MAL-2026-10197
 metemask-sdk	1.2.1	MAL-2026-10197	https://osv.dev/vulnerability/MAL-2026-10197
 methantiafkxd	0.0.1	MAL-2024-5360	https://osv.dev/vulnerability/MAL-2024-5360
