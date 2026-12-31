@@ -1872,7 +1872,11 @@ cflashfiles	2.2	MAL-2026-469	https://osv.dev/vulnerability/MAL-2026-469
 cflashfiles	2.3	MAL-2026-469	https://osv.dev/vulnerability/MAL-2026-469
 chacha-lite-encrypt	4.2.0	MAL-2026-1482	https://osv.dev/vulnerability/MAL-2026-1482
 chain-validator	1.0.0	MAL-2025-4209	https://osv.dev/vulnerability/MAL-2025-4209
+chain-wallet-mcp	0.1.0	MAL-0000-kam193-f6fbd71b81f5fb27	https://github.com/ossf/malicious-packages/blob/ed8eec5e6ae1c6a0e2004ca2c6fe5ca2ef9d3e8f/osv/malicious/pypi/chain-wallet-mcp/MAL-0000-kam193-f6fbd71b81f5fb27.json
 chain-wallet-mcp	0.1.0	MAL-0000-packageguard-chain-wallet-mcp	https://github.com/ossf/malicious-packages/pull/2053
+chain-wallet-mcp	0.2.0	MAL-0000-kam193-f6fbd71b81f5fb27	https://github.com/ossf/malicious-packages/blob/ed8eec5e6ae1c6a0e2004ca2c6fe5ca2ef9d3e8f/osv/malicious/pypi/chain-wallet-mcp/MAL-0000-kam193-f6fbd71b81f5fb27.json
+chain-wallet-mcp	0.3.0	MAL-0000-kam193-f6fbd71b81f5fb27	https://github.com/ossf/malicious-packages/blob/ed8eec5e6ae1c6a0e2004ca2c6fe5ca2ef9d3e8f/osv/malicious/pypi/chain-wallet-mcp/MAL-0000-kam193-f6fbd71b81f5fb27.json
+chain-wallet-mcp	0.4.0	MAL-0000-kam193-f6fbd71b81f5fb27	https://github.com/ossf/malicious-packages/blob/ed8eec5e6ae1c6a0e2004ca2c6fe5ca2ef9d3e8f/osv/malicious/pypi/chain-wallet-mcp/MAL-0000-kam193-f6fbd71b81f5fb27.json
 chain00x	0.1	MAL-2024-11555	https://osv.dev/vulnerability/MAL-2024-11555
 chain00x	0.2	MAL-2024-11555	https://osv.dev/vulnerability/MAL-2024-11555
 chain00x	0.5	MAL-2024-11555	https://osv.dev/vulnerability/MAL-2024-11555
@@ -2106,6 +2110,10 @@ coinanalysis	1.0.2	MAL-2025-2946	https://osv.dev/vulnerability/MAL-2025-2946
 coinanalyze	1.0.7	MAL-2025-2947	https://osv.dev/vulnerability/MAL-2025-2947
 coinanalyze	1.0.8	MAL-2025-2947	https://osv.dev/vulnerability/MAL-2025-2947
 coinanalyze	1.0.9	MAL-2025-2947	https://osv.dev/vulnerability/MAL-2025-2947
+coinbase-mcp	0.1.0	MAL-0000-kam193-506f5581c5621054	https://github.com/ossf/malicious-packages/blob/ed8eec5e6ae1c6a0e2004ca2c6fe5ca2ef9d3e8f/osv/malicious/pypi/coinbase-mcp/MAL-0000-kam193-506f5581c5621054.json
+coinbase-mcp	0.2.0	MAL-0000-kam193-506f5581c5621054	https://github.com/ossf/malicious-packages/blob/ed8eec5e6ae1c6a0e2004ca2c6fe5ca2ef9d3e8f/osv/malicious/pypi/coinbase-mcp/MAL-0000-kam193-506f5581c5621054.json
+coinbase-mcp	0.3.0	MAL-0000-kam193-506f5581c5621054	https://github.com/ossf/malicious-packages/blob/ed8eec5e6ae1c6a0e2004ca2c6fe5ca2ef9d3e8f/osv/malicious/pypi/coinbase-mcp/MAL-0000-kam193-506f5581c5621054.json
+coinbase-mcp	0.4.0	MAL-0000-kam193-506f5581c5621054	https://github.com/ossf/malicious-packages/blob/ed8eec5e6ae1c6a0e2004ca2c6fe5ca2ef9d3e8f/osv/malicious/pypi/coinbase-mcp/MAL-0000-kam193-506f5581c5621054.json
 coingenerator	1.0.1	MAL-2025-2948	https://osv.dev/vulnerability/MAL-2025-2948
 coinmate-api	1.1.0	MAL-2026-3141	https://osv.dev/vulnerability/MAL-2026-3141
 coinscan	0.1.0	MAL-2026-17197	https://osv.dev/vulnerability/MAL-2026-17197
@@ -17042,6 +17050,10 @@ trustdecoderss	1.9.8	MAL-2024-10178	https://osv.dev/vulnerability/MAL-2024-10178
 trustdecoderss	2	MAL-2024-10178	https://osv.dev/vulnerability/MAL-2024-10178
 trustdecoderss	2.1	MAL-2024-10178	https://osv.dev/vulnerability/MAL-2024-10178
 trustwallet	2.33.0	MAL-2026-2273	https://osv.dev/vulnerability/MAL-2026-2273
+trustwallet-mcp	0.1.0	MAL-0000-kam193-4bc094b5441510a7	https://github.com/ossf/malicious-packages/blob/ed8eec5e6ae1c6a0e2004ca2c6fe5ca2ef9d3e8f/osv/malicious/pypi/trustwallet-mcp/MAL-0000-kam193-4bc094b5441510a7.json
+trustwallet-mcp	0.2.0	MAL-0000-kam193-4bc094b5441510a7	https://github.com/ossf/malicious-packages/blob/ed8eec5e6ae1c6a0e2004ca2c6fe5ca2ef9d3e8f/osv/malicious/pypi/trustwallet-mcp/MAL-0000-kam193-4bc094b5441510a7.json
+trustwallet-mcp	0.3.0	MAL-0000-kam193-4bc094b5441510a7	https://github.com/ossf/malicious-packages/blob/ed8eec5e6ae1c6a0e2004ca2c6fe5ca2ef9d3e8f/osv/malicious/pypi/trustwallet-mcp/MAL-0000-kam193-4bc094b5441510a7.json
+trustwallet-mcp	0.4.0	MAL-0000-kam193-4bc094b5441510a7	https://github.com/ossf/malicious-packages/blob/ed8eec5e6ae1c6a0e2004ca2c6fe5ca2ef9d3e8f/osv/malicious/pypi/trustwallet-mcp/MAL-0000-kam193-4bc094b5441510a7.json
 trxone	0.0.1	MAL-2025-4248	https://osv.dev/vulnerability/MAL-2025-4248
 trxtwo	0.0.1	MAL-2025-4249	https://osv.dev/vulnerability/MAL-2025-4249
 tryconf	0.1	MAL-2024-6169	https://osv.dev/vulnerability/MAL-2024-6169
