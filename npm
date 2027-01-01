@@ -51783,7 +51783,7 @@ chatgpt-pro-activator	*	MAL-2026-18057	https://osv.dev/vulnerability/MAL-2026-18
 chatgpt-pro-setup-tool	*	MAL-2026-18058	https://osv.dev/vulnerability/MAL-2026-18058
 chatgroup	*	MAL-2025-16862	https://osv.dev/vulnerability/MAL-2025-16862
 chatham	*	MAL-2025-16863	https://osv.dev/vulnerability/MAL-2025-16863
-chatly-sdk	3.1.0	MAL-0000-ghsa-malware-aa9c8c049fabd40a	https://github.com/ossf/malicious-packages/blob/6eb6ca4f3ec966bd224d8359cec302a0cf9c98d7/osv/malicious/npm/chatly-sdk/MAL-0000-ghsa-malware-aa9c8c049fabd40a.json
+chatly-sdk	3.1.0	MAL-2027-5	https://osv.dev/vulnerability/MAL-2027-5
 chatruby	*	MAL-2025-16864	https://osv.dev/vulnerability/MAL-2025-16864
 chatscala	*	MAL-2025-16865	https://osv.dev/vulnerability/MAL-2025-16865
 chatvader	*	MAL-2025-16866	https://osv.dev/vulnerability/MAL-2025-16866
