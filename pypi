@@ -2642,6 +2642,7 @@ cryptolibs	1.0.0	MAL-2024-5004	https://osv.dev/vulnerability/MAL-2024-5004
 cryptolibs	1.2.0	MAL-2024-5004	https://osv.dev/vulnerability/MAL-2024-5004
 cryptolock	1.0.0	MAL-2026-5089	https://osv.dev/vulnerability/MAL-2026-5089
 cryptolock	1.0.1	MAL-2026-5089	https://osv.dev/vulnerability/MAL-2026-5089
+cryptonia	0.0.1	MAL-0000-ciphero-cryptonia	https://github.com/ossf/malicious-packages/pull/2013
 cryptoo	2.8.2	MAL-2025-6489	https://osv.dev/vulnerability/MAL-2025-6489
 cryptoocmpare	*	MAL-2023-1740	https://osv.dev/vulnerability/MAL-2023-1740
 cryptoocompare	*	MAL-2023-1741	https://osv.dev/vulnerability/MAL-2023-1741
