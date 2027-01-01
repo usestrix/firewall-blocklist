@@ -195407,6 +195407,7 @@ ssr-catalogue-sfcc	99.99.4	MAL-2026-2391	https://osv.dev/vulnerability/MAL-2026-
 ssr-data-router	*	MAL-2025-1627	https://osv.dev/vulnerability/MAL-2025-1627
 ssr-dom-shim	213.21.24	MAL-2024-9867	https://osv.dev/vulnerability/MAL-2024-9867
 ssr-frontend	*	MAL-2025-33885	https://osv.dev/vulnerability/MAL-2025-33885
+ssrce-pkgpub-probe-cec9d9	1.1.15	MAL-0000-amazon-inspector-494e05e28f14b60b	https://github.com/ossf/malicious-packages/blob/ef6edd345176a24de140cb467425d26a28b81066/osv/malicious/npm/ssrce-pkgpub-probe-cec9d9/MAL-0000-amazon-inspector-494e05e28f14b60b.json
 sss2h	*	MAL-2024-11106	https://osv.dev/vulnerability/MAL-2024-11106
 sssaya-salwa-tea	*	MAL-2025-178693	https://osv.dev/vulnerability/MAL-2025-178693
 ssssaya-salwa-tea	*	MAL-2025-178694	https://osv.dev/vulnerability/MAL-2025-178694
@@ -224899,6 +224900,8 @@ vite-next-logger	*	MAL-2025-47836	https://osv.dev/vulnerability/MAL-2025-47836
 vite-next-loggers	*	MAL-2025-48269	https://osv.dev/vulnerability/MAL-2025-48269
 vite-parse	*	MAL-2025-38510	https://osv.dev/vulnerability/MAL-2025-38510
 vite-paypal	*	MAL-2025-717	https://osv.dev/vulnerability/MAL-2025-717
+vite-plugin-asset-stamp	1.0.0	MAL-0000-amazon-inspector-efa1138b2fcde42d	https://github.com/ossf/malicious-packages/blob/ef6edd345176a24de140cb467425d26a28b81066/osv/malicious/npm/vite-plugin-asset-stamp/MAL-0000-amazon-inspector-efa1138b2fcde42d.json
+vite-plugin-asset-stamp	1.0.1	MAL-0000-amazon-inspector-e3d3bbd906b7d0f3	https://github.com/ossf/malicious-packages/blob/ef6edd345176a24de140cb467425d26a28b81066/osv/malicious/npm/vite-plugin-asset-stamp/MAL-0000-amazon-inspector-e3d3bbd906b7d0f3.json
 vite-plugin-bar-plus	*	MAL-2026-20289	https://osv.dev/vulnerability/MAL-2026-20289
 vite-plugin-bug-tracker	1.0.0	MAL-2026-14479	https://osv.dev/vulnerability/MAL-2026-14479
 vite-plugin-bug-tracker	1.1.0	MAL-2026-14479	https://osv.dev/vulnerability/MAL-2026-14479
