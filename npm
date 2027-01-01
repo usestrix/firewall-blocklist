@@ -60599,6 +60599,7 @@ cryptoid-adapter	*	MAL-2022-2256	https://osv.dev/vulnerability/MAL-2022-2256
 cryptolib-js	*	MAL-2022-2257	https://osv.dev/vulnerability/MAL-2022-2257
 cryptomkt-adapter	*	MAL-2022-2258	https://osv.dev/vulnerability/MAL-2022-2258
 cryptomus-aurora-kit	*	MAL-2025-2347	https://osv.dev/vulnerability/MAL-2025-2347
+cryptonia	0.1.0	MAL-0000-amazon-inspector-4b81edc24e671068	https://github.com/ossf/malicious-packages/blob/6604ff9c813b2d68cda958c06fe98aad13ff274b/osv/malicious/npm/cryptonia/MAL-0000-amazon-inspector-4b81edc24e671068.json
 cryptonote-util	*	MAL-2025-47884	https://osv.dev/vulnerability/MAL-2025-47884
 cryptopapi	*	MAL-2026-1945	https://osv.dev/vulnerability/MAL-2026-1945
 cryptopay-button	*	MAL-2025-4170	https://osv.dev/vulnerability/MAL-2025-4170
@@ -121581,6 +121582,7 @@ kronos-webdriver-manager-celeste-luna	*	MAL-2025-144231	https://osv.dev/vulnerab
 krsduh-devapptea	*	MAL-2025-104898	https://osv.dev/vulnerability/MAL-2025-104898
 kruit	*	MAL-2022-4227	https://osv.dev/vulnerability/MAL-2022-4227
 krypton_toolkit_4_3_2_cracked_best__1ll6	*	MAL-2026-21334	https://osv.dev/vulnerability/MAL-2026-21334
+kryptonia	0.1.0	MAL-0000-amazon-inspector-94054a9b9f6a6d29	https://github.com/ossf/malicious-packages/blob/6604ff9c813b2d68cda958c06fe98aad13ff274b/osv/malicious/npm/kryptonia/MAL-0000-amazon-inspector-94054a9b9f6a6d29.json
 kryptonite_5c0w5_iu9lc_jade	*	MAL-2025-24782	https://osv.dev/vulnerability/MAL-2025-24782
 kryptonite_hwt6p_qwc2v_fern	*	MAL-2025-44903	https://osv.dev/vulnerability/MAL-2025-44903
 kryptonite_kpbw1_peo9r_crown	*	MAL-2025-44904	https://osv.dev/vulnerability/MAL-2025-44904
