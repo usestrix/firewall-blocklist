@@ -4764,6 +4764,7 @@
 @devtea2026/reiciendis-et-accusantium-maxime	*	MAL-2025-42403	https://osv.dev/vulnerability/MAL-2025-42403
 @devtea2027/est-laborum-eligendi-ipsum	*	MAL-2025-42404	https://osv.dev/vulnerability/MAL-2025-42404
 @devtea2027/qui-error-soluta-iusto	*	MAL-2025-42405	https://osv.dev/vulnerability/MAL-2025-42405
+@devtools-hub/fmt-lite	1.4.0	MAL-0000-amazon-inspector-c98ab81cc611ae33	https://github.com/ossf/malicious-packages/blob/d90591baa798cd2d2fdfb6dd2e831bfdaebc051d/osv/malicious/npm/@devtools-hub/fmt-lite/MAL-0000-amazon-inspector-c98ab81cc611ae33.json
 @devtools-hub/fmt-lite	1.4.0	MAL-0000-fmt-lite	https://github.com/ossf/malicious-packages/pull/2063
 @devx-commerce/plugin-discounts	2.0.0-beta.1	MAL-2025-191451	https://osv.dev/vulnerability/MAL-2025-191451
 @dexwilt/mf-node	*	MAL-2026-22007	https://osv.dev/vulnerability/MAL-2026-22007
