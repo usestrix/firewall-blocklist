@@ -85417,7 +85417,7 @@ fca-umaru-remake	*	MAL-2023-429	https://osv.dev/vulnerability/MAL-2023-429
 fca-uzair-dev	1.0.0	MAL-2026-20349	https://osv.dev/vulnerability/MAL-2026-20349
 fca-uzair-dev	1.1.0	MAL-2026-20349	https://osv.dev/vulnerability/MAL-2026-20349
 fca-uzair-dev	1.2.0	MAL-2026-20349	https://osv.dev/vulnerability/MAL-2026-20349
-fca-uzair-mtx-dev	1.0.0-uzair-rajput	MAL-0000-amazon-inspector-53864c4a5c0abd4a	https://github.com/ossf/malicious-packages/blob/a6a324c2d5e877defc13399eb82e64cae6effd50/osv/malicious/npm/fca-uzair-mtx-dev/MAL-0000-amazon-inspector-53864c4a5c0abd4a.json
+fca-uzair-mtx-dev	1.0.0-uzair-rajput	MAL-2027-35	https://osv.dev/vulnerability/MAL-2027-35
 fca-xyz	*	MAL-2025-20314	https://osv.dev/vulnerability/MAL-2025-20314
 fca-yawa	*	MAL-2025-20315	https://osv.dev/vulnerability/MAL-2025-20315
 fca-yukihira	*	MAL-2023-430	https://osv.dev/vulnerability/MAL-2023-430
@@ -214534,7 +214534,7 @@ twork-products-taiga2-products-timeline	20.6.1	MAL-2026-12307	https://osv.dev/vu
 twtimage	*	MAL-2025-37388	https://osv.dev/vulnerability/MAL-2025-37388
 twu-registered-users-data-service	*	MAL-2025-37389	https://osv.dev/vulnerability/MAL-2025-37389
 tx-guard-snap	*	MAL-2026-6943	https://osv.dev/vulnerability/MAL-2026-6943
-tx-sim-guard	1.0.0	MAL-0000-amazon-inspector-3099f17a610fcad5	https://github.com/ossf/malicious-packages/blob/a6a324c2d5e877defc13399eb82e64cae6effd50/osv/malicious/npm/tx-sim-guard/MAL-0000-amazon-inspector-3099f17a610fcad5.json
+tx-sim-guard	1.0.0	MAL-2027-36	https://osv.dev/vulnerability/MAL-2027-36
 txcobiuzdjmnelhq	*	MAL-2025-37390	https://osv.dev/vulnerability/MAL-2025-37390
 txdejf-devapptea	*	MAL-2025-109894	https://osv.dev/vulnerability/MAL-2025-109894
 txihwjbuzncsderq	*	MAL-2025-37391	https://osv.dev/vulnerability/MAL-2025-37391
