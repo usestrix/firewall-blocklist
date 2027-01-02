@@ -9811,6 +9811,7 @@
 @manomano-toolbox/hub	*	MAL-2022-416	https://osv.dev/vulnerability/MAL-2022-416
 @manomano-toolbox/pim-management	*	MAL-2022-417	https://osv.dev/vulnerability/MAL-2022-417
 @manomano-toolbox/toolkit	*	MAL-2022-418	https://osv.dev/vulnerability/MAL-2022-418
+@mantitup/repro-win32-x64	0.7.0	MAL-0000-ghsa-malware-c4a9028abcdab654	https://github.com/ossf/malicious-packages/blob/41f31f6184b6504b5ad36a426b91ec86c306433d/osv/malicious/npm/@mantitup/repro-win32-x64/MAL-0000-ghsa-malware-c4a9028abcdab654.json
 @maps-bc/i18n	1.0.0	MAL-2024-10375	https://osv.dev/vulnerability/MAL-2024-10375
 @maps-bc/runtime	1.0.0	MAL-2024-10374	https://osv.dev/vulnerability/MAL-2024-10374
 @marcomayo.com/firefly-shared-js	1.999.0	MAL-2023-1084	https://osv.dev/vulnerability/MAL-2023-1084
