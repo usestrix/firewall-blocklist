@@ -2887,6 +2887,7 @@ dac-tools	999.0.0	MAL-2026-15938	https://osv.dev/vulnerability/MAL-2026-15938
 daft-dashboard	0.0.0.1	MAL-2025-2953	https://osv.dev/vulnerability/MAL-2025-2953
 dagster	1.13.36	STRIX-MAL-pypi-dagster-1.13.36	https://github.com/usestrix/malicious-packages/blob/main/advisories/pypi/dagster/STRIX-MAL-pypi-dagster-1.13.36.json
 dagster-airlift	0.29.36	MAL-0000-ciphero-dagster-airlift	https://github.com/ossf/malicious-packages/pull/2013
+dagster-aws	0.29.36	STRIX-MAL-pypi-dagster-aws-0.29.36	https://github.com/usestrix/malicious-packages/blob/main/advisories/pypi/dagster-aws/STRIX-MAL-pypi-dagster-aws-0.29.36.json
 dagster-cloud	1.13.36	STRIX-MAL-pypi-dagster-cloud-1.13.36	https://github.com/usestrix/malicious-packages/blob/main/advisories/pypi/dagster-cloud/STRIX-MAL-pypi-dagster-cloud-1.13.36.json
 dagster-cloud-cli	1.13.36	STRIX-MAL-pypi-dagster-cloud-cli-1.13.36	https://github.com/usestrix/malicious-packages/blob/main/advisories/pypi/dagster-cloud-cli/STRIX-MAL-pypi-dagster-cloud-cli-1.13.36.json
 dagster-databricks	0.29.36	MAL-0000-ciphero-dagster-databricks	https://github.com/ossf/malicious-packages/pull/2013
