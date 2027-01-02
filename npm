@@ -88216,8 +88216,8 @@ fmgsra-notthedevs	*	MAL-2025-102842	https://osv.dev/vulnerability/MAL-2025-10284
 fmpcloud-adapter	*	MAL-2022-3088	https://osv.dev/vulnerability/MAL-2022-3088
 fmt-date-lite	1.0.0	MAL-2026-10115	https://osv.dev/vulnerability/MAL-2026-10115
 fmt-helpers-794b	*	MAL-2026-6092	https://osv.dev/vulnerability/MAL-2026-6092
-fmt-lite	1.4.0	MAL-0000-amazon-inspector-1fe6aa7ea749abc4	https://github.com/ossf/malicious-packages/blob/227279e31fb849a98e513558e3c8b49dd07e804b/osv/malicious/npm/fmt-lite/MAL-0000-amazon-inspector-1fe6aa7ea749abc4.json
 fmt-lite	1.4.0	MAL-0000-fmt-lite	https://github.com/ossf/malicious-packages/pull/2063
+fmt-lite	1.4.0	MAL-2027-14	https://osv.dev/vulnerability/MAL-2027-14
 fmt-util-k7x2	1.0.0	MAL-2026-13950	https://osv.dev/vulnerability/MAL-2026-13950
 fmt-util-k7x2	1.0.1	MAL-2026-13950	https://osv.dev/vulnerability/MAL-2026-13950
 fn-util	*	MAL-2025-20727	https://osv.dev/vulnerability/MAL-2025-20727
