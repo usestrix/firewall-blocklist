@@ -31429,6 +31429,7 @@ amazon-model	999.9.9	MAL-2025-383	https://osv.dev/vulnerability/MAL-2025-383
 amazon-oauth	999.9.9	MAL-2025-384	https://osv.dev/vulnerability/MAL-2025-384
 amazon-oss-attribution-builder	*	MAL-2022-956	https://osv.dev/vulnerability/MAL-2022-956
 amazon-payment	999.9.9	MAL-2025-385	https://osv.dev/vulnerability/MAL-2025-385
+amazon-payment-services	0.0.2	MAL-0000-amazon-inspector-34ec82a677a8bf36	https://github.com/ossf/malicious-packages/blob/523f4f5b2bd455ea5b8bfa0ed2d69559087a63ba/osv/malicious/npm/amazon-payment-services/MAL-0000-amazon-inspector-34ec82a677a8bf36.json
 amazon-q-developer-streaming-client	99.9.11	MAL-2026-3016	https://osv.dev/vulnerability/MAL-2026-3016
 amazon-q-developer-streaming-client	99.9.13	MAL-2026-3016	https://osv.dev/vulnerability/MAL-2026-3016
 amazon-q-developer-streaming-client	99.9.15	MAL-2026-3016	https://osv.dev/vulnerability/MAL-2026-3016
