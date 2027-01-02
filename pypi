@@ -2900,6 +2900,7 @@ dagster-pipes	1.13.36	MAL-0000-ciphero-dagster-pipes	https://github.com/ossf/mal
 dagster-pipes	1.13.36	STRIX-MAL-pypi-dagster-pipes-1.13.36	https://github.com/usestrix/malicious-packages/blob/main/advisories/pypi/dagster-pipes/STRIX-MAL-pypi-dagster-pipes-1.13.36.json
 dagster-shared	1.13.36	STRIX-MAL-pypi-dagster-shared-1.13.36	https://github.com/usestrix/malicious-packages/blob/main/advisories/pypi/dagster-shared/STRIX-MAL-pypi-dagster-shared-1.13.36.json
 dagster-snowflake	0.29.36	MAL-0000-ciphero-dagster-snowflake	https://github.com/ossf/malicious-packages/pull/2013
+dagster-webserver	1.13.36	STRIX-MAL-pypi-dagster-webserver-1.13.36	https://github.com/usestrix/malicious-packages/blob/main/advisories/pypi/dagster-webserver/STRIX-MAL-pypi-dagster-webserver-1.13.36.json
 dahood	0.0.1	MAL-2024-9966	https://osv.dev/vulnerability/MAL-2024-9966
 dahood	0.0.2	MAL-2024-9966	https://osv.dev/vulnerability/MAL-2024-9966
 dahood	0.0.3	MAL-2024-9966	https://osv.dev/vulnerability/MAL-2024-9966
