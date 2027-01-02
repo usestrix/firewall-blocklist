@@ -114071,7 +114071,7 @@ jenkins-trigger-action	6.3.3	MAL-2025-6937	https://osv.dev/vulnerability/MAL-202
 jenkins-trigger-action	6.3.4	MAL-2025-6937	https://osv.dev/vulnerability/MAL-2025-6937
 jenkinslogger	*	MAL-2025-49417	https://osv.dev/vulnerability/MAL-2025-49417
 jensectesting	*	MAL-2022-4014	https://osv.dev/vulnerability/MAL-2022-4014
-jeobts	0.0.7	MAL-0000-ghsa-malware-df55b4dfe6d1ac33	https://github.com/ossf/malicious-packages/blob/e6ed14e48ee8c8b610fea94e25c424dd8a02ec7d/osv/malicious/npm/jeobts/MAL-0000-ghsa-malware-df55b4dfe6d1ac33.json
+jeobts	0.0.7	MAL-2027-18	https://osv.dev/vulnerability/MAL-2027-18
 jera	*	MAL-2024-971	https://osv.dev/vulnerability/MAL-2024-971
 jermiah	*	MAL-2025-23740	https://osv.dev/vulnerability/MAL-2025-23740
 jeromy-soluble-pot	*	MAL-2025-104544	https://osv.dev/vulnerability/MAL-2025-104544
