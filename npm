@@ -63751,7 +63751,7 @@ dennis-soluble-pot	*	MAL-2025-101343	https://osv.dev/vulnerability/MAL-2025-1013
 dennis-validator-catalyst	*	MAL-2025-101344	https://osv.dev/vulnerability/MAL-2025-101344
 dennis-wallet-store	*	MAL-2025-101345	https://osv.dev/vulnerability/MAL-2025-101345
 deno-r4-basic	>=1.1.0	MAL-2025-6713	https://osv.dev/vulnerability/MAL-2025-6713
-dentsuxyz	1.3.1	MAL-0000-amazon-inspector-484178185992f0ed	https://github.com/ossf/malicious-packages/blob/0ffb7b496108e1ad9acc6e1a3fbc98ab5053867a/osv/malicious/npm/dentsuxyz/MAL-0000-amazon-inspector-484178185992f0ed.json
+dentsuxyz	1.3.1	MAL-2027-15	https://osv.dev/vulnerability/MAL-2027-15
 deobfuscatorv2	*	MAL-2023-232	https://osv.dev/vulnerability/MAL-2023-232
 deompres	*	MAL-2022-2423	https://osv.dev/vulnerability/MAL-2022-2423
 dep-b	*	MAL-2025-3962	https://osv.dev/vulnerability/MAL-2025-3962
@@ -162506,8 +162506,8 @@ pdb-geobase	*	MAL-2023-672	https://osv.dev/vulnerability/MAL-2023-672
 pdb-uatraits	*	MAL-2023-673	https://osv.dev/vulnerability/MAL-2023-673
 pdf-a-court-of-wings-and-ruin-a-court-of-thorns-and-roses-3-by-sarah-j-maas-on-iphone-full-chapters-	*	MAL-2023-674	https://osv.dev/vulnerability/MAL-2023-674
 pdf-annotation	0.0.2	MAL-2025-190985	https://osv.dev/vulnerability/MAL-2025-190985
-pdf-fontmatrix-sample-7f3a	1.0.1	MAL-0000-amazon-inspector-e6937ddd494ee47d	https://github.com/ossf/malicious-packages/blob/0ffb7b496108e1ad9acc6e1a3fbc98ab5053867a/osv/malicious/npm/pdf-fontmatrix-sample-7f3a/MAL-0000-amazon-inspector-e6937ddd494ee47d.json
-pdf-fontmatrix-sample-7f3a	1.0.2	MAL-0000-amazon-inspector-708c58017f73c9ef	https://github.com/ossf/malicious-packages/blob/0ffb7b496108e1ad9acc6e1a3fbc98ab5053867a/osv/malicious/npm/pdf-fontmatrix-sample-7f3a/MAL-0000-amazon-inspector-708c58017f73c9ef.json
+pdf-fontmatrix-sample-7f3a	1.0.1	MAL-2027-16	https://osv.dev/vulnerability/MAL-2027-16
+pdf-fontmatrix-sample-7f3a	1.0.2	MAL-2027-16	https://osv.dev/vulnerability/MAL-2027-16
 pdf-gods-generals-the-military-lives-of-moses-the-buddha-and-muhammad-by-richard-a-gabriel-on-textbo	*	MAL-2023-675	https://osv.dev/vulnerability/MAL-2023-675
 pdf-html5-page-flip	2.0.1	MAL-2026-19153	https://osv.dev/vulnerability/MAL-2026-19153
 pdf-html5-page-flip	2.0.2	MAL-2026-19153	https://osv.dev/vulnerability/MAL-2026-19153
